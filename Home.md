@@ -1,9 +1,8 @@
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-c1b2f308-7fff-1978-5431-16b728f9d06c">
 # Admin and End User Guide
 
+
 ## Adyen SuitePayments SuiteApp
-
-
 
 <br /><p dir="ltr" style="line-height:1.3800000000000001;margin-top:0pt;margin-bottom:0pt;padding:3pt 0pt 0pt 0pt;"><br /></p><p dir="ltr" style="line-height:1.3800000000000001;margin-top:0pt;margin-bottom:0pt;"><br /></p><p dir="ltr" style="line-height:1.3800000000000001;margin-top:0pt;margin-bottom:0pt;"><br /></p><p dir="ltr" style="line-height:1.3800000000000001;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:30pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"></span></p><br /><br /><br /><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 Plug-in Release Version: | 2.1
