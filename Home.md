@@ -12,6 +12,8 @@ Date: | Month XX, 2026
 Document Version: | v.2
 
 
+
+
 ## Introduction 
 This guide is designed for merchants planning to use the Adyen SuiteApp for payment processing. It provides a detailed, step-by-step walkthrough for locating and installing the Adyen SuiteApp, configuring key components such as Payment Processing Profiles (PPP), and setting up end-to-end transaction processing workflows.
 
