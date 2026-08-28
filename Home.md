@@ -2,7 +2,9 @@
 
 [Home](Home) · [Next: Admin Setup →](Admin-Setup)
 
-Adyen SuitePayments SuiteApp documentation for administrators and end users.
+# Adyen SuitePayments SuiteApp 
+
+## Admin and End User Guide
 
 | Document detail | Value |
 |---|---|
