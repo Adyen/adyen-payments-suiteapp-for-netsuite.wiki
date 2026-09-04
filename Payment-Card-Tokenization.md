@@ -7,7 +7,7 @@
 ### Back Office processing
 
 
-![Instructional screenshot from source page 87](assets/page-087-image-104.png)
+<img src="assets/page-087-image-104.png" alt="Information" width="24">
 
 
 
@@ -205,7 +205,7 @@ Cash Refund using Payment Card Token is similar to refunding Cash Refund - Refun
 ### SuiteCommerce Advanced (SCA)
 
 
-![Instructional screenshot from source page 93](assets/page-093-image-110.png)
+<img src="assets/page-093-image-110.png" alt="Information" width="24">
 
 
 
@@ -294,7 +294,7 @@ Processing an Invoice in SuiteCommerce My Account using a Credit card:
 1. Click Add and Submit
 
 
-![Instructional screenshot from source page 96](assets/page-096-image-117.png)
+<img src="assets/page-096-image-117.png" alt="Information" width="24">
 
 
 
@@ -372,7 +372,7 @@ Handling Mode Set to Process
 Note:
 
 
-![Instructional screenshot from source page 98](assets/page-098-image-123.png)
+<img src="assets/page-098-image-123.png" alt="Information" width="24">
 
 
 

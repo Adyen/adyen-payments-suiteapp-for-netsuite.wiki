@@ -93,7 +93,7 @@ You can begin your integration using your test account while awaiting approval f
 ## Setup your Adyen Customer Area
 
 
-![Instructional screenshot from source page 10](assets/page-010-image-001.png)
+<img src="assets/page-010-image-001.png" alt="Information" width="24">
 
 
 
@@ -130,7 +130,7 @@ Complete the following steps to setup Webhooks:
 1. In your Customer Area, go to Developers > Webhooks
 
 
-![Instructional screenshot from source page 11](assets/page-011-image-002.png)
+<img src="assets/page-011-image-002.png" alt="Information" width="24">
 
 
 
@@ -217,7 +217,7 @@ needed and click Save.
 
 
 
-![Instructional screenshot from source page 14](assets/page-014-image-005.png)
+<img src="assets/page-014-image-005.png" alt="Information" width="24">
 
 
 
@@ -442,7 +442,7 @@ HMAC Key Entry Log in to your Customer Area. Go to Developers > Webhooks Search 
 1. In the Pay by Link Configuration section, fill the following fields:
 
 
-![Instructional screenshot from source page 22](assets/page-022-image-014.png)
+<img src="assets/page-022-image-014.png" alt="Information" width="24">
 
 
 
@@ -505,7 +505,7 @@ Note: In addition to the configuration fields described above, please refer to t
 section to complete the remaining setup steps required for enabling re-authorization functionality.
 
 
-![Instructional screenshot from source page 24](assets/page-024-image-017.png)
+<img src="assets/page-024-image-017.png" alt="Information" width="24">
 
 
 
@@ -623,7 +623,7 @@ Reauthorization can be performed in three ways:
 Across all three re-authorization methods, the core business logic remains consistent: the system must first attempt a re-authorization. If the re-authorization is successful, the original (initial) authorization is then promptly cancelled to prevent duplicate holds or charges on the Customer’s payment method. However, if the reauthorization attempt fails for any reason, the original authorization remains active and is not cancelled. This ensures that there is always a valid authorization in place and avoids any disruption in payment processing.
 
 
-![Instructional screenshot from source page 29](assets/page-029-image-021.png)
+<img src="assets/page-029-image-021.png" alt="Information" width="24">
 
 
 

@@ -38,7 +38,7 @@ Handling Mode Set to Process
 1. Click Save
 
 
-![Instructional screenshot from source page 52](assets/page-052-image-043.png)
+<img src="assets/page-052-image-043.png" alt="Information" width="24">
 
 
 
@@ -376,7 +376,7 @@ Handling Mode Set to Process
 1. Click Pay
 
 
-![Instructional screenshot from source page 61](assets/page-061-image-057.png)
+<img src="assets/page-061-image-057.png" alt="Information" width="24">
 
 
 
@@ -406,7 +406,7 @@ Note: Optional If authentication for 3DS 2.0 is enabled in Payment Processing Pr
 Note: In the case of a Sale payment operation, a Customer Deposit is generated
 
 
-![Instructional screenshot from source page 63](assets/page-063-image-061.png)
+<img src="assets/page-063-image-061.png" alt="Information" width="24">
 
 
 
@@ -467,7 +467,7 @@ Handling Mode Set to Process
 1. Click Pay.
 
 
-![Instructional screenshot from source page 65](assets/page-065-image-066.png)
+<img src="assets/page-065-image-066.png" alt="Information" width="24">
 
 
 
@@ -536,7 +536,7 @@ SUITEAPP PAY BY LINK CONFIG field.
 1. Click Pay
 
 
-![Instructional screenshot from source page 69](assets/page-069-image-073.png)
+<img src="assets/page-069-image-073.png" alt="Information" width="24">
 
 
 
@@ -593,7 +593,7 @@ Performing a Credit Card Authorization SuiteCommerce Advanced (SCA)
 1. This will trigger the Authorization function.
 
 
-![Instructional screenshot from source page 72](assets/page-072-image-078.png)
+<img src="assets/page-072-image-078.png" alt="Information" width="24">
 
 
 

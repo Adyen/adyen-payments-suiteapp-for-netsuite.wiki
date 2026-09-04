@@ -158,7 +158,7 @@ Payment Visuals Go to Payment Visuals and fill out the FLAGS and URL fields.
 Note:
 
 
-![Instructional screenshot from source page 34](assets/page-034-image-025.png)
+<img src="assets/page-034-image-025.png" alt="Information" width="24">
 
 
 
@@ -251,7 +251,7 @@ Payment Visuals Go to Payment Visuals and fill out the FLAGS and URL fields.
 Note: Pay By Reference works when Payment Instrument is turned on
 
 
-![Instructional screenshot from source page 37](assets/page-037-image-028.png)
+<img src="assets/page-037-image-028.png" alt="Information" width="24">
 
 
 
@@ -345,7 +345,7 @@ authentication is selected
 1. Click Save.
 
 
-![Instructional screenshot from source page 39](assets/page-039-image-032.png)
+<img src="assets/page-039-image-032.png" alt="Information" width="24">
 
 
 
@@ -376,7 +376,7 @@ To enable 3D Secure payments for your SuiteCommerce website:
 1. Select Save.
 
 
-![Instructional screenshot from source page 40](assets/page-040-image-035.png)
+<img src="assets/page-040-image-035.png" alt="Information" width="24">
 
 
 

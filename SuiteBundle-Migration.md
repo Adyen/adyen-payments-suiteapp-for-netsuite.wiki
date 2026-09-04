@@ -81,7 +81,7 @@ Handling Mode Set to Process
 1. Click Save
 
 
-![Instructional screenshot from source page 114](assets/page-114-image-145.png)
+<img src="assets/page-114-image-145.png" alt="Information" width="24">
 
 
 

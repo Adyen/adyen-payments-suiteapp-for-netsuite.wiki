@@ -7,7 +7,7 @@
 Note: This only applies to Payment Instrument enabled
 
 
-![Instructional screenshot from source page 76](assets/page-076-image-084.png)
+<img src="assets/page-076-image-084.png" alt="Information" width="24">
 
 
 
@@ -47,7 +47,7 @@ Handling Mode Set to Process
 
 
 
-![Instructional screenshot from source page 77](assets/page-077-image-086.png)
+<img src="assets/page-077-image-086.png" alt="Information" width="24">
 
 
 

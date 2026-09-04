@@ -98,7 +98,7 @@ Handling Mode Set to Process
 1. continue the process and Click Pay
 
 
-![Instructional screenshot from source page 105](assets/page-105-image-135.png)
+<img src="assets/page-105-image-135.png" alt="Information" width="24">
 
 
 
@@ -155,7 +155,7 @@ Handling Mode Set to Process
 18.continue the process and Click Pay
 
 
-![Instructional screenshot from source page 106](assets/page-106-image-138.png)
+<img src="assets/page-106-image-138.png" alt="Information" width="24">
 
 
 

@@ -11,7 +11,7 @@
 network. For more information, refer to our point-of-sale network recommendations.
 
 
-![Instructional screenshot from source page 44](assets/page-044-image-036.png)
+<img src="assets/page-044-image-036.png" alt="Information" width="24">
 
 
 
@@ -161,7 +161,7 @@ Caution: Uninstalling the SuiteBundle will permanently remove all bundle-related
 instances, including any associated custom records. It will also inactivate the SuiteBundle Payment Processing Profile. If you are using SuiteCommerce InStore (SCIS), uninstalling the SuiteBundle will delete all terminal results. Additionally, the re-authorization process will no longer be able to void any previous transactions once they are re-authorized.
 
 
-![Instructional screenshot from source page 49](assets/page-049-image-040.png)
+<img src="assets/page-049-image-040.png" alt="Information" width="24">
 
 
 
