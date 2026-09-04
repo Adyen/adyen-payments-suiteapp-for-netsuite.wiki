@@ -4,43 +4,81 @@
 
 ## Admin Guide Checklist
 
-Setup your Adyen Customer Area ● Setup your API credentials ● Setup Capture Delay ● Setup Webhooks
+### [Set up your Adyen Customer Area](Admin-Setup#setup-your-adyen-customer-area)
 
-Setup your NetSuite Customer Center ● Enable Features ● Setup NetSuite Account Preferences ● Install NetSuite Chargeback Workflow Bundle ● Install Adyen SuitePayments SuiteApp ● Enable Adyen SuitePayments SuiteApp Plug-in ● Setup Payment Processing Profile
+- [Set up your API credentials](Admin-Setup#setup-your-api-credentials)
+- [Set up Capture Delay](Admin-Setup#setup-capture-delay)
+- [Set up Webhooks](Admin-Setup#setup-webhooks)
 
-Enabling External Role Access for Adyen Scripts ● Required Manual Configuration
+### [Set up your NetSuite Customer Account](Admin-Setup#setup-your-netsuite-customer-account)
 
-Suite App Upgrades ● How to Upgrade
+- [Enable Features](Admin-Setup#enable-features)
+- [Set up NetSuite Account Preferences](Admin-Setup#setup-netsuite-account-preferences)
+- [Install NetSuite Chargeback Workflow Bundle](Admin-Setup#install-netsuite-chargeback-workflow-bundle)
+- [Install Adyen SuitePayments SuiteApp](Admin-Setup#install-adyen-suitepayments-suiteapp)
+- [Enable Adyen SuitePayments SuiteApp Plug-in](Admin-Setup#enable-adyen-suitepayments-suiteapp-plug-in)
+- [Set up Payment Processing Profile](Admin-Setup#setup-payment-processing-profile)
 
-Reauthorization ● Set up Reauthorization for NetSuite
+### [Enable External Role Access for Adyen Scripts](Admin-Setup#enabling-external-role-access-for-adyen-scripts)
 
-Set up Payment methods ● Credit/Debit Card ● ACH Direct Debit ● Alternate Payment Methods for SCA
+- [Required Manual Configuration](Admin-Setup#required-manual-configuration-1)
 
-○ Klarna ● Setup Payment Methods for Pay By Link ● Setup Pay by Reference Payment Method ● Setup Payment Card Token Payment Method ● Setup General Token Payment Method
+### [SuiteApp Upgrades](Admin-Setup#suite-app-upgrades)
 
-3D Secure for SuiteCommerce Websites ● Enable 3DS Secure payments for your SuiteCommerce website.
+- [How to upgrade the SuiteApp](Admin-Setup#suite-app-upgrades)
 
-Setup Email Alerts ● Notification exceptions ● Payment Event exceptions
+### [Reauthorization](Admin-Setup#reauthorization)
 
-Setup Pay By Link Feature ● Create a Pay by Link payment method. ● Configure Pay by Link in your Payment Processing Profile. ● Configure Pay by Link in Custom Preferences. ● Configure Pay by Link Record Configuration.
+- [Set up Reauthorization in NetSuite](Admin-Setup#setup-reauthorization-in-netsuite)
 
-Setup In-person Payments ● Set up your Adyen Customer Area ● Set up your NetSuite Customer Account
+### [Set up Payment Methods](Payment-Methods-and-3D-Secure#setup-payment-methods)
 
-○ Enable Shipping Routes.
+- [Credit and Debit Card](Payment-Methods-and-3D-Secure#setup-creditdebit-card-payment-method)
+- [ACH Direct Debit](Payment-Methods-and-3D-Secure#setup-ach-direct-debit-payment-method)
+- [Alternate Payment Methods for SCA](Payment-Methods-and-3D-Secure#setup-alternate-payment-methods-for-sca)
+  - [Klarna](Payment-Methods-and-3D-Secure#klarna)
+- [Set up Payment Methods for Pay by Link](Payment-Methods-and-3D-Secure#setup-payment-methods-for-pay-by-link)
+- [Set up Pay by Reference Payment Method](Payment-Methods-and-3D-Secure#setup-pay-by-reference-payment-method)
+- [Set up Payment Card Token Payment Method](Payment-Methods-and-3D-Secure#setup-payment-card-token-payment-method)
+- [Set up General Token Payment Method](Payment-Methods-and-3D-Secure#setup-general-token-payment-method)
 
-### Required Manual Configuration
+### [3D Secure for SuiteCommerce Websites](Payment-Methods-and-3D-Secure#set-up-3d-secure-for-suitecommerce-websites)
 
+- [Enable 3D Secure payments for your SuiteCommerce website](Payment-Methods-and-3D-Secure#set-up-3d-secure-for-suitecommerce-websites)
 
+### [Set up Email Alerts](Email-Alerts-and-Pay-by-Link#setup-email-alerts)
 
-○ Create a SCIS payment method instance. ○ Create a payment processing profile. ○ Set up device IDs.
+- [Notification exceptions](Email-Alerts-and-Pay-by-Link#notification-exceptions)
+- [Payment Event exceptions](Email-Alerts-and-Pay-by-Link#payment-event-exceptions)
 
-Postback URL in the Terminal API settings ● Enter the postback URL in the Terminal API settings
+### [Set up Pay by Link](Email-Alerts-and-Pay-by-Link#setup-pay-by-link-feature)
 
-Migration from SuiteBundle to SuiteApp ● Set up Payment Processing Profile ● Set up Pay By Link config Record ● Set up SCIS (if applicable) ● Processing payments through SuiteApp ● Uninstalling the SuiteBundle
+- [Create the Pay by Link payment method](Payment-Methods-and-3D-Secure#setup-payment-methods-for-pay-by-link)
+- [Configure Pay by Link in the Payment Processing Profile](Admin-Setup#setup-payment-processing-profile)
+- [Configure Pay by Link in Custom Preferences](Email-Alerts-and-Pay-by-Link#configure-pay-by-link-in-custom-preferences)
+- [Configure Pay by Link Record Configuration](Email-Alerts-and-Pay-by-Link#configure-pay-by-link-record-configuration)
 
-Uninstalling the SuiteApp ● How to uninstall the SuiteApp
+### [Set up In-person Payments](In-person-Payments-and-Admin-Migration#setup-in-person-payments)
 
+- [Before you begin](In-person-Payments-and-Admin-Migration#before-you-begin)
+- [Set up your NetSuite Customer Account](In-person-Payments-and-Admin-Migration#set-up-your-netsuite-customer-account)
+  - [Enable Shipping Routes](In-person-Payments-and-Admin-Migration#enable-shipping-routes)
+  - [Create a SCIS Payment Method Instance](In-person-Payments-and-Admin-Migration#create-a-scis-payment-method-instance)
+  - [Create a Payment Processing Profile](In-person-Payments-and-Admin-Migration#create-a-payment-processing-profile)
+  - [Set up Device IDs](In-person-Payments-and-Admin-Migration#set-up-device-ids)
+- [Enter the Postback URL in the Terminal API settings](In-person-Payments-and-Admin-Migration#enter-the-postback-url-in-the-terminal-api-settings)
 
+### [Migrate from SuiteBundle to SuiteApp](In-person-Payments-and-Admin-Migration#steps-for-migration-from-suitebundle-to-suiteapp)
+
+- [Set up Payment Processing Profile](Admin-Setup#setup-payment-processing-profile)
+- [Set up Pay by Link Record Configuration](Email-Alerts-and-Pay-by-Link#configure-pay-by-link-record-configuration)
+- [Set up SCIS](In-person-Payments-and-Admin-Migration#create-a-scis-payment-method-instance)
+- [Process existing SuiteBundle transactions through SuiteApp](SuiteBundle-Migration)
+- [Uninstall the SuiteApp](In-person-Payments-and-Admin-Migration#uninstalling-the-suiteapp)
+
+### [Uninstall the SuiteApp](In-person-Payments-and-Admin-Migration#uninstalling-the-suiteapp)
+
+- [How to uninstall the SuiteApp](In-person-Payments-and-Admin-Migration#uninstalling-the-suiteapp)
 
 ## Get Started
 
