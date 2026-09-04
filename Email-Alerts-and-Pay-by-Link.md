@@ -118,24 +118,4 @@ To find the Config ID:
 
 ---
 
-## External references from the source document
-
-> These are intentionally not clickable. They are marked red for review so the published Wiki keeps internal links only.
-
-- 🔴 **EXTERNAL - source page 40:** Notification exceptions — `https://docs.adyen.com/plugins/netsuite/set-up-netsuite-customer-center/#notification-exceptions`
-- 🔴 **EXTERNAL - source page 40:** Payment Event exceptions — `https://docs.adyen.com/plugins/netsuite/set-up-netsuite-customer-center/#payment-event-exceptions`
-- 🔴 **EXTERNAL - source page 40:** capture failed — `https://docs.adyen.com/online-payments/capture#failed-capture`
-- 🔴 **EXTERNAL - source page 42:** Pay by Link — `https://www.adyen.com/pay-by-link`
-- 🔴 **EXTERNAL - source page 44:** NetSuite Chargeback Workflow Bundle — `https://docs.adyen.com/plugins/netsuite/set-up-netsuite-customer-center#step-1`
-- 🔴 **EXTERNAL - source page 44:** point-of-sale network recommendations — `https://docs.adyen.com/point-of-sale/design-your-integration/network-and-connectivity/network-configuration`
-- 🔴 **EXTERNAL - source page 44:** e280 — `https://docs.adyen.com/point-of-sale/user-manuals/e280-user-manual`
-- 🔴 **EXTERNAL - source page 44:** e285 — `https://docs.adyen.com/point-of-sale/user-manuals/e285-user-manual`
-- 🔴 **EXTERNAL - source page 44:** M400 — `https://docs.adyen.com/point-of-sale/user-manuals/m400-user-manual`
-- 🔴 **EXTERNAL - source page 44:** P400 — `https://docs.adyen.com/point-of-sale/user-manuals/p400-plus-user-manual`
-- 🔴 **EXTERNAL - source page 44:** V400c — `https://docs.adyen.com/point-of-sale/user-manuals/v400c-user-manual`
-- 🔴 **EXTERNAL - source page 44:** V400m — `https://docs.adyen.com/point-of-sale/user-manuals/v400m-user-manual`
-- 🔴 **EXTERNAL - source page 44:** Merchant — `https://docs.adyen.com/account/account-structure`
-
----
-
 [← Previous: Payment Methods and 3D Secure](Payment-Methods-and-3D-Secure) · [Home](Home) · [Next: In-person Payments and Admin Migration →](In-person-Payments-and-Admin-Migration)

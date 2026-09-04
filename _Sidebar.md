@@ -22,4 +22,3 @@
 ## Reference
 
 - [Release Notes and Revision History](Release-Notes-and-Revision-History)
-- [External References Review](External-References-Review)

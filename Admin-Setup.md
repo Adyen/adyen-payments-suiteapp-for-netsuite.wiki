@@ -574,32 +574,4 @@ RE-AUTHORIZATION checkbox.
 
 ---
 
-## External references from the source document
-
-> These are intentionally not clickable. They are marked red for review so the published Wiki keeps internal links only.
-
-- 🔴 **EXTERNAL - source page 8:** ACH Direct Debit — `https://www.adyen.com/payment-methods/ach-direct-debit`
-- 🔴 **EXTERNAL - source page 8:** Configure Pay by Link in your Payment — `https://docs.adyen.com/plugins/netsuite/set-up-pay-by-link`
-- 🔴 **EXTERNAL - source page 8:** Set up your Adyen Customer Area — `https://docs.adyen.com/plugins/adobe-commerce/set-up-adyen-customer-area`
-- 🔴 **EXTERNAL - source page 9:** Set up SCIS — `https://docs.adyen.com/plugins/netsuite/set-up-point-of-sale/#create-scis-payment-method-instance`
-- 🔴 **EXTERNAL - source page 10:** e Get started with Adyen Guide — `https://docs.adyen.com/get-started-with-adyen`
-- 🔴 **EXTERNAL - source page 10:** m — `https://help.adyen.com/contact`
-- 🔴 **EXTERNAL - source page 10:** basic authentication password — `https://docs.adyen.com/development-resources/api-credentials/#basic-authentication`
-- 🔴 **EXTERNAL - source page 10:** Customer Area — `https://ca-test.adyen.com/`
-- 🔴 **EXTERNAL - source page 10:** Support Team — `https://www.adyen.com/contact/ca-access`
-- 🔴 **EXTERNAL - source page 11:** Webhooks — `https://docs.adyen.com/development-resources/webhooks`
-- 🔴 **EXTERNAL - source page 11:** Customer Area — `https://ca-test.adyen.com/`
-- 🔴 **EXTERNAL - source page 11:** recommend configuring Webhooks for your company account — `https://docs.adyen.com/development-resources/webhooks/best-practices#creating-new-webhooks`
-- 🔴 **EXTERNAL - source page 13:** For more info. — `https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_1538492538.html`
-- 🔴 **EXTERNAL - source page 14:** Oracle NetSuite’s help article on — `https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N1387022.html#bridgehead_N1387830:~:text=costing%20calculations%20run.-,payment%20processing,-Field`
-- 🔴 **EXTERNAL - source page 18:** 3D Secure — `https://docs.adyen.com/online-payments/3d-secure/redirect-3ds2-3ds1`
-- 🔴 **EXTERNAL - source page 19:** Merchant account — `https://docs.adyen.com/account/account-structure`
-- 🔴 **EXTERNAL - source page 19:** Adyen — `https://ca-live.adyen.com/`
-- 🔴 **EXTERNAL - source page 20:** live Customer — `https://ca-live.adyen.com/`
-- 🔴 **EXTERNAL - source page 20:** risk management — `https://docs.adyen.com/risk-management`
-- 🔴 **EXTERNAL - source page 20:** 3D Secure 2 authentication — `https://docs.adyen.com/online-payments/3d-secure`
-- 🔴 **EXTERNAL - source page 29:** Adyen Docs — `https://docs.adyen.com/plugins/netsuite/set-up-netsuite-customer-center/#create-a-payment-processing-profile`
-
----
-
 [← Previous: Home](Home) · [Home](Home) · [Next: Payment Methods and 3D Secure →](Payment-Methods-and-3D-Secure)

@@ -515,14 +515,4 @@ Card
 
 ---
 
-## External references from the source document
-
-> These are intentionally not clickable. They are marked red for review so the published Wiki keeps internal links only.
-
-- 🔴 **EXTERNAL - source page 65:** Payment Processing Profile — `https://docs.google.com/document/d/1bqCuJWjhRYZynB3dYJQxkal4hBgl0LA2/edit?pli=1#heading=h.ac34ieqk3qkp`
-- 🔴 **EXTERNAL - source page 69:** Payment Processing Profile — `https://docs.google.com/document/d/1bqCuJWjhRYZynB3dYJQxkal4hBgl0LA2/edit?pli=1#heading=h.ac34ieqk3qkp`
-- 🔴 **EXTERNAL - source page 72:** Payment Processing Profile — `https://docs.google.com/document/d/1bqCuJWjhRYZynB3dYJQxkal4hBgl0LA2/edit?pli=1#heading=h.ac34ieqk3qkp`
-
----
-
 [← Previous: End User Guide](End-User-Guide) · [Home](Home) · [Next: ACH Processing →](ACH-Processing)

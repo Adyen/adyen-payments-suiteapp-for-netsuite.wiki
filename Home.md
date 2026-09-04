@@ -69,21 +69,6 @@ This guide is designed for merchants using the Adyen SuiteApp for payment proces
 | [SuiteBundle Migration](SuiteBundle-Migration) | Processing SuiteBundle transactions through the SuiteApp |
 | [Release Notes](Release-Notes-and-Revision-History) | Release notes and revision history |
 
-> **Link policy:** Every clickable navigation link in this Wiki is internal. External references from the source document are non-clickable and marked with 🔴 for review.
-
----
-
-## External references from the source document
-
-> These are intentionally not clickable. They are marked red for review so the published Wiki keeps internal links only.
-
-- 🔴 **EXTERNAL - source page 6:** Credit/Debit Cards — `https://docs.adyen.com/plugins/netsuite/set-up-netsuite-customer-center#cards-payment-method-instance`
-- 🔴 **EXTERNAL - source page 6:** ACH Direct Debit — `https://docs.adyen.com/plugins/netsuite/set-up-netsuite-customer-center#ACH-direct-debit-instance`
-- 🔴 **EXTERNAL - source page 6:** Local Payment method — `https://docs.adyen.com/plugins/netsuite/set-up-netsuite-customer-center/#local-payment-method-hosted-checkout-payment-method-instance`
-- 🔴 **EXTERNAL - source page 6:** Klarna — `https://docs.adyen.com/plugins/netsuite/set-up-netsuite-customer-center#klarna-payment-method-instance`
-- 🔴 **EXTERNAL - source page 6:** (Deposit — `https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N1296349.html#Customer-Deposits`
-- 🔴 **EXTERNAL - source page 6:** NetSuite Payment Link — `https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_162516600357.html#Payment-Link`
-- 🔴 **EXTERNAL - source page 6:** SuiteCommerce My Account — `https://www.netsuite.com/portal/assets/pdf/ds-suitecommerce-myaccount.pdf`
 
 ---
 

@@ -351,12 +351,4 @@ To enable 3D Secure payments for your SuiteCommerce website:
 
 ---
 
-## External references from the source document
-
-> These are intentionally not clickable. They are marked red for review so the published Wiki keeps internal links only.
-
-- 🔴 **EXTERNAL - source page 34:** Adyen Payment Method — `https://docs.adyen.com/payment-methods/payment-method-types/`
-
----
-
 [← Previous: Admin Setup](Admin-Setup) · [Home](Home) · [Next: Email Alerts and Pay by Link →](Email-Alerts-and-Pay-by-Link)

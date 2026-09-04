@@ -277,12 +277,4 @@ Cash Refund using using ACH is similar to refunding Cash Refund - Refund, and Cu
 
 ---
 
-## External references from the source document
-
-> These are intentionally not clickable. They are marked red for review so the published Wiki keeps internal links only.
-
-- 🔴 **EXTERNAL - source page 76:** new ACH payment method — `https://docs.google.com/document/d/1M2nRtKJ10jDzou3-Hubrwi3G-6wmj514/edit#heading=h.fvcbrez06xzi`
-
----
-
 [← Previous: Payment Instrument ON](Payment-Instrument-ON) · [Home](Home) · [Next: Payment Card Tokenization →](Payment-Card-Tokenization)

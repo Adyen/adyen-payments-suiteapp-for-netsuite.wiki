@@ -103,7 +103,7 @@ Merchant Account ID The name of your Adyen merchant account for which the POS pa
 
 Production Endpoint Domain Prefix
 
-The live URL prefix from your Customer Area > Account> API URLs > Point of Sale. Example: 🔴 **EXTERNAL URL - not linked:** `https://pos-payment-test`. This field is not used when you check the TEST MODE above.
+The live URL prefix from your Customer Area > Account> API URLs > Point of Sale. Example: `pos-payment-test`. This field is not used when you check the TEST MODE above.
 
 Select: POS
 
@@ -181,19 +181,6 @@ To uninstall the SuiteApp, follow these steps:
 ![Instructional screenshot from source page 49](assets/page-049-image-041.png)
 
 2. Click on beside the SuiteApp and select Uninstall
-
----
-
-## External references from the source document
-
-> These are intentionally not clickable. They are marked red for review so the published Wiki keeps internal links only.
-
-- 🔴 **EXTERNAL - source page 46:** Customer Area — `https://ca-test.adyen.com/`
-- 🔴 **EXTERNAL - source page 46:** Step 1 — `https://docs.adyen.com/plugins/netsuite/set-up-point-of-sale#step-1-set-up-your-adyen-customer-area`
-- 🔴 **EXTERNAL - source page 47:** Customer Area — `https://ca-test.adyen.com/`
-- 🔴 **EXTERNAL - source page 48:** L in the Term Customer Area — `https://ca-test.adyen.com/`
-- 🔴 **EXTERNAL - source page 48:** POS Support team — `https://adyen.zendesk.com/agent`
-- 🔴 **EXTERNAL - source page 49:** Set up SCIS — `https://docs.adyen.com/plugins/netsuite/set-up-point-of-sale/#create-scis-payment-method-instance`
 
 ---
 
