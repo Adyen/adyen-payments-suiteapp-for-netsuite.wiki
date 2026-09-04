@@ -111,25 +111,12 @@ If you plan to accept Klarna payments, you must create a separate payment method
 
 1. Click Save
 
-Note:
-
-<img src="assets/page-034-image-025.png" alt="Information" width="24">
-
-1. Select Klarna in the "Klarna Payment Method" field on the Payment Process Profile, and also in the "Support Payment Methods" field on the Payment Process Profile.
-
-2. For all alternate payment methods used in SCA—such as Klarna - Customers will be presented with payment options available in their region. These options are determined by the payment methods enabled in your Adyen Customer Area. If you wish to limit the payment methods displayed to customers, you must enable only the required payment methods. Configuration Steps:
-
-1. Create a New Alternate Payment Method Record
-
-    - Navigate to the custom record type: Adyen Alternate Payment Method [customrecord_esad_ext_payment_method_app].
-    - Create a new record.
-2. Specify the Payment Method
-
-    - In the Payment Method field, select the specific payment method you wish to enable for SCA.
-3. Define Allowed Payment Method Types
-
-    - In the Adyen Payment Method Type field, enter one or more valid Adyen payment method types, referencing the official Adyen documentation: Adyen Payment Method Types.
-    - If enabling multiple payment method types (e.g., Klarna), separate each entry with a comma.
+<table>
+  <tr>
+    <td width="40" valign="top"><img src="assets/page-034-image-025.png" alt="Note" width="24"></td>
+    <td><strong>Note</strong><br><br>1. Select Klarna in the "Klarna Payment Method" field on the Payment Process Profile, and also in the "Support Payment Methods" field on the Payment Process Profile.<br><br>2. For all alternate payment methods used in SCA—such as Klarna - Customers will be presented with payment options available in their region. These options are determined by the payment methods enabled in your Adyen Customer Area. If you wish to limit the payment methods displayed to customers, you must enable only the required payment methods. Configuration Steps:<br><br>1. Create a New Alternate Payment Method Record - Navigate to the custom record type: Adyen Alternate Payment Method [customrecord_esad_ext_payment_method_app]. - Create a new record.<br><br>2. Specify the Payment Method - In the Payment Method field, select the specific payment method you wish to enable for SCA.<br><br>3. Define Allowed Payment Method Types - In the Adyen Payment Method Type field, enter one or more valid Adyen payment method types, referencing the official Adyen documentation: Adyen Payment Method Types. - If enabling multiple payment method types (e.g., Klarna), separate each entry with a comma.</td>
+  </tr>
+</table>
 
 ### Setup Payment Methods for Pay By Link
 
