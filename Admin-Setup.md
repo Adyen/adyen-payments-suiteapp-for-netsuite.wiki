@@ -255,7 +255,10 @@ After downloading the Chargeback Workflow bundle and the Adyen SuiteApp, you can
 
 Save.
 
-![Instructional screenshot from source page 16](assets/page-016-image-008.png)
+<p align="center">
+  <kbd><img src="assets/page-016-image-008.png" alt="Instructional screenshot from source page 16"></kbd>
+</p>
+<br>
 
 ### Setup Payment Processing Profile
 
@@ -353,7 +356,10 @@ To setup a Payment Processing Profile in NetSuite and connect your Adyen Custome
 </tr>
 </table>
 
-![Instructional screenshot from source page 22](assets/page-022-image-015.png)
+<p align="center">
+  <kbd><img src="assets/page-022-image-015.png" alt="Instructional screenshot from source page 22"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |
@@ -384,7 +390,10 @@ section to complete the remaining setup steps required for enabling re-authoriza
 
 1. In the Payment Information section, choose the supported payment methods you wish to enable. Each payment method can be added separately from its respective record.
 
-![Instructional screenshot from source page 24](assets/page-024-image-018.png)
+<p align="center">
+  <kbd><img src="assets/page-024-image-018.png" alt="Instructional screenshot from source page 24"></kbd>
+</p>
+<br>
 
 10.Currently, the following Gateway Request Types are supported:
 
@@ -395,11 +404,17 @@ section to complete the remaining setup steps required for enabling re-authoriza
 - Sale – A combination of an authorization request and a capture request in one operation.
 - Refund – Refunds previously captured funds.
 
-![Instructional screenshot from source page 25](assets/page-025-image-019.png)
+<p align="center">
+  <kbd><img src="assets/page-025-image-019.png" alt="Instructional screenshot from source page 25"></kbd>
+</p>
+<br>
 
 1. Tokenization must be enabled to create Tokens from Payment Cards or ACH or Alternate payment methods. In the Tokenization section, fill the following fields:
 
-![Instructional screenshot from source page 25](assets/page-025-image-020.png)
+<p align="center">
+  <kbd><img src="assets/page-025-image-020.png" alt="Instructional screenshot from source page 25"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |

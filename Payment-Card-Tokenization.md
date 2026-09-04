@@ -167,7 +167,10 @@ Cash Refund using Payment Card Token is similar to refunding Cash Refund - Refun
 </tr>
 </table>
 
-![Instructional screenshot from source page 93](assets/page-093-image-111.png)
+<p align="center">
+  <kbd><img src="assets/page-093-image-111.png" alt="Instructional screenshot from source page 93"></kbd>
+</p>
+<br>
 
 #### Checkout - Authorization
 
@@ -353,7 +356,10 @@ Note:
 
 14.Click Pay.
 
-![Instructional screenshot from source page 100](assets/page-100-image-127.png)
+<p align="center">
+  <kbd><img src="assets/page-100-image-127.png" alt="Instructional screenshot from source page 100"></kbd>
+</p>
+<br>
 
 #### Processing Payment Card tokens on Adyen Pay By Link on an Invoice
 

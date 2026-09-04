@@ -272,7 +272,10 @@ To enable 3D Secure payments for your SuiteCommerce website:
 2. Select your website and domain
 3. Click Configure
 
-![Instructional screenshot from source page 40](assets/page-040-image-033.png)
+<p align="center">
+  <kbd><img src="assets/page-040-image-033.png" alt="Instructional screenshot from source page 40"></kbd>
+</p>
+<br>
 
 1. Go to the Payment Instruments & Methods.
 
