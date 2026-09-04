@@ -48,13 +48,19 @@ To set up a separate payment method instance for the SCIS bundle:
 1. In your NetSuite account, go to Setup > Accounting > Accounting Lists > New.
 2. Select Payment method.
 
-![Instructional screenshot from source page 45](assets/page-045-image-037.png)
+<p align="center">
+  <kbd><img src="assets/page-045-image-037.png" alt="Instructional screenshot from source page 45"></kbd>
+</p>
+<br>
 
 3. Set TYPE to EMV.
 4. Select the DISPLAY IN WEBSITE checkbox.
 5. Go to Commerce > InStore > Payment Methods > New.
 
-![Instructional screenshot from source page 45](assets/page-045-image-038.png)
+<p align="center">
+  <kbd><img src="assets/page-045-image-038.png" alt="Instructional screenshot from source page 45"></kbd>
+</p>
+<br>
 
 6. Select the Payment method you created above.
 7. Fill all necessary fields

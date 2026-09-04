@@ -28,7 +28,10 @@ while completing the capture process for any authorizations previously created i
 
 1. Set the fields required for payment processing:
 
-![Instructional screenshot from source page 113](assets/page-113-image-143.png)
+<p align="center">
+  <kbd><img src="assets/page-113-image-143.png" alt="Instructional screenshot from source page 113"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |
@@ -56,7 +59,10 @@ while completing the capture process for any authorizations previously created i
 | **Payment Processing Profile** | Set to your Adyen SuiteApp Payment Processing Profile |
 | **Handling Mode** | Set to Process |
 
-![Instructional screenshot from source page 114](assets/page-114-image-144.png)
+<p align="center">
+  <kbd><img src="assets/page-114-image-144.png" alt="Instructional screenshot from source page 114"></kbd>
+</p>
+<br>
 
 1. Click Save
 
@@ -77,7 +83,10 @@ while completing the capture process for any authorizations previously created i
 
 1. Set the fields required for payment processing:
 
-![Instructional screenshot from source page 115](assets/page-115-image-146.png)
+<p align="center">
+  <kbd><img src="assets/page-115-image-146.png" alt="Instructional screenshot from source page 115"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |
@@ -94,7 +103,10 @@ Processing Payment Card on a Cash Refund with Suite App Payment Processing Profi
 
 1. Navigate to the Cash Sale record in NetSuite.
 
-![Instructional screenshot from source page 115](assets/page-115-image-147.png)
+<p align="center">
+  <kbd><img src="assets/page-115-image-147.png" alt="Instructional screenshot from source page 115"></kbd>
+</p>
+<br>
 
 1. Click the “Refund” button
 
@@ -102,7 +114,10 @@ Processing Payment Card on a Cash Refund with Suite App Payment Processing Profi
 
 1. Under the Billing tab > Payment, Ensure the following fields are filled;
 
-![Instructional screenshot from source page 116](assets/page-116-image-148.png)
+<p align="center">
+  <kbd><img src="assets/page-116-image-148.png" alt="Instructional screenshot from source page 116"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |

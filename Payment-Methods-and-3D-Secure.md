@@ -22,7 +22,10 @@ To setup the Credit/Debit Card Processing, the following steps must be completed
 2. Go to Setup > Accounting > Accounting Lists > New.
 3. Scroll down and Select Payment method.
 
-![Instructional screenshot from source page 30](assets/page-030-image-022.png)
+<p align="center">
+  <kbd><img src="assets/page-030-image-022.png" alt="Instructional screenshot from source page 30"></kbd>
+</p>
+<br>
 
 1. Set the following fields on the Payment method form
 
@@ -58,7 +61,10 @@ Payment Visuals: image url /images/icons/c reditcard/pmt_v isa.gif
 2. Go to Setup > Accounting > Accounting Lists > New.
 3. Select Payment method.
 
-![Instructional screenshot from source page 32](assets/page-032-image-023.png)
+<p align="center">
+  <kbd><img src="assets/page-032-image-023.png" alt="Instructional screenshot from source page 32"></kbd>
+</p>
+<br>
 
 1. Set the following fields on the Payment method form
 
@@ -85,7 +91,10 @@ If you plan to accept Klarna payments, you must create a separate payment method
 2. Go to Setup > Accounting > Accounting Lists > New.
 3. Select Payment method.
 
-![Instructional screenshot from source page 33](assets/page-033-image-024.png)
+<p align="center">
+  <kbd><img src="assets/page-033-image-024.png" alt="Instructional screenshot from source page 33"></kbd>
+</p>
+<br>
 
 1. Set the following fields on the Payment method form
 
@@ -128,7 +137,10 @@ Note:
 2. Go to Setup > Accounting > Accounting Lists > New.
 3. Select Payment method.
 
-![Instructional screenshot from source page 35](assets/page-035-image-026.png)
+<p align="center">
+  <kbd><img src="assets/page-035-image-026.png" alt="Instructional screenshot from source page 35"></kbd>
+</p>
+<br>
 
 1. Set the following fields on the Payment method form
 
@@ -151,7 +163,10 @@ Note:
 2. Go to Setup > Accounting > Accounting Lists > New.
 3. Select Payment method.
 
-![Instructional screenshot from source page 36](assets/page-036-image-027.png)
+<p align="center">
+  <kbd><img src="assets/page-036-image-027.png" alt="Instructional screenshot from source page 36"></kbd>
+</p>
+<br>
 
 1. Set the following fields on the Payment method form
 
@@ -178,7 +193,10 @@ Note: Pay By Reference works when Payment Instrument is turned on
 2. Go to Setup > Accounting > Accounting Lists > New.
 3. Select Payment method.
 
-![Instructional screenshot from source page 37](assets/page-037-image-029.png)
+<p align="center">
+  <kbd><img src="assets/page-037-image-029.png" alt="Instructional screenshot from source page 37"></kbd>
+</p>
+<br>
 
 1. Set the following fields on the Payment method form
 
@@ -201,7 +219,10 @@ Note: Pay By Reference works when Payment Instrument is turned on
 2. Go to Setup > Accounting > Accounting Lists > New.
 3. Select Payment method.
 
-![Instructional screenshot from source page 38](assets/page-038-image-030.png)
+<p align="center">
+  <kbd><img src="assets/page-038-image-030.png" alt="Instructional screenshot from source page 38"></kbd>
+</p>
+<br>
 
 1. Set the following fields on the Payment method form
 
@@ -229,7 +250,10 @@ Setup 3DS 2.0 on Payment Processing Profile
 
 1. Scroll down to Payment Information and under the Gateway Requests Types ensure authentication is selected
 
-![Instructional screenshot from source page 39](assets/page-039-image-031.png)
+<p align="center">
+  <kbd><img src="assets/page-039-image-031.png" alt="Instructional screenshot from source page 39"></kbd>
+</p>
+<br>
 
 1. Click Save.
 
@@ -254,7 +278,10 @@ To enable 3D Secure payments for your SuiteCommerce website:
 
 1. Select the Enable 3D Secure Payments checkbox.
 
-![Instructional screenshot from source page 40](assets/page-040-image-034.png)
+<p align="center">
+  <kbd><img src="assets/page-040-image-034.png" alt="Instructional screenshot from source page 40"></kbd>
+</p>
+<br>
 
 1. Select Save.
 

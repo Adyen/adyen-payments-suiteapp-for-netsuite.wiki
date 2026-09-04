@@ -18,7 +18,10 @@ Performing an Authorization on a credit card when saving a Sales Order.
 
 1. Set the fields required for payment processing:
 
-![Instructional screenshot from source page 108](assets/page-108-image-141.png)
+<p align="center">
+  <kbd><img src="assets/page-108-image-141.png" alt="Instructional screenshot from source page 108"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |
@@ -46,7 +49,10 @@ Processing Credit Card on a Standalone Cash Sale
 
 1. Set the fields required for payment processing:
 
-![Instructional screenshot from source page 110](assets/page-110-image-142.png)
+<p align="center">
+  <kbd><img src="assets/page-110-image-142.png" alt="Instructional screenshot from source page 110"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |

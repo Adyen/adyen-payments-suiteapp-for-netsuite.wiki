@@ -20,7 +20,10 @@ Processing ACH on a Sales Order.
 
 1. Set the fields required for payment processing:
 
-![Instructional screenshot from source page 76](assets/page-076-image-085.png)
+<p align="center">
+  <kbd><img src="assets/page-076-image-085.png" alt="Instructional screenshot from source page 76"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |
@@ -38,7 +41,10 @@ Processing ACH on a Sales Order.
 </tr>
 </table>
 
-![Instructional screenshot from source page 77](assets/page-077-image-087.png)
+<p align="center">
+  <kbd><img src="assets/page-077-image-087.png" alt="Instructional screenshot from source page 77"></kbd>
+</p>
+<br>
 
 1. Set the fields required for payment card:
 
@@ -67,7 +73,10 @@ Processing ACH on a Standalone Cash Sale
 
 1. Set the fields required for payment processing:
 
-![Instructional screenshot from source page 78](assets/page-078-image-088.png)
+<p align="center">
+  <kbd><img src="assets/page-078-image-088.png" alt="Instructional screenshot from source page 78"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |
@@ -88,7 +97,10 @@ Processing a Customer Deposit on a Sales Order with ACH payment method
 
 1. Set the fields required for payment processing:
 
-![Instructional screenshot from source page 79](assets/page-079-image-089.png)
+<p align="center">
+  <kbd><img src="assets/page-079-image-089.png" alt="Instructional screenshot from source page 79"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |
@@ -109,7 +121,10 @@ Applying a Customer Payment on an invoice using ACH payment method.
 
 1. Set the fields required for payment processing:
 
-![Instructional screenshot from source page 80](assets/page-080-image-090.png)
+<p align="center">
+  <kbd><img src="assets/page-080-image-090.png" alt="Instructional screenshot from source page 80"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |
@@ -132,7 +147,10 @@ Applying a Customer Payment on an invoice using ACH payment method.
 
 1. Under the Billing Tab fill the following Tab
 
-![Instructional screenshot from source page 80](assets/page-080-image-091.png)
+<p align="center">
+  <kbd><img src="assets/page-080-image-091.png" alt="Instructional screenshot from source page 80"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |
@@ -147,19 +165,31 @@ Applying a Customer Payment on an invoice using ACH payment method.
 
 Link
 
-![Instructional screenshot from source page 81](assets/page-081-image-092.png)
+<p align="center">
+  <kbd><img src="assets/page-081-image-092.png" alt="Instructional screenshot from source page 81"></kbd>
+</p>
+<br>
 
 1. The system displays a list of accepted payment methods to complete payment.
 
 1. Select ACH and fill out all necessary fields:
 
-![Instructional screenshot from source page 81](assets/page-081-image-093.png)
+<p align="center">
+  <kbd><img src="assets/page-081-image-093.png" alt="Instructional screenshot from source page 81"></kbd>
+</p>
+<br>
 
-![Instructional screenshot from source page 82](assets/page-082-image-094.png)
+<p align="center">
+  <kbd><img src="assets/page-082-image-094.png" alt="Instructional screenshot from source page 82"></kbd>
+</p>
+<br>
 
 1. Click Pay
 
-![Instructional screenshot from source page 82](assets/page-082-image-095.png)
+<p align="center">
+  <kbd><img src="assets/page-082-image-095.png" alt="Instructional screenshot from source page 82"></kbd>
+</p>
+<br>
 
 #### Processing ACH on Adyen Pay By Link on a Customer Deposit
 
@@ -182,19 +212,31 @@ Link
 
 1. And click on the Generated Adyen Pay By Link
 
-![Instructional screenshot from source page 83](assets/page-083-image-096.png)
+<p align="center">
+  <kbd><img src="assets/page-083-image-096.png" alt="Instructional screenshot from source page 83"></kbd>
+</p>
+<br>
 
 1. The system displays a list of accepted payment methods to complete payment.
 
-![Instructional screenshot from source page 84](assets/page-084-image-097.png)
+<p align="center">
+  <kbd><img src="assets/page-084-image-097.png" alt="Instructional screenshot from source page 84"></kbd>
+</p>
+<br>
 
 1. Enter Bank details for ACH payment method
 
-![Instructional screenshot from source page 84](assets/page-084-image-098.png)
+<p align="center">
+  <kbd><img src="assets/page-084-image-098.png" alt="Instructional screenshot from source page 84"></kbd>
+</p>
+<br>
 
 13.Click Pay.
 
-![Instructional screenshot from source page 85](assets/page-085-image-099.png)
+<p align="center">
+  <kbd><img src="assets/page-085-image-099.png" alt="Instructional screenshot from source page 85"></kbd>
+</p>
+<br>
 
 #### Processing ACH on Adyen Pay By Link on an Invoice
 
@@ -210,19 +252,31 @@ SUITEAPP PAY BY LINK CONFIG field.
 
 1. Go back to the saved invoice, Under Billing sub tab Click on the generated Payment Link
 
-![Instructional screenshot from source page 85](assets/page-085-image-100.png)
+<p align="center">
+  <kbd><img src="assets/page-085-image-100.png" alt="Instructional screenshot from source page 85"></kbd>
+</p>
+<br>
 
 1. System displays an Adyen Hosted Page to select an ACH as Payment method
 
-![Instructional screenshot from source page 86](assets/page-086-image-101.png)
+<p align="center">
+  <kbd><img src="assets/page-086-image-101.png" alt="Instructional screenshot from source page 86"></kbd>
+</p>
+<br>
 
 1. Select ACH payment method and add Bank details
 
-![Instructional screenshot from source page 86](assets/page-086-image-102.png)
+<p align="center">
+  <kbd><img src="assets/page-086-image-102.png" alt="Instructional screenshot from source page 86"></kbd>
+</p>
+<br>
 
 1. Click Pay
 
-![Instructional screenshot from source page 87](assets/page-087-image-103.png)
+<p align="center">
+  <kbd><img src="assets/page-087-image-103.png" alt="Instructional screenshot from source page 87"></kbd>
+</p>
+<br>
 
 #### Refund
 

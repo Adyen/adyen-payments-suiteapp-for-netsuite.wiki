@@ -195,7 +195,10 @@ This section comprises of the following steps:
 
 - Payment Instruments - This feature is not mandatory but we recommend enabling this feature to maximize its capabilities, as it supports both payment Instrument ON and OFF. For more info.
 
-![Instructional screenshot from source page 13](assets/page-013-image-003.png)
+<p align="center">
+  <kbd><img src="assets/page-013-image-003.png" alt="Instructional screenshot from source page 13"></kbd>
+</p>
+<br>
 
 ### Setup NetSuite Account Preferences
 
@@ -206,7 +209,10 @@ The table below outlines specific Accounting Preferences (Not Mandatory) that ca
 2. Navigate to the Items/Transactions tab.
 3. Under the Payment Processing field group, review and select the relevant preferences as needed and click Save.
 
-![Instructional screenshot from source page 14](assets/page-014-image-004.png)
+<p align="center">
+  <kbd><img src="assets/page-014-image-004.png" alt="Instructional screenshot from source page 14"></kbd>
+</p>
+<br>
 
 <table>
 <tr>
@@ -222,11 +228,17 @@ The NetSuite Chargeback Workflow Bundle directly supports the chargeback process
 1. Go to Customization > SuiteBundler > Search & Install Bundles.
 2. Search for the Chargeback Workflow Bundle (ID: 127355).
 
-![Instructional screenshot from source page 15](assets/page-015-image-006.png)
+<p align="center">
+  <kbd><img src="assets/page-015-image-006.png" alt="Instructional screenshot from source page 15"></kbd>
+</p>
+<br>
 
 1. Select Install.
 
-![Instructional screenshot from source page 15](assets/page-015-image-007.png)
+<p align="center">
+  <kbd><img src="assets/page-015-image-007.png" alt="Instructional screenshot from source page 15"></kbd>
+</p>
+<br>
 
 ### Install Adyen SuitePayments SuiteApp
 
@@ -253,11 +265,17 @@ To setup a Payment Processing Profile in NetSuite and connect your Adyen Custome
 
 1. From the List of Payment Gateway integrations, select Add Profile next to Adyen.
 
-![Instructional screenshot from source page 16](assets/page-016-image-009.png)
+<p align="center">
+  <kbd><img src="assets/page-016-image-009.png" alt="Instructional screenshot from source page 16"></kbd>
+</p>
+<br>
 
 1. In the Primary Information, fill the following fields
 
-![Instructional screenshot from source page 17](assets/page-017-image-010.png)
+<p align="center">
+  <kbd><img src="assets/page-017-image-010.png" alt="Instructional screenshot from source page 17"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |
@@ -274,7 +292,10 @@ To setup a Payment Processing Profile in NetSuite and connect your Adyen Custome
 
 1. In the Authentication Credentials section, fill the following fields:
 
-![Instructional screenshot from source page 18](assets/page-018-image-011.png)
+<p align="center">
+  <kbd><img src="assets/page-018-image-011.png" alt="Instructional screenshot from source page 18"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |
@@ -283,7 +304,10 @@ To setup a Payment Processing Profile in NetSuite and connect your Adyen Custome
 
 1. In the [ES] Adyen SuitePayment Main Config section, fill the following fields:
 
-![Instructional screenshot from source page 19](assets/page-019-image-012.png)
+<p align="center">
+  <kbd><img src="assets/page-019-image-012.png" alt="Instructional screenshot from source page 19"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |
@@ -306,7 +330,10 @@ To setup a Payment Processing Profile in NetSuite and connect your Adyen Custome
 
 1. In the Hosted Payments Page Configuration, fill the following fields:
 
-![Instructional screenshot from source page 21](assets/page-021-image-013.png)
+<p align="center">
+  <kbd><img src="assets/page-021-image-013.png" alt="Instructional screenshot from source page 21"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |
@@ -338,7 +365,10 @@ To setup a Payment Processing Profile in NetSuite and connect your Adyen Custome
 
 1. In the Reauthorization Configuration, fill the following fields:
 
-![Instructional screenshot from source page 23](assets/page-023-image-016.png)
+<p align="center">
+  <kbd><img src="assets/page-023-image-016.png" alt="Instructional screenshot from source page 23"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |

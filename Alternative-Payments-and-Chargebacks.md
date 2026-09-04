@@ -20,17 +20,29 @@ Pay by link.
 
 1. Choose Klarna as payment method
 
-![Instructional screenshot from source page 102](assets/page-102-image-130.png)
+<p align="center">
+  <kbd><img src="assets/page-102-image-130.png" alt="Instructional screenshot from source page 102"></kbd>
+</p>
+<br>
 
-![Instructional screenshot from source page 103](assets/page-103-image-131.png)
+<p align="center">
+  <kbd><img src="assets/page-103-image-131.png" alt="Instructional screenshot from source page 103"></kbd>
+</p>
+<br>
 
 1. Continue to External Checkout
 
-![Instructional screenshot from source page 103](assets/page-103-image-132.png)
+<p align="center">
+  <kbd><img src="assets/page-103-image-132.png" alt="Instructional screenshot from source page 103"></kbd>
+</p>
+<br>
 
 1. System displays Hosted external checkout Page to complete payment using Klarna as alternative payment method
 
-![Instructional screenshot from source page 104](assets/page-104-image-133.png)
+<p align="center">
+  <kbd><img src="assets/page-104-image-133.png" alt="Instructional screenshot from source page 104"></kbd>
+</p>
+<br>
 
 ### Performing Google Pay checkout in PBL
 
@@ -46,7 +58,10 @@ Navigate to Transaction > Sales > Sales Order
 
 1. Under the Billing Tab fill the following Tab
 
-![Instructional screenshot from source page 105](assets/page-105-image-134.png)
+<p align="center">
+  <kbd><img src="assets/page-105-image-134.png" alt="Instructional screenshot from source page 105"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |
@@ -74,7 +89,10 @@ Navigate to Transaction > Sales > Sales Order
 </tr>
 </table>
 
-![Instructional screenshot from source page 105](assets/page-105-image-136.png)
+<p align="center">
+  <kbd><img src="assets/page-105-image-136.png" alt="Instructional screenshot from source page 105"></kbd>
+</p>
+<br>
 
 ### Performing Ali Pay checkout in PBL
 
@@ -88,7 +106,10 @@ Navigate to Transaction > Sales > Sales Order
 
 12.Under the Billing Tab fill the following Tab
 
-![Instructional screenshot from source page 106](assets/page-106-image-137.png)
+<p align="center">
+  <kbd><img src="assets/page-106-image-137.png" alt="Instructional screenshot from source page 106"></kbd>
+</p>
+<br>
 
 | Field | Description |
 | --- | --- |
@@ -116,7 +137,10 @@ Navigate to Transaction > Sales > Sales Order
 </tr>
 </table>
 
-![Instructional screenshot from source page 107](assets/page-107-image-139.png)
+<p align="center">
+  <kbd><img src="assets/page-107-image-139.png" alt="Instructional screenshot from source page 107"></kbd>
+</p>
+<br>
 
 ## Chargeback Notifications
 
@@ -124,7 +148,10 @@ Navigate to Transaction > Sales > Sales Order
 
 To view your chargebacks in the NetSuite Customer Center, go to Transactions > Management > View chargeback notifications.
 
-![Instructional screenshot from source page 107](assets/page-107-image-140.png)
+<p align="center">
+  <kbd><img src="assets/page-107-image-140.png" alt="Instructional screenshot from source page 107"></kbd>
+</p>
+<br>
 
 ---
 
