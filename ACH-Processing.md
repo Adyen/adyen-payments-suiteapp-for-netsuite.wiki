@@ -47,11 +47,13 @@ Handling Mode Set to Process
 
 
 
-<img src="assets/page-077-image-086.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-077-image-086.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> You can create an ACH payment method on Customer record 1. Navigate to List > Relationship > Customer 2. Click on View on the customer you want to add a ACH 3. Under the Financial sub-tab, navigate to Payment Instruments and click New ACH</td>
+</tr>
+</table>
 
-
-
-Note: You can create an ACH payment method on Customer record 1. Navigate to List > Relationship > Customer 2. Click on View on the customer you want to add a ACH 3. Under the Financial sub-tab, navigate to Payment Instruments and click New ACH
 
 
 ![Instructional screenshot from source page 77](assets/page-077-image-087.png)

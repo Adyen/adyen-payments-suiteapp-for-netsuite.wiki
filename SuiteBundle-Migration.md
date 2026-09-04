@@ -81,11 +81,13 @@ Handling Mode Set to Process
 1. Click Save
 
 
-<img src="assets/page-114-image-145.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-114-image-145.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> If you are capturing transactions in the SuiteApp that were authorized in the SuiteBundle automatically, ensure that a script or workflow is deployed to update the Payment Processing Profile field on the Cash Sale record so that it references the SuiteApp’s Payment Processing Profile.</td>
+</tr>
+</table>
 
-
-
-Note: If you are capturing transactions in the SuiteApp that were authorized in the SuiteBundle automatically, ensure that a script or workflow is deployed to update the Payment Processing Profile field on the Cash Sale record so that it references the SuiteApp’s Payment Processing Profile.
 
 
 

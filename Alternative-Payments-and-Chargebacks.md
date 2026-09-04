@@ -98,11 +98,13 @@ Handling Mode Set to Process
 1. continue the process and Click Pay
 
 
-<img src="assets/page-105-image-135.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-105-image-135.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> If the alternate payment method (APM) is tokenized during checkout through Pay By Link (PBL) or SuiteCommerce Advanced (SCA), a General Token Payment Instrument is created on the customer record under the Financial tab. The Payment Instrument will display the payment method type as its display name.</td>
+</tr>
+</table>
 
-
-
-Note: If the alternate payment method (APM) is tokenized during checkout through Pay By Link (PBL) or SuiteCommerce Advanced (SCA), a General Token Payment Instrument is created on the customer record under the Financial tab. The Payment Instrument will display the payment method type as its display name.
 
 
 ![Instructional screenshot from source page 105](assets/page-105-image-136.png)
@@ -155,11 +157,13 @@ Handling Mode Set to Process
 18.continue the process and Click Pay
 
 
-<img src="assets/page-106-image-138.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-106-image-138.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> If the alternate payment method (APM) is tokenized during checkout through Pay By Link (PBL) or SuiteCommerce Advanced (SCA), a General Token Payment Instrument is created on the customer record under the Financial tab. The Payment Instrument will display the payment method type as its display name.</td>
+</tr>
+</table>
 
-
-
-Note: If the alternate payment method (APM) is tokenized during checkout through Pay By Link (PBL) or SuiteCommerce Advanced (SCA), a General Token Payment Instrument is created on the customer record under the Financial tab. The Payment Instrument will display the payment method type as its display name.
 
 
 

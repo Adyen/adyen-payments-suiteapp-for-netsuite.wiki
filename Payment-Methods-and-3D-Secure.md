@@ -345,11 +345,13 @@ authentication is selected
 1. Click Save.
 
 
-<img src="assets/page-039-image-032.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-039-image-032.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> The Above Setup instructions is to enable the 3DS 2.0 functionality for Payment Link and Pay By Link. To enable 3DS 2.0 for SuiteCommerce Advanced and SuiteCommerce My Account, ensure the below additional steps are configured.</td>
+</tr>
+</table>
 
-
-
-Note: The Above Setup instructions is to enable the 3DS 2.0 functionality for Payment Link and Pay By Link. To enable 3DS 2.0 for SuiteCommerce Advanced and SuiteCommerce My Account, ensure the below additional steps are configured.
 
 ## Set up 3D Secure for SuiteCommerce Websites
 
@@ -376,11 +378,13 @@ To enable 3D Secure payments for your SuiteCommerce website:
 1. Select Save.
 
 
-<img src="assets/page-040-image-035.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-040-image-035.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> NetSuite 3D Secure 1.0, a former method for enhancing payment security, is no longer supported. Support for 3D Secure 1.0 ended on October 15, 2022, according to Oracle.</td>
+</tr>
+</table>
 
-
-
-Note: NetSuite 3D Secure 1.0, a former method for enhancing payment security, is no longer supported. Support for 3D Secure 1.0 ended on October 15, 2022, according to Oracle.
 
 ---
 

@@ -7,11 +7,13 @@
 ### Back Office processing
 
 
-<img src="assets/page-087-image-104.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-087-image-104.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> You can tokenize any payment card created on a transaction record under the Billing tab by enabling “REPLACE PAYMENT CARD BY TOKEN“ on the Adyen Payment Processing Profile.</td>
+</tr>
+</table>
 
-
-
-Note: You can tokenize any payment card created on a transaction record under the Billing tab by enabling “REPLACE PAYMENT CARD BY TOKEN“ on the Adyen Payment Processing Profile.
 
 #### Creating Payment Card Token on the Customer Record
 
@@ -205,11 +207,13 @@ Cash Refund using Payment Card Token is similar to refunding Cash Refund - Refun
 ### SuiteCommerce Advanced (SCA)
 
 
-<img src="assets/page-093-image-110.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-093-image-110.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> You can tokenize any payment card created via SCA by enabling REPLACE PAYMENT CARD BY TOKEN on the Adyen Payment Processing Profile.</td>
+</tr>
+</table>
 
-
-
-Note: You can tokenize any payment card created via SCA by enabling REPLACE PAYMENT CARD BY TOKEN on the Adyen Payment Processing Profile.
 
 
 ![Instructional screenshot from source page 93](assets/page-093-image-111.png)
@@ -294,11 +298,13 @@ Processing an Invoice in SuiteCommerce My Account using a Credit card:
 1. Click Add and Submit
 
 
-<img src="assets/page-096-image-117.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-096-image-117.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> You can view the stored payment card tokens in the Setting Tab of SuiteCommerce My Account, In the Setting, Navigate to Credit Cards and stored Payment Cards are available to view.</td>
+</tr>
+</table>
 
-
-
-Note: You can view the stored payment card tokens in the Setting Tab of SuiteCommerce My Account, In the Setting, Navigate to Credit Cards and stored Payment Cards are available to view.
 
 
 ![Instructional screenshot from source page 96](assets/page-096-image-118.png)

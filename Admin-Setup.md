@@ -93,11 +93,13 @@ You can begin your integration using your test account while awaiting approval f
 ## Setup your Adyen Customer Area
 
 
-<img src="assets/page-010-image-001.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-010-image-001.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> Before configuring the Adyen Customer Area, please contact the Adyen support team here.</td>
+</tr>
+</table>
 
-
-
-Note: Before configuring the Adyen Customer Area, please contact the Adyen support team here.
 
 To successfully set up your Adyen Customer Area, ensure the following steps are completed:
 
@@ -130,11 +132,13 @@ Complete the following steps to setup Webhooks:
 1. In your Customer Area, go to Developers > Webhooks
 
 
-<img src="assets/page-011-image-002.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-011-image-002.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> We recommend configuring Webhooks for your company account. This ensures that you do not have duplicate webhook configurations, and improves performance.</td>
+</tr>
+</table>
 
-
-
-Note: We recommend configuring Webhooks for your company account. This ensures that you do not have duplicate webhook configurations, and improves performance.
 
 2. Select Webhook. 3. From the list of Webhooks, next to Standard Webhook, select Add. 4. Under General, configure the following:
 
@@ -217,11 +221,13 @@ needed and click Save.
 
 
 
-<img src="assets/page-014-image-005.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-014-image-005.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> For more information about these preferences see Oracle NetSuite’s help article on Items/Transactions Account Preferences.</td>
+</tr>
+</table>
 
-
-
-Note: For more information about these preferences see Oracle NetSuite’s help article on Items/Transactions Account Preferences.
 
 
 
@@ -442,11 +448,13 @@ HMAC Key Entry Log in to your Customer Area. Go to Developers > Webhooks Search 
 1. In the Pay by Link Configuration section, fill the following fields:
 
 
-<img src="assets/page-022-image-014.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-022-image-014.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> Configure the Pay By Link settings based on your SuiteApp, making sure to use a naming convention that clearly differentiates it from the SuiteApp Payment Processing Profile.</td>
+</tr>
+</table>
 
-
-
-Note: Configure the Pay By Link settings based on your SuiteApp, making sure to use a naming convention that clearly differentiates it from the SuiteApp Payment Processing Profile.
 
 
 ![Instructional screenshot from source page 22](assets/page-022-image-015.png)
@@ -623,11 +631,13 @@ Reauthorization can be performed in three ways:
 Across all three re-authorization methods, the core business logic remains consistent: the system must first attempt a re-authorization. If the re-authorization is successful, the original (initial) authorization is then promptly cancelled to prevent duplicate holds or charges on the Customer’s payment method. However, if the reauthorization attempt fails for any reason, the original authorization remains active and is not cancelled. This ensures that there is always a valid authorization in place and avoids any disruption in payment processing.
 
 
-<img src="assets/page-029-image-021.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-029-image-021.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> 1. Reauthorization is only applicable to Payment Instrument ON (PI ON). 2. Ensure that the Adyen-NetSuite integration is configured as per Adyen Docs. 3. Automatic re-authorisation is only supported for one-world account. 4. The type of NetSuite Payment Methods supported for Re-Authorization are:</td>
+</tr>
+</table>
 
-
-
-Note: 1. Reauthorization is only applicable to Payment Instrument ON (PI ON). 2. Ensure that the Adyen-NetSuite integration is configured as per Adyen Docs. 3. Automatic re-authorisation is only supported for one-world account. 4. The type of NetSuite Payment Methods supported for Re-Authorization are:
 
 ● Payment Card ● Payment Card Token ● General Token
 

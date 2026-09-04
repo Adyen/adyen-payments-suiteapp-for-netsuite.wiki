@@ -38,11 +38,13 @@ Handling Mode Set to Process
 1. Click Save
 
 
-<img src="assets/page-052-image-043.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-052-image-043.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> You can also create a Payment Card on the Customer Record. 1. Navigate to List > Relationship > Customer</td>
+</tr>
+</table>
 
-
-
-Note: You can also create a Payment Card on the Customer Record. 1. Navigate to List > Relationship > Customer
 
 1. Click on View on the customer you want to add a payment card
 
@@ -376,11 +378,13 @@ Handling Mode Set to Process
 1. Click Pay
 
 
-<img src="assets/page-061-image-057.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-061-image-057.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> Optional If authentication for 3DS 2.0 is enabled in Payment Processing Profile, the User may be subjected to a challenge by the issuing bank</td>
+</tr>
+</table>
 
-
-
-Note: Optional If authentication for 3DS 2.0 is enabled in Payment Processing Profile, the User may be subjected to a challenge by the issuing bank
 
 
 
@@ -467,11 +471,13 @@ Handling Mode Set to Process
 1. Click Pay.
 
 
-<img src="assets/page-065-image-066.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-065-image-066.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> Optional If authentication for 3DS 2.0 is enabled in Payment Processing Profile, the User may be subjected to a challenge by the issuing bank</td>
+</tr>
+</table>
 
-
-
-Note: Optional If authentication for 3DS 2.0 is enabled in Payment Processing Profile, the User may be subjected to a challenge by the issuing bank
 
 
 
@@ -536,11 +542,13 @@ SUITEAPP PAY BY LINK CONFIG field.
 1. Click Pay
 
 
-<img src="assets/page-069-image-073.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-069-image-073.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> Optional If authentication for 3DS 2.0 is enabled in Payment Processing Profile, the User may be subjected to a challenge by the issuing bank</td>
+</tr>
+</table>
 
-
-
-Note: Optional If authentication for 3DS 2.0 is enabled in Payment Processing Profile, the User may be subjected to a challenge by the issuing bank
 
 
 
@@ -593,11 +601,13 @@ Performing a Credit Card Authorization SuiteCommerce Advanced (SCA)
 1. This will trigger the Authorization function.
 
 
-<img src="assets/page-072-image-078.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-072-image-078.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> Optional, If authentication for 3DS 2.0 is enabled in Payment Processing Profile, the User may be subjected to a challenge by the issuing bank</td>
+</tr>
+</table>
 
-
-
-Note: Optional, If authentication for 3DS 2.0 is enabled in Payment Processing Profile, the User may be subjected to a challenge by the issuing bank
 
 
 ![Instructional screenshot from source page 72](assets/page-072-image-079.png)

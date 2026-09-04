@@ -11,11 +11,13 @@
 network. For more information, refer to our point-of-sale network recommendations.
 
 
-<img src="assets/page-044-image-036.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-044-image-036.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> Our SCIS integration supports the following payment terminals: e280, e285, M400, P400 Plus, V400c, and V400m.</td>
+</tr>
+</table>
 
-
-
-Note: Our SCIS integration supports the following payment terminals: e280, e285, M400, P400 Plus, V400c, and V400m.
 
 You can setup POS by following below steps:
 
@@ -161,11 +163,13 @@ Caution: Uninstalling the SuiteBundle will permanently remove all bundle-related
 instances, including any associated custom records. It will also inactivate the SuiteBundle Payment Processing Profile. If you are using SuiteCommerce InStore (SCIS), uninstalling the SuiteBundle will delete all terminal results. Additionally, the re-authorization process will no longer be able to void any previous transactions once they are re-authorized.
 
 
-<img src="assets/page-049-image-040.png" alt="Information" width="24">
+<table>
+<tr>
+<td width="40"><img src="assets/page-049-image-040.png" alt="Information" width="24"></td>
+<td><strong>Note:</strong> The SuiteApp contains similar objects to those in the SuiteBundle, but with different NetSuite internal IDs. However, the SuiteApp includes built-in logic that displays only the fields relevant to the user, based on the Payment Processing Profile selected for processing the payment.</td>
+</tr>
+</table>
 
-
-
-Note: The SuiteApp contains similar objects to those in the SuiteBundle, but with different NetSuite internal IDs. However, the SuiteApp includes built-in logic that displays only the fields relevant to the user, based on the Payment Processing Profile selected for processing the payment.
 
 ### Uninstalling the SuiteApp
 
