@@ -15,7 +15,7 @@ Back Office Processing
 - Customer Deposit - Sale
 - Customer Payment - Sale
 - Refund - Cash Refund
-- Customer Refund - Pay By Ref
+- [Customer Refund - Pay By Ref](Payment-Instrument-ON#customer-refund---pay-by-ref)
 - Void Authorization Adyen Pay by Link
 - Sales Order - Authorization
 - Customer Deposit - Sale
@@ -26,7 +26,7 @@ Back Office Processing
 SuiteCommerce My Account
 - Accept Customer Payment via Credit Card on an Invoice Automated Clearing House (ACH)
 
-- Sales Order - Sale
+- [Sales Order - Sale](ACH-Processing#sales-order---sale)
 - Standalone Cash Sale - Sale
 - Customer Deposit - Sale
 - Customer Payment - Sale
@@ -41,7 +41,7 @@ External Payment Checkout SuiteCommerce Advanced
 
 Back Office processing
 - Sales Order - Authorization
-- Cash Sale - Capture
+- [Cash Sale - Capture](Payment-Card-Tokenization#cash-sale---capture)
 - Customer Deposit - Sale
 - Customer Payment - Sale
 - Refund Alternative Payment Processing (EXT CHECKOUT)
@@ -63,7 +63,7 @@ Back Office Processing
 Feature Components Use Case Credit Card Processing Processing
 
 - Sales Order - Authorization
-- Cash Sale - Capture
+- [Cash Sale - Capture](Payment-Card-Tokenization#cash-sale---capture)
 
 ---
 

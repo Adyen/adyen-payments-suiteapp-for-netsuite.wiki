@@ -90,7 +90,7 @@ You can begin your integration using your test account while awaiting approval f
 
 1. Setup your Adyen Customer Area
 2. Setup your NetSuite Customer Account
-3. Setup Pay by Link
+3. [Setup Pay by Link](#set-up-pay-by-link)
 4. Setup In-person Payment
 
 ## Setup your Adyen Customer Area
@@ -104,9 +104,9 @@ You can begin your integration using your test account while awaiting approval f
 
 To successfully set up your Adyen Customer Area, ensure the following steps are completed:
 
-1. Setup your API Credentials
-2. Setup Capture Delay
-3. Setup Webhooks
+1. [Setup your API Credentials](#setup-your-api-credentials)
+2. [Setup Capture Delay](#setup-capture-delay)
+3. [Setup Webhooks](#setup-webhooks)
 
 ### Setup your API credentials
 
@@ -174,17 +174,17 @@ Encryption protocol TLSv.1.2
 
 To set up the Adyen plugin for NetSuite, complete the steps below:
 
-1. Enable Features
+1. [Enable Features](#enable-features)
 
 1. Setup NetSuite Account Preferences (Not Mandatory)
 
-1. Install NetSuite Chargeback Workflow Bundle
+1. [Install NetSuite Chargeback Workflow Bundle](#install-netsuite-chargeback-workflow-bundle)
 
-1. Install Adyen SuitePayments SuiteApp
+1. [Install Adyen SuitePayments SuiteApp](#install-adyen-suitepayments-suiteapp)
 
-1. Enable Adyen SuitePayments SuiteApp Plug-in
+1. [Enable Adyen SuitePayments SuiteApp Plug-in](#enable-adyen-suitepayments-suiteapp-plug-in)
 
-1. Setup Payment Processing Profile
+1. [Setup Payment Processing Profile](#setup-payment-processing-profile)
 
 1. SuiteApp Upgrades
 

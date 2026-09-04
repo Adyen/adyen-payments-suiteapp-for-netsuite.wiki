@@ -20,18 +20,18 @@ You can setup POS by following below steps:
 
 1. Set up your Adyen Customer Area: We recommend creating a separate Adyen Merchant account for your POS processing and payment processing profile in NetSuite. If you operate multiple physical stores, you can link these to one merchant account, using the ‘storeID’ to identify the individual store location. To successfully set up your Adyen Customer Area, ensure to set up API credentials.
 
-2. Setup your NetSuite Customer Account
-3. Setup Webhooks
-4. Enter the postback URL in the Terminal API settings
+2. [Setup your NetSuite Customer Account](#set-up-your-netsuite-customer-account)
+3. [Setup Webhooks](Admin-Setup#setup-webhooks)
+4. [Enter the postback URL in the Terminal API settings](#enter-the-postback-url-in-the-terminal-api-settings)
 
 ### Set up your NetSuite Customer Account
 
 To set up POS processing in NetSuite:
 
-1. Enable Shipping Routes.
-2. Create a SCIS payment method instance.
-3. Create a payment processing profile.
-4. Set up device IDs.
+1. [Enable Shipping Routes](#enable-shipping-routes).
+2. [Create a SCIS payment method instance](#create-a-scis-payment-method-instance).
+3. [Create a payment processing profile](#create-a-payment-processing-profile).
+4. [Set up device IDs](#set-up-device-ids).
 
 #### Enable Shipping Routes
 
@@ -153,7 +153,7 @@ Processing Profile Example: ["https:\/\/system.netsuite.com\/payments\/postback?
 
 This section provides key information for Merchants who have both the SuiteBundle and SuiteApp installed and are migrating from SuiteBundle to SuiteApp. After installing the SuiteApp, ensure it is properly configured by following the steps outlined below.
 
-1. Set up Payment Processing Profile
+1. [Set up Payment Processing Profile](Admin-Setup#setup-payment-processing-profile)
 2. Set up Pay By Link config Record
 3. Set up SCIS (if applicable)
 4. Processing payments through SuiteApp

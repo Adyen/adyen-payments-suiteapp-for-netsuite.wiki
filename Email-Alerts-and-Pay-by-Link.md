@@ -57,8 +57,8 @@ You can use the Pay by Link feature of Adyen in NetSuite to offer payment links 
 
 1. Create a Pay by Link Payment Method.
 2. Configure Pay by Link in your Payment Processing Profile.
-3. Configure Pay by Link in Custom Preferences.
-4. Configure Pay by Link Record Configuration.
+3. [Configure Pay by Link in Custom Preferences](#configure-pay-by-link-in-custom-preferences).
+4. [Configure Pay by Link Record Configuration](#configure-pay-by-link-record-configuration).
 
 ### Configure Pay by Link in Custom Preferences
 
