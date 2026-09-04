@@ -8,7 +8,7 @@
 
 | Document detail | Value |
 |---|---|
-| Plug-in Release Version | 2.X.XX |
+| Plug-in Release Version | 2.0.11 |
 | Document Version | v.2 |
 
 ## Introduction
