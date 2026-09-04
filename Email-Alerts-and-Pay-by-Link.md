@@ -12,39 +12,58 @@ Notification exceptions
 
 In extremely rare scenarios, for example when a capture failed after we sent it to the bank/third-party processor, a payment status change cannot be reflected in NetSuite. To keep your NetSuite and Adyen back ends synchronized, you need to manually update the order in NetSuite.
 
-
-
 Though extremely rare, these scenarios may happen, and taking the appropriate action can be valuable to your business processing.
 
 To receive emails informing you when a transaction needs to be manually updated:
 
-1. Log in to your NetSuite Account 2. Go to Transactions > Management > View Gateway Asynchronous Notifications. 3. In the top-right corner of the page, select Search, and then Create Saved Search. 4. In the Criteria tab, in the FILTER list:
+1. Log in to your NetSuite Account
+2. Go to Transactions > Management > View Gateway Asynchronous Notifications.
+3. In the top-right corner of the page, select Search, and then Create Saved Search.
+4. In the Criteria tab, in the FILTER list:
 
-● Select Validate Postback Status and set it to any of: Accept. ● Select Error and set it to: is not empty. ● Select Date, and set it to the period for which you'd like to receive the alerts. ● We recommend that you select on to: today. 5. Go to the Email tab:
+    - Select Validate Postback Status and set it to any of: Accept.
+    - Select Error and set it to: is not empty.
+    - Select Date, and set it to the period for which you'd like to receive the alerts.
+    - We recommend that you select on to: today.
+5. Go to the Email tab:
 
-● In the Specific Recipients tab, enter the recipients for the scheduled emails. ● Select the SEND EMAILS ACCORDING TO SCHEDULE checkbox. ● In the Schedule tab, define the schedule for receiving the emails. ● We recommend using DAILY EVENT, in combination with either Repeat every 1 day(s), or Repeat every weekday. 6. Select Save & Run.
+    - In the Specific Recipients tab, enter the recipients for the scheduled emails.
+    - Select the SEND EMAILS ACCORDING TO SCHEDULE checkbox.
+    - In the Schedule tab, define the schedule for receiving the emails.
+    - We recommend using DAILY EVENT, in combination with either Repeat every 1 day(s), or Repeat every weekday.
+6. Select Save & Run.
 
 ### Payment Event exceptions
 
 To receive emails informing you when a transaction was rejected:
 
-1. Log in to your NetSuite Customer Center. 2. Go to Transactions > Management > View Payment Events. 3. In the top-right corner of the page, select Search, and then Create Saved Search. 4. In the Criteria tab, in the FILTER list:
+1. Log in to your NetSuite Customer Center.
+2. Go to Transactions > Management > View Payment Events.
+3. In the top-right corner of the page, select Search, and then Create Saved Search.
+4. In the Criteria tab, in the FILTER list:
 
-● Select Payment Event Result and set it to any of: Reject and Payment Hold. ● Select Payment Event Date and set it to the period for which you'd like to receive the alerts. 5. Go to the Email tab:
+    - Select Payment Event Result and set it to any of: Reject and Payment Hold.
+    - Select Payment Event Date and set it to the period for which you'd like to receive the alerts.
+5. Go to the Email tab:
 
-● In the Specific Recipients tab, enter the recipients for the scheduled emails. ● Select the SEND EMAILS ACCORDING TO SCHEDULE checkbox. ● In the Schedule tab, define the schedule for receiving the emails. 6. Select Save & Run.
-
-
+    - In the Specific Recipients tab, enter the recipients for the scheduled emails.
+    - Select the SEND EMAILS ACCORDING TO SCHEDULE checkbox.
+    - In the Schedule tab, define the schedule for receiving the emails.
+6. Select Save & Run.
 
 ## Setup Pay by Link feature
 
 You can use the Pay by Link feature of Adyen in NetSuite to offer payment links as a payment method when you generate an invoice or sales order in NetSuite. A payment link is a URL that will take your customer to an Adyen-hosted payment page to make the payment. Follow the below steps to setup Pay By Link feature in NetSuite:
 
-1. Create a Pay by Link Payment Method. 2. Configure Pay by Link in your Payment Processing Profile. 3. Configure Pay by Link in Custom Preferences. 4. Configure Pay by Link Record Configuration.
+1. Create a Pay by Link Payment Method.
+2. Configure Pay by Link in your Payment Processing Profile.
+3. Configure Pay by Link in Custom Preferences.
+4. Configure Pay by Link Record Configuration.
 
 ### Configure Pay by Link in Custom Preferences
 
-1. Go to Setup > Company > General Preferences. 2. Configure the following fields in the Custom Preferences tab:
+1. Go to Setup > Company > General Preferences.
+2. Configure the following fields in the Custom Preferences tab:
 
 Field Description
 
@@ -66,13 +85,13 @@ Pay By Link: Payment Method 3
 
 Select a payment method in a payment profile that uses Pay by Link.
 
-
-
 ### Configure Pay by Link Record Configuration
 
-1. Go to Customization > Lists, Records & Fields > Record Types. 2. Find [ES] Adyen Pay by Link Config(Customrecord_esad_paybylink_cfg_app) and select
+1. Go to Customization > Lists, Records & Fields > Record Types.
+2. Find [ES] Adyen Pay by Link Config(Customrecord_esad_paybylink_cfg_app) and select
 
-New Record in the same row. 3. Configure the following fields:
+New Record in the same row.
+3. Configure the following fields:
 
 Field Description
 
@@ -84,7 +103,8 @@ Enter the record ID for the Payment Processing Profile (PPP).
 
 To find the record ID:
 
-1. Go to Setup > Accounting > Payment Processing Profiles. 2. Select View for the PPP you use for Pay by Link. The ID is the last number in the URL. For example, in the URL example.app.netsuite.com/app/setup/ creditcardsetup.nl?id=5, the ID is 5.
+1. Go to Setup > Accounting > Payment Processing Profiles.
+2. Select View for the PPP you use for Pay by Link. The ID is the last number in the URL. For example, in the URL example.app.netsuite.com/app/setup/ creditcardsetup.nl?id=5, the ID is 5.
 
 Subsidiary Select the subsidiary assigned to the PPP.
 
@@ -92,7 +112,9 @@ Adyen SuitePayment Config Select the SuitePayment Config ID.
 
 To find the Config ID:
 
-1. Go to Setup > Accounting > Payment Processing Profiles. 2. Select View for the PPP you use for Pay by Link. 3. Find the CONFIGURATION LINK and select Open Configuration. The ID is the last number in the URL. For example, in the URL example.app.netsuite.com/app/common/cust om/ custrecordentry.nl?rectype=311&id=39602, the ID is 39602.
+1. Go to Setup > Accounting > Payment Processing Profiles.
+2. Select View for the PPP you use for Pay by Link.
+3. Find the CONFIGURATION LINK and select Open Configuration. The ID is the last number in the URL. For example, in the URL example.app.netsuite.com/app/common/cust om/ custrecordentry.nl?rectype=311&id=39602, the ID is 39602.
 
 ---
 

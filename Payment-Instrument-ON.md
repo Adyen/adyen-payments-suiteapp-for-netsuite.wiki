@@ -18,10 +18,7 @@ Performing an Authorization on a credit card when saving a Sales Order.
 
 1. Set the fields required for payment processing:
 
-
 ![Instructional screenshot from source page 52](assets/page-052-image-042.png)
-
-
 
 Field Description
 
@@ -37,7 +34,6 @@ Handling Mode Set to Process
 
 1. Click Save
 
-
 <table>
 <tr>
 <td width="40"><img src="assets/page-052-image-043.png" alt="Information" width="24"></td>
@@ -45,19 +41,13 @@ Handling Mode Set to Process
 </tr>
 </table>
 
-
 1. Click on View on the customer you want to add a payment card
 
 1. Under the Financial sub-tab, navigate to Payment Instruments and click New Payment
 
 Card
 
-
-
-
 ![Instructional screenshot from source page 53](assets/page-053-image-044.png)
-
-
 
 1. Set the fields required for payment card:
 
@@ -80,8 +70,6 @@ Payment Card Number Enter the card number
 Expiration Date Enter the card expiration date
 
 Card Brand Enter the brand of the card (e.g. Visa)
-
-
 
 Card Type Select the type - Credit or Debit
 
@@ -117,10 +105,7 @@ Profile
 
 Handling Mode Set to Process
 
-
 ![Instructional screenshot from source page 54](assets/page-054-image-045.png)
-
-
 
 1. Click Save
 
@@ -130,16 +115,11 @@ Processing Credit Card on a Standalone Cash Sale
 
 1. Navigate to Transactions > Sales > Enter Cash Sale.
 
-
-
 1. Complete the Sales Order form
 
 1. Set the fields required for payment processing:
 
-
 ![Instructional screenshot from source page 55](assets/page-055-image-046.png)
-
-
 
 Field Description
 
@@ -173,16 +153,11 @@ Set to your Adyen Payment Processing Profile
 
 Payment Processing Profile
 
-
-
 Field Description
 
 Handling Mode Set to Process
 
-
 ![Instructional screenshot from source page 56](assets/page-056-image-047.png)
-
-
 
 1. Click Save
 
@@ -192,9 +167,7 @@ Accepting a Customer Payment with Sale Payment Operation.
 
 1. Navigate to Transaction > Customer > Accept Customer Payment
 
-1. Complete the Payment form (Include Payment Amount and select an Invoice the Amount
-
-would apply to)
+1. Complete the Payment form (Include Payment Amount and select an Invoice the Amount would apply to)
 
 1. Under the Payment method tab set the fields required for Payment processing:
 
@@ -210,14 +183,9 @@ Payment Processing Profile
 
 Handling Mode Set to Process
 
-
 ![Instructional screenshot from source page 56](assets/page-056-image-048.png)
 
-
-
 1. Click Save
-
-
 
 #### Cash Refund - Refund
 
@@ -225,10 +193,7 @@ Performing a REFUND for a credit card payment from a Cash Sale.
 
 1. Navigate to the Cash Sale record in NetSuite.
 
-
 ![Instructional screenshot from source page 57](assets/page-057-image-049.png)
-
-
 
 1. Click the “Refund” button
 
@@ -236,10 +201,7 @@ Performing a REFUND for a credit card payment from a Cash Sale.
 
 1. Set the fields required for payment processing (these values should be defaulted):
 
-
 ![Instructional screenshot from source page 57](assets/page-057-image-050.png)
-
-
 
 Field Description
 
@@ -265,12 +227,7 @@ Processing a Customer Refund via Pay By Ref
 
 1. Set the fields required for payment processing
 
-
-
-
 ![Instructional screenshot from source page 58](assets/page-058-image-051.png)
-
-
 
 Field Description
 
@@ -296,18 +253,11 @@ Voiding an Authorization for a credit card payment from a Sales Order.
 
 1. Click on the Edit
 
-1. Under the Billing tab: change the Payment operation to Void Authorization and Handling Mode
-
-to Process.
-
+1. Under the Billing tab: change the Payment operation to Void Authorization and Handling Mode to Process.
 
 ![Instructional screenshot from source page 58](assets/page-058-image-052.png)
 
-
-
 4. Click the Save. A new payment event record will show that the Payment Authorization was voided at the bottom of the billing tab.
-
-
 
 #### Adyen Pay By Link
 
@@ -323,10 +273,7 @@ It facilitates credit card payment collection through Adyen Pay by Link, initiat
 
 1. Under the Billing Tab fill the following Tab
 
-
 ![Instructional screenshot from source page 59](assets/page-059-image-053.png)
-
-
 
 Field Description
 
@@ -348,35 +295,21 @@ Handling Mode Set to Process
 
 1. And click on the Generated Adyen Pay By Link
 
-
 ![Instructional screenshot from source page 59](assets/page-059-image-054.png)
-
-
 
 1. The system displays a list of accepted payment methods to complete payment.
 
-
-
-
 ![Instructional screenshot from source page 60](assets/page-060-image-055.png)
 
-
-
 *See the retained source-page imagery for page 60.*
-
-
 
 1. Select Cards as payment method
 
 1. Add payment card credentials
 
-
 ![Instructional screenshot from source page 61](assets/page-061-image-056.png)
 
-
-
 1. Click Pay
-
 
 <table>
 <tr>
@@ -385,34 +318,17 @@ Handling Mode Set to Process
 </tr>
 </table>
 
-
-
-
-
 ![Instructional screenshot from source page 62](assets/page-062-image-058.png)
-
-
 
 1. Submit and Confirm the transaction is successful with a message set on the Theme record.
 
-
 ![Instructional screenshot from source page 62](assets/page-062-image-059.png)
-
-
-
-
-
 
 ![Instructional screenshot from source page 63](assets/page-063-image-060.png)
 
-
-
 Note: In the case of a Sale payment operation, a Customer Deposit is generated
 
-
 <img src="assets/page-063-image-061.png" alt="Information" width="24">
-
-
 
 ##### Processing Payment Cards on Adyen Pay By Link on a Customer Deposit
 
@@ -420,10 +336,7 @@ Note: In the case of a Sale payment operation, a Customer Deposit is generated
 
 1. Complete the Customer Deposit form
 
-
 ![Instructional screenshot from source page 63](assets/page-063-image-062.png)
-
-
 
 1. Set the fields required for Payment processing:
 
@@ -445,31 +358,17 @@ Handling Mode Set to Process
 
 1. And click on the Generated Adyen Pay By Link
 
-
-
-
 ![Instructional screenshot from source page 64](assets/page-064-image-063.png)
-
-
 
 1. The system displays a list of accepted payment methods to complete payment.
 
-
 ![Instructional screenshot from source page 64](assets/page-064-image-064.png)
-
-
 
 1. Select Cards as payment method
 
-
-
-
 ![Instructional screenshot from source page 65](assets/page-065-image-065.png)
 
-
-
 1. Click Pay.
-
 
 <table>
 <tr>
@@ -478,27 +377,13 @@ Handling Mode Set to Process
 </tr>
 </table>
 
-
-
-
-
 ![Instructional screenshot from source page 66](assets/page-066-image-067.png)
-
-
 
 10.Enter Password sent and Click OK.
 
-
 ![Instructional screenshot from source page 66](assets/page-066-image-068.png)
 
-
-
-
-
-
 ![Instructional screenshot from source page 67](assets/page-067-image-069.png)
-
-
 
 ##### Processing Payment Cards on Adyen Pay By Link on an Invoice
 
@@ -514,33 +399,19 @@ SUITEAPP PAY BY LINK CONFIG field.
 
 1. Go back to the saved invoice, Under Billing sub tab Click on the generated Payment Link
 
-
 ![Instructional screenshot from source page 67](assets/page-067-image-070.png)
-
-
 
 1. System displays an External Checkout page to select a Credit Card as Payment method
 
 1. The system displays a list of accepted payment methods to complete payment.
 
-
-
-
 ![Instructional screenshot from source page 68](assets/page-068-image-071.png)
-
-
 
 1. Select Card payment method and add details
 
-
-
-
 ![Instructional screenshot from source page 69](assets/page-069-image-072.png)
 
-
-
 1. Click Pay
-
 
 <table>
 <tr>
@@ -549,22 +420,11 @@ SUITEAPP PAY BY LINK CONFIG field.
 </tr>
 </table>
 
-
-
-
-
 ![Instructional screenshot from source page 70](assets/page-070-image-074.png)
-
-
 
 1. Enter Password sent and Click OK.
 
-
 ![Instructional screenshot from source page 70](assets/page-070-image-075.png)
-
-
-
-
 
 #### SuiteCommerce Advanced (SCA)
 
@@ -582,24 +442,15 @@ Performing a Credit Card Authorization SuiteCommerce Advanced (SCA)
 
 1. Enter Security Number and continue
 
-
 ![Instructional screenshot from source page 71](assets/page-071-image-076.png)
-
-
 
 1. Review Your Order
 
-
 ![Instructional screenshot from source page 71](assets/page-071-image-077.png)
-
-
-
-
 
 1. Place Order
 
 1. This will trigger the Authorization function.
-
 
 <table>
 <tr>
@@ -608,27 +459,15 @@ Performing a Credit Card Authorization SuiteCommerce Advanced (SCA)
 </tr>
 </table>
 
-
-
 ![Instructional screenshot from source page 72](assets/page-072-image-079.png)
-
-
 
 12.Enter Password sent and Click OK.
 
-
-
-
 ![Instructional screenshot from source page 73](assets/page-073-image-080.png)
-
-
 
 1. Enter the sent Code and Continue
 
-
 ![Instructional screenshot from source page 73](assets/page-073-image-081.png)
-
-
 
 Return to the NetSuite User Interface and load the created Sales Order by searching for the Order
 
@@ -636,12 +475,7 @@ Number ID. Once the order record is loaded, you can find the new Payment Event r
 
 of the billing tab to view further details regarding the Authorization.
 
-
-
-
 ![Instructional screenshot from source page 74](assets/page-074-image-082.png)
-
-
 
 #### SuiteCommerce My Account
 
@@ -659,12 +493,7 @@ Processing an Invoice in SuiteCommerce My Account using a Credit card:
 
 1. Set the fields required for payment card:
 
-
-
-
 ![Instructional screenshot from source page 75](assets/page-075-image-083.png)
-
-
 
 Field Description
 

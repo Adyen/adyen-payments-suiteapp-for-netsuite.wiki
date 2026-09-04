@@ -6,10 +6,7 @@
 
 Note: This only applies to Payment Instrument enabled
 
-
 <img src="assets/page-076-image-084.png" alt="Information" width="24">
-
-
 
 ### Back Office Processing
 
@@ -23,10 +20,7 @@ Processing ACH on a Sales Order.
 
 1. Set the fields required for payment processing:
 
-
 ![Instructional screenshot from source page 76](assets/page-076-image-085.png)
-
-
 
 Field Description
 
@@ -44,9 +38,6 @@ Handling Mode Set to Process
 
 1. Click Save
 
-
-
-
 <table>
 <tr>
 <td width="40"><img src="assets/page-077-image-086.png" alt="Information" width="24"></td>
@@ -54,11 +45,7 @@ Handling Mode Set to Process
 </tr>
 </table>
 
-
-
 ![Instructional screenshot from source page 77](assets/page-077-image-087.png)
-
-
 
 1. Set the fields required for payment card:
 
@@ -71,8 +58,6 @@ Payment Method Select the type of payment method
 Customer Automatically selected based on the customer on the order
 
 Preserve on File Set to true to save the ACH Credentials for future transactions
-
-
 
 Default Set to true to make this the default payment option for the
 
@@ -100,10 +85,7 @@ Processing ACH on a Standalone Cash Sale
 
 1. Set the fields required for payment processing:
 
-
 ![Instructional screenshot from source page 78](assets/page-078-image-088.png)
-
-
 
 Field Description
 
@@ -114,8 +96,6 @@ Payment Operation Set to Sale
 Set to your Adyen Payment Processing Profile
 
 Payment Processing Profile
-
-
 
 Field Description
 
@@ -133,10 +113,7 @@ Processing a Customer Deposit on a Sales Order with ACH payment method
 
 1. Set the fields required for payment processing:
 
-
 ![Instructional screenshot from source page 79](assets/page-079-image-089.png)
-
-
 
 Field Description
 
@@ -162,12 +139,7 @@ Applying a Customer Payment on an invoice using ACH payment method.
 
 1. Set the fields required for payment processing:
 
-
-
-
 ![Instructional screenshot from source page 80](assets/page-080-image-090.png)
-
-
 
 Field Description
 
@@ -195,16 +167,11 @@ Handling Mode Set to Process
 
 1. Under the Billing Tab fill the following Tab
 
-
 ![Instructional screenshot from source page 80](assets/page-080-image-091.png)
-
-
 
 Field Description
 
 Payment Option Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile)
-
-
 
 Field Description
 
@@ -222,35 +189,19 @@ Handling Mode Set to Process
 
 Link
 
-
 ![Instructional screenshot from source page 81](assets/page-081-image-092.png)
-
-
 
 1. The system displays a list of accepted payment methods to complete payment.
 
 1. Select ACH and fill out all necessary fields:
 
-
 ![Instructional screenshot from source page 81](assets/page-081-image-093.png)
-
-
-
-
-
 
 ![Instructional screenshot from source page 82](assets/page-082-image-094.png)
 
-
-
 1. Click Pay
 
-
 ![Instructional screenshot from source page 82](assets/page-082-image-095.png)
-
-
-
-
 
 #### Processing ACH on Adyen Pay By Link on a Customer Deposit
 
@@ -278,35 +229,19 @@ Handling Mode Set to Process
 
 1. And click on the Generated Adyen Pay By Link
 
-
 ![Instructional screenshot from source page 83](assets/page-083-image-096.png)
-
-
 
 1. The system displays a list of accepted payment methods to complete payment.
 
-
-
-
 ![Instructional screenshot from source page 84](assets/page-084-image-097.png)
-
-
 
 1. Enter Bank details for ACH payment method
 
-
 ![Instructional screenshot from source page 84](assets/page-084-image-098.png)
-
-
-
-
 
 13.Click Pay.
 
-
 ![Instructional screenshot from source page 85](assets/page-085-image-099.png)
-
-
 
 #### Processing ACH on Adyen Pay By Link on an Invoice
 
@@ -322,35 +257,19 @@ SUITEAPP PAY BY LINK CONFIG field.
 
 1. Go back to the saved invoice, Under Billing sub tab Click on the generated Payment Link
 
-
 ![Instructional screenshot from source page 85](assets/page-085-image-100.png)
-
-
 
 1. System displays an Adyen Hosted Page to select an ACH as Payment method
 
-
-
-
 ![Instructional screenshot from source page 86](assets/page-086-image-101.png)
-
-
 
 1. Select ACH payment method and add Bank details
 
-
 ![Instructional screenshot from source page 86](assets/page-086-image-102.png)
-
-
 
 1. Click Pay
 
-
-
-
 ![Instructional screenshot from source page 87](assets/page-087-image-103.png)
-
-
 
 #### Refund
 

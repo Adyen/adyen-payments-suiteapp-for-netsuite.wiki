@@ -28,10 +28,7 @@ while completing the capture process for any authorizations previously created i
 
 1. Set the fields required for payment processing:
 
-
 ![Instructional screenshot from source page 113](assets/page-113-image-143.png)
-
-
 
 Field Description
 
@@ -47,13 +44,9 @@ Handling Mode Set to Process
 
 1. Click Save
 
-
-
 #### Step 2: Capture Authorization in SuiteApp
 
-1. Navigate to Transactions > Sales > Sales Order > List and select an Authorized Sales Order
-
-from Suite Bundle
+1. Navigate to Transactions > Sales > Sales Order > List and select an Authorized Sales Order from Suite Bundle
 
 1. Click on Next Bill
 
@@ -73,13 +66,9 @@ Payment Processing Profile
 
 Handling Mode Set to Process
 
-
 ![Instructional screenshot from source page 114](assets/page-114-image-144.png)
 
-
-
 1. Click Save
-
 
 <table>
 <tr>
@@ -87,9 +76,6 @@ Handling Mode Set to Process
 <td><strong>Note:</strong> If you are capturing transactions in the SuiteApp that were authorized in the SuiteBundle automatically, ensure that a script or workflow is deployed to update the Payment Processing Profile field on the Cash Sale record so that it references the SuiteApp’s Payment Processing Profile.</td>
 </tr>
 </table>
-
-
-
 
 ### Processing a Standalone Cash Sale (Sale) – SuiteBundle and Refund on SuiteApp
 
@@ -101,10 +87,7 @@ Handling Mode Set to Process
 
 1. Set the fields required for payment processing:
 
-
 ![Instructional screenshot from source page 115](assets/page-115-image-146.png)
-
-
 
 Field Description
 
@@ -126,12 +109,7 @@ Processing Payment Card on a Cash Refund with Suite App Payment Processing Profi
 
 1. Navigate to the Cash Sale record in NetSuite.
 
-
 ![Instructional screenshot from source page 115](assets/page-115-image-147.png)
-
-
-
-
 
 1. Click the “Refund” button
 
@@ -139,10 +117,7 @@ Processing Payment Card on a Cash Refund with Suite App Payment Processing Profi
 
 1. Under the Billing tab > Payment, Ensure the following fields are filled;
 
-
 ![Instructional screenshot from source page 116](assets/page-116-image-148.png)
-
-
 
 Field Description
 

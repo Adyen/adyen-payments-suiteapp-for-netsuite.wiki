@@ -6,14 +6,12 @@
 
 ### Back Office processing
 
-
 <table>
 <tr>
 <td width="40"><img src="assets/page-087-image-104.png" alt="Information" width="24"></td>
 <td><strong>Note:</strong> You can tokenize any payment card created on a transaction record under the Billing tab by enabling “REPLACE PAYMENT CARD BY TOKEN“ on the Adyen Payment Processing Profile.</td>
 </tr>
 </table>
-
 
 #### Creating Payment Card Token on the Customer Record
 
@@ -27,12 +25,7 @@ Creating a Payment Card Token payment method that can be used for performing bac
 
 Token
 
-
-
-
 ![Instructional screenshot from source page 88](assets/page-088-image-105.png)
-
-
 
 #### Sales Order - Authorization
 
@@ -44,12 +37,7 @@ Performing an Authorization on a credit card when saving a Sales Order.
 
 1. Set the fields required for payment processing:
 
-
 ![Instructional screenshot from source page 88](assets/page-088-image-106.png)
-
-
-
-
 
 Field Description
 
@@ -73,10 +61,7 @@ Handling Mode Set to Process
 
 1. View the Token Created for the Payment Card in the Payment Instrument
 
-
 ![Instructional screenshot from source page 89](assets/page-089-image-107.png)
-
-
 
 #### Cash Sale - Capture
 
@@ -90,12 +75,7 @@ Performing Cash Sale - Capture on an authorized Credit Card.
 
 1. Set the fields required for payment processing:
 
-
 ![Instructional screenshot from source page 89](assets/page-089-image-108.png)
-
-
-
-
 
 Field Description
 
@@ -129,16 +109,11 @@ Recording a Customer Deposit with Sale Payment Operation.
 
 1. Set the fields required for Payment processing:
 
-
 ![Instructional screenshot from source page 90](assets/page-090-image-109.png)
-
-
 
 Field Description
 
 Payment Option Create a new Payment Card by clicking on the “+” next to the dropdown.
-
-
 
 Field Description
 
@@ -192,8 +167,6 @@ Handling Mode Set to Process
 
 1. Select the Customer from the transaction.
 
-
-
 1. Navigate to Customer > Financial > Payment Instrument
 
 1. View the Token Created for the Payment Card in the Payment Instrument
@@ -202,10 +175,7 @@ Handling Mode Set to Process
 
 Cash Refund using Payment Card Token is similar to refunding Cash Refund - Refund, and Customer Refund using a Pay By Ref. Refund can be initiated from a Customer Payment and Customer Deposit
 
-
-
 ### SuiteCommerce Advanced (SCA)
-
 
 <table>
 <tr>
@@ -214,11 +184,7 @@ Cash Refund using Payment Card Token is similar to refunding Cash Refund - Refun
 </tr>
 </table>
 
-
-
 ![Instructional screenshot from source page 93](assets/page-093-image-111.png)
-
-
 
 #### Checkout - Authorization
 
@@ -232,14 +198,9 @@ Performing a Credit Card Authorization SuiteCommerce Advanced (SCA)
 
 1. Choose a Payment Method (payment card token)
 
-
 ![Instructional screenshot from source page 93](assets/page-093-image-112.png)
 
-
-
 1. Enter Security Number and continue
-
-
 
 1. Review Your Order
 
@@ -247,10 +208,7 @@ Performing a Credit Card Authorization SuiteCommerce Advanced (SCA)
 
 This will trigger the Authorization function.
 
-
 ![Instructional screenshot from source page 94](assets/page-094-image-113.png)
-
-
 
 Navigate back to NetSuite User Interface, you can load the Sales Order that was created by looking
 
@@ -272,31 +230,17 @@ Processing an Invoice in SuiteCommerce My Account using a Credit card:
 
 1. Select an invoice(s)
 
-
-
-
 ![Instructional screenshot from source page 95](assets/page-095-image-114.png)
-
-
 
 1. Click on Make Payment
 
-
 ![Instructional screenshot from source page 95](assets/page-095-image-115.png)
-
-
 
 1. Select payment card token to complete transaction
 
-
-
-
 ![Instructional screenshot from source page 96](assets/page-096-image-116.png)
 
-
-
 1. Click Add and Submit
-
 
 <table>
 <tr>
@@ -305,13 +249,7 @@ Processing an Invoice in SuiteCommerce My Account using a Credit card:
 </tr>
 </table>
 
-
-
 ![Instructional screenshot from source page 96](assets/page-096-image-118.png)
-
-
-
-
 
 ### Adyen Pay By Link
 
@@ -325,10 +263,7 @@ Navigate to Transaction > Sales > Sales Order
 
 1. Under the Billing Tab fill the following Tab
 
-
 ![Instructional screenshot from source page 97](assets/page-097-image-119.png)
-
-
 
 Field Description
 
@@ -350,50 +285,27 @@ Handling Mode Set to Process
 
 1. And click on the Generated Adyen Pay By Link
 
-
 ![Instructional screenshot from source page 97](assets/page-097-image-120.png)
-
-
 
 1. The system displays a list of accepted payment methods to complete payment.
 
 1. Select tokenized Credit/Debit card payment method
 
-
-
-
 ![Instructional screenshot from source page 98](assets/page-098-image-121.png)
-
-
 
 1. Add payment card credentials
 
 10.Click Pay
 
-
 ![Instructional screenshot from source page 98](assets/page-098-image-122.png)
-
-
 
 Note:
 
-
 <img src="assets/page-098-image-123.png" alt="Information" width="24">
 
-
-
-1. When tokenization is enabled in NetSuite and a customer enters their credit card details for the first time via Pay by Link, the card is tokenized on the Adyen side. The same token is also stored in NetSuite as a Payment Card Token or General Token, which can then be used
-
-
-
-for future transactions.sc 2. This token that will be created from the Pay By Link will be stored with the Card Brand and
-
-expiry date.
-
+1. When tokenization is enabled in NetSuite and a customer enters their credit card details for the first time via Pay by Link, the card is tokenized on the Adyen side. The same token is also stored in NetSuite as a Payment Card Token or General Token, which can then be used for future transactions.sc 2. This token that will be created from the Pay By Link will be stored with the Card Brand and expiry date.
 
 ![Instructional screenshot from source page 99](assets/page-099-image-124.png)
-
-
 
 #### Processing Payment Card tokens on Adyen Pay By Link on a Customer Deposit
 
@@ -423,30 +335,17 @@ Handling Mode Set to Process
 
 1. And click on the Generated Adyen Pay By Link
 
-
 ![Instructional screenshot from source page 99](assets/page-099-image-125.png)
-
-
 
 1. The Adyen hosted page displays a list of accepted payment methods to complete payment.
 
 1. Select existing payment card token payment method
 
-
-
-
 ![Instructional screenshot from source page 100](assets/page-100-image-126.png)
-
-
 
 14.Click Pay.
 
-
 ![Instructional screenshot from source page 100](assets/page-100-image-127.png)
-
-
-
-
 
 #### Processing Payment Card tokens on Adyen Pay By Link on an Invoice
 
@@ -462,19 +361,11 @@ SUITEAPP PAY BY LINK CONFIG field.
 
 1. Go back to the saved invoice, Under Billing sub tab Click on the generated Payment Link
 
-
 ![Instructional screenshot from source page 101](assets/page-101-image-128.png)
 
-
-
-1. System displays an Adyen Hosted page to select a tokenized Credit Card as Payment
-
-method 7. Select existing payment card token
-
+1. System displays an Adyen Hosted page to select a tokenized Credit Card as Payment method 7. Select existing payment card token
 
 ![Instructional screenshot from source page 101](assets/page-101-image-129.png)
-
-
 
 1. Click Pay
 

@@ -2,7 +2,7 @@
 
 [Home](Home) · [Next: Admin Setup →](Admin-Setup)
 
-# Adyen SuitePayments SuiteApp 
+# Adyen SuitePayments SuiteApp
 
 ## Admin and End User Guide
 
@@ -52,7 +52,6 @@ This guide is designed for merchants using the Adyen SuiteApp for payment proces
 
 \* A Sale on a Sales Order is recorded by NetSuite as a Customer Deposit for the appropriate general ledger impact.
 
-
 ## Documentation sections
 
 | Section | Description |
@@ -71,7 +70,6 @@ This guide is designed for merchants using the Adyen SuiteApp for payment proces
 | [Release Notes](Release-Notes-and-Revision-History) | Release notes and revision history |
 
 > **Link policy:** Every clickable navigation link in this Wiki is internal. External references from the source document are non-clickable and marked with 🔴 for review.
-
 
 ---
 

@@ -20,39 +20,19 @@ Pay by link.
 
 1. Choose Klarna as payment method
 
-
 ![Instructional screenshot from source page 102](assets/page-102-image-130.png)
-
-
-
-
-
 
 ![Instructional screenshot from source page 103](assets/page-103-image-131.png)
 
-
-
 1. Continue to External Checkout
-
 
 ![Instructional screenshot from source page 103](assets/page-103-image-132.png)
 
-
-
-
-
-1. System displays Hosted external checkout Page to complete payment using Klarna as
-
-alternative payment method
-
+1. System displays Hosted external checkout Page to complete payment using Klarna as alternative payment method
 
 ![Instructional screenshot from source page 104](assets/page-104-image-133.png)
 
-
-
 ### Performing Google Pay checkout in PBL
-
-
 
 Performing Google Pay checkout in PBL
 
@@ -66,10 +46,7 @@ Navigate to Transaction > Sales > Sales Order
 
 1. Under the Billing Tab fill the following Tab
 
-
 ![Instructional screenshot from source page 105](assets/page-105-image-134.png)
-
-
 
 Field Description
 
@@ -97,7 +74,6 @@ Handling Mode Set to Process
 
 1. continue the process and Click Pay
 
-
 <table>
 <tr>
 <td width="40"><img src="assets/page-105-image-135.png" alt="Information" width="24"></td>
@@ -105,13 +81,7 @@ Handling Mode Set to Process
 </tr>
 </table>
 
-
-
 ![Instructional screenshot from source page 105](assets/page-105-image-136.png)
-
-
-
-
 
 ### Performing Ali Pay checkout in PBL
 
@@ -125,10 +95,7 @@ Navigate to Transaction > Sales > Sales Order
 
 12.Under the Billing Tab fill the following Tab
 
-
 ![Instructional screenshot from source page 106](assets/page-106-image-137.png)
-
-
 
 Field Description
 
@@ -156,7 +123,6 @@ Handling Mode Set to Process
 
 18.continue the process and Click Pay
 
-
 <table>
 <tr>
 <td width="40"><img src="assets/page-106-image-138.png" alt="Information" width="24"></td>
@@ -164,20 +130,13 @@ Handling Mode Set to Process
 </tr>
 </table>
 
-
-
-
-
 ![Instructional screenshot from source page 107](assets/page-107-image-139.png)
-
-
 
 ## Chargeback Notifications
 
 ### Postback - Transaction Declined
 
 To view your chargebacks in the NetSuite Customer Center, go to Transactions > Management > View chargeback notifications.
-
 
 ![Instructional screenshot from source page 107](assets/page-107-image-140.png)
 

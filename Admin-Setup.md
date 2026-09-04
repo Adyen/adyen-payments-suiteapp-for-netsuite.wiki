@@ -88,10 +88,12 @@ Once your test account is set up, enable Chargeback Management within your NetSu
 
 You can begin your integration using your test account while awaiting approval for your live account application.
 
-1. Setup your Adyen Customer Area 2. Setup your NetSuite Customer Account 3. Setup Pay by Link 4. Setup In-person Payment
+1. Setup your Adyen Customer Area
+2. Setup your NetSuite Customer Account
+3. Setup Pay by Link
+4. Setup In-person Payment
 
 ## Setup your Adyen Customer Area
-
 
 <table>
 <tr>
@@ -100,28 +102,32 @@ You can begin your integration using your test account while awaiting approval f
 </tr>
 </table>
 
-
 To successfully set up your Adyen Customer Area, ensure the following steps are completed:
 
-1. Setup your API Credentials 2. Setup Capture Delay 3. Setup Webhooks
+1. Setup your API Credentials
+2. Setup Capture Delay
+3. Setup Webhooks
 
 ### Setup your API credentials
 
-1. Create a basic authentication password in the Customer Area. 2. Copy the username and password and store it securely in your system - you will need to enter
+1. Create a basic authentication password in the Customer Area.
+2. Copy the username and password and store it securely in your system - you will need to enter this in your Setup a NetSuite Payment Processing Profile later.
 
-this in your Setup a NetSuite Payment Processing Profile later. 3. Contact our Support Team and ask them to enable the following roles for your API credential.
+3. Contact our Support Team and ask them to enable the following roles for your API credential.
 
-● Checkout Webservice role ● Merchant PAL Webservice role ● API PCI Payments role 4. Under Roles and Associated Accounts, enable the correct Merchant accounts for this Web
-
-service user.
+    - Checkout Webservice role
+    - Merchant PAL Webservice role
+    - API PCI Payments role
+4. Under Roles and Associated Accounts, enable the correct Merchant accounts for this Web service user.
 
 ### Setup Capture Delay
 
 By default, Adyen accounts are set to capture payments immediately after authorization. However, the SuiteApp allows you to design the Pay By Link feature to include a manual capture delay on invoices. To implement this, follow the steps below:
 
-1. Log in to your Adyen Customer Area with your Merchant account. 2. Go to Settings > Account settings. 3. In the Capture Delay drop-down menu, select Manual. 4. Select Submit.
-
-
+1. Log in to your Adyen Customer Area with your Merchant account.
+2. Go to Settings > Account settings.
+3. In the Capture Delay drop-down menu, select Manual.
+4. Select Submit.
 
 ### Setup Webhooks
 
@@ -131,7 +137,6 @@ Complete the following steps to setup Webhooks:
 
 1. In your Customer Area, go to Developers > Webhooks
 
-
 <table>
 <tr>
 <td width="40"><img src="assets/page-011-image-002.png" alt="Information" width="24"></td>
@@ -139,8 +144,9 @@ Complete the following steps to setup Webhooks:
 </tr>
 </table>
 
-
-2. Select Webhook. 3. From the list of Webhooks, next to Standard Webhook, select Add. 4. Under General, configure the following:
+2. Select Webhook.
+3. From the list of Webhooks, next to Standard Webhook, select Add.
+4. Under General, configure the following:
 
 Setting Description
 
@@ -160,13 +166,9 @@ URL The postback URL from your Payment Processing Profile in NetSuite. To find t
 
 Method JSON
 
-
-
 Encryption protocol TLSv.1.2
 
 1. Select Save Configuration.
-
-
 
 ## Setup your NetSuite Customer Account
 
@@ -194,14 +196,11 @@ This section comprises of the following steps:
 
 1. Review the following features:
 
-● Credit Card Payments - This mandatory feature must be enabled.
+    - Credit Card Payments - This mandatory feature must be enabled.
 
-● Payment Instruments - This feature is not mandatory but we recommend enabling this feature to maximize its capabilities, as it supports both payment Instrument ON and OFF. For more info.
-
+- Payment Instruments - This feature is not mandatory but we recommend enabling this feature to maximize its capabilities, as it supports both payment Instrument ON and OFF. For more info.
 
 ![Instructional screenshot from source page 13](assets/page-013-image-003.png)
-
-
 
 ### Setup NetSuite Account Preferences
 
@@ -209,17 +208,10 @@ The table below outlines specific Accounting Preferences (Not Mandatory) that ca
 
 1. Go to Setup > Accounting > Accounting Preferences
 
-
-
-2. Navigate to the Items/Transactions tab. 3. Under the Payment Processing field group, review and select the relevant preferences as
-
-needed and click Save.
-
+2. Navigate to the Items/Transactions tab.
+3. Under the Payment Processing field group, review and select the relevant preferences as needed and click Save.
 
 ![Instructional screenshot from source page 14](assets/page-014-image-004.png)
-
-
-
 
 <table>
 <tr>
@@ -228,47 +220,35 @@ needed and click Save.
 </tr>
 </table>
 
-
-
-
 ### Install NetSuite Chargeback Workflow Bundle
 
 The NetSuite Chargeback Workflow Bundle directly supports the chargeback processing and the notification system, where financial transactions and related updates are being received by NetSuite on a schedule determined by outside systems. The notifications listener is active at all times and chargeback notifications are received and shown on the Notifications main listing for user review:
 
-1. Go to Customization > SuiteBundler > Search & Install Bundles. 2. Search for the Chargeback Workflow Bundle (ID: 127355).
-
+1. Go to Customization > SuiteBundler > Search & Install Bundles.
+2. Search for the Chargeback Workflow Bundle (ID: 127355).
 
 ![Instructional screenshot from source page 15](assets/page-015-image-006.png)
 
-
-
 1. Select Install.
-
 
 ![Instructional screenshot from source page 15](assets/page-015-image-007.png)
 
-
-
-
-
 ### Install Adyen SuitePayments SuiteApp
 
-1. From the NetSuite Classic Center, click on SuiteApps. 2. Search for Adyen for NetSuite SuitePayments and click on the SuiteApp. 3. To proceed with the installation of the Adyen SuiteApp to your account, click the Install button
-
-located in the top right corner.
+1. From the NetSuite Classic Center, click on SuiteApps.
+2. Search for Adyen for NetSuite SuitePayments and click on the SuiteApp.
+3. To proceed with the installation of the Adyen SuiteApp to your account, click the Install button located in the top right corner.
 
 ### Enable Adyen SuitePayments SuiteApp plug-in
 
 After downloading the Chargeback Workflow bundle and the Adyen SuiteApp, you can activate the plug-in for use in your NetSuite account.
 
-1. In the NetSuite user interface, go to Customization > Plug-ins > Manage Plug-ins. 2. On the Manage Plug-In Implementation page, select the Adyen Payment Plug-in and click
+1. In the NetSuite user interface, go to Customization > Plug-ins > Manage Plug-ins.
+2. On the Manage Plug-In Implementation page, select the Adyen Payment Plug-in and click
 
 Save.
 
-
 ![Instructional screenshot from source page 16](assets/page-016-image-008.png)
-
-
 
 ### Setup Payment Processing Profile
 
@@ -278,19 +258,11 @@ To setup a Payment Processing Profile in NetSuite and connect your Adyen Custome
 
 1. From the List of Payment Gateway integrations, select Add Profile next to Adyen.
 
-
 ![Instructional screenshot from source page 16](assets/page-016-image-009.png)
-
-
 
 1. In the Primary Information, fill the following fields
 
-
-
-
 ![Instructional screenshot from source page 17](assets/page-017-image-010.png)
-
-
 
 Field Description
 
@@ -312,8 +284,6 @@ Charge Currencies The currencies that Adyen will process for this profile.
 
 Support Line Level Data Set this checkbox to allow for L2/L3 data processing
 
-
-
 Field Description
 
 Settlement Bank Account The bank account that receives the payouts from Adyen.
@@ -326,10 +296,7 @@ Inactive Disables this payment processing profile.
 
 1. In the Authentication Credentials section, fill the following fields:
 
-
 ![Instructional screenshot from source page 18](assets/page-018-image-011.png)
-
-
 
 Field Description
 
@@ -339,12 +306,7 @@ Password Please paste the password stored securely in step 1 of setup your API C
 
 1. In the [ES] Adyen SuitePayment Main Config section, fill the following fields:
 
-
-
-
 ![Instructional screenshot from source page 19](assets/page-019-image-012.png)
-
-
 
 Field Description
 
@@ -354,11 +316,10 @@ The name of your Adyen Merchant account for which payments will be processed. To
 
 Production endpoint domain Enter the prefix for your live URL, which you can find in your Adyen Live Customer Area under Developers > API URLs > Prefix. Example: 23tx059714e3400a-CompanyName
 
-
-
 Field Description
 
-● Live environment: Append -pal-live to the prefix. Example: 23tx059714e3400a-CompanyName-pal-live ● Test environment: Append -pal-test to the prefix. Example: 23tx059714e3400a-CompanyName-pal-test
+- Live environment: Append -pal-live to the prefix. Example: 23tx059714e3400a-CompanyName-pal-live
+- Test environment: Append -pal-test to the prefix. Example: 23tx059714e3400a-CompanyName-pal-test
 
 Check endpoint domain prefix
 
@@ -370,7 +331,9 @@ Shopper interaction override
 
 Specify the type of payments that you want to process through this profile. Possible values:
 
-● Ecommerce: if you are using 3D Secure 2 authentication. ● MOTO: if you are accepting payments by mail, fax, or phone. ● POS: if you are accepting point-of-sale payments through SCIS. For all other transactions, leave this field blank.
+- Ecommerce: if you are using 3D Secure 2 authentication.
+- MOTO: if you are accepting payments by mail, fax, or phone.
+- POS: if you are accepting point-of-sale payments through SCIS. For all other transactions, leave this field blank.
 
 Checkout API key entry
 
@@ -396,8 +359,6 @@ Klarna Payment method
 
 Select Klarna - Pay Later if you are accepting the Klarna Pay Later payment method.
 
-
-
 Field Description
 
 Klarna Accounts payment method
@@ -422,16 +383,11 @@ Manual key entry - MOTO payment method
 
 1. In the Hosted Payments Page Configuration, fill the following fields:
 
-
 ![Instructional screenshot from source page 21](assets/page-021-image-013.png)
-
-
 
 Field Description
 
 Theme ID This field is required to change the look and feel of external checkout. This can be obtained from the Adyen Customer Area. An invalid themeId will cause an issue in the Adyen Hosted Checkout. A blank themeId will show the default skin of Adyen
-
-
 
 Field Description
 
@@ -447,7 +403,6 @@ HMAC Key Entry Log in to your Customer Area. Go to Developers > Webhooks Search 
 
 1. In the Pay by Link Configuration section, fill the following fields:
 
-
 <table>
 <tr>
 <td width="40"><img src="assets/page-022-image-014.png" alt="Information" width="24"></td>
@@ -455,17 +410,11 @@ HMAC Key Entry Log in to your Customer Area. Go to Developers > Webhooks Search 
 </tr>
 </table>
 
-
-
 ![Instructional screenshot from source page 22](assets/page-022-image-015.png)
-
-
 
 Field Description
 
 Pay By Link: Tokenization For this feature to work, "Payment Instruments" (Setup > Company > Enable Features > Transactions > Payment Processing) must be enabled. If enabled, this feature will tokenize the payment details used in a Pay By Link transaction. The token will be saved to the
-
-
 
 Field Description
 
@@ -491,12 +440,7 @@ If you limit Pay By Link to specific payment methods, enter the payment codes or
 
 1. In the Reauthorization Configuration, fill the following fields:
 
-
 ![Instructional screenshot from source page 23](assets/page-023-image-016.png)
-
-
-
-
 
 Field Description
 
@@ -512,41 +456,26 @@ Note: In addition to the configuration fields described above, please refer to t
 
 section to complete the remaining setup steps required for enabling re-authorization functionality.
 
-
 <img src="assets/page-024-image-017.png" alt="Information" width="24">
 
-
-
-1. In the Payment Information section, choose the supported payment methods you wish to
-
-enable. Each payment method can be added separately from its respective record.
-
+1. In the Payment Information section, choose the supported payment methods you wish to enable. Each payment method can be added separately from its respective record.
 
 ![Instructional screenshot from source page 24](assets/page-024-image-018.png)
 
-
-
 10.Currently, the following Gateway Request Types are supported:
 
-● Authorization – Places a hold on cardholder’s funds until fulfillment is complete. ● Void - Releases the cardholder funds that were held by an authorization request. ● Capture – Captures the authorized funds after fulfillment is complete, and transfers the funds to the Merchant’s account.
+- Authorization – Places a hold on cardholder’s funds until fulfillment is complete.
+- Void - Releases the cardholder funds that were held by an authorization request.
+- Capture – Captures the authorized funds after fulfillment is complete, and transfers the funds to the Merchant’s account.
 
-
-
-● Sale – A combination of an authorization request and a capture request in one operation. ● Refund – Refunds previously captured funds.
-
+- Sale – A combination of an authorization request and a capture request in one operation.
+- Refund – Refunds previously captured funds.
 
 ![Instructional screenshot from source page 25](assets/page-025-image-019.png)
 
-
-
-1. Tokenization must be enabled to create Tokens from Payment Cards or ACH or Alternate
-
-payment methods. In the Tokenization section, fill the following fields:
-
+1. Tokenization must be enabled to create Tokens from Payment Cards or ACH or Alternate payment methods. In the Tokenization section, fill the following fields:
 
 ![Instructional screenshot from source page 25](assets/page-025-image-020.png)
-
-
 
 Field Description
 
@@ -562,8 +491,6 @@ payment method
 
 Select Payment Method for Payment Card Token if you want to replace Payment Card by token. You can configure this payment method following Payment Card Token section
 
-
-
 Field Description
 
 General token payment
@@ -573,8 +500,6 @@ method
 Select Payment Method for General Token if you want to replace payment option by token. You can configure this payment method following General Token section
 
 12.Click Save.
-
-
 
 ## Enabling External Role Access for Adyen Scripts
 
@@ -594,8 +519,6 @@ Script Name Required Action
 
 Enable External Role Enable External Role
 
-
-
 ## Suite App Upgrades
 
 You can find out about a new release from the Suite Apps by navigating to Suite Apps > Search for Adyen for NetSuite Suite Payment. Below is how to upgrade the Adyen SuiteApp in your Production and Sandbox account.
@@ -608,13 +531,9 @@ New releases are automatically applied to Merchant accounts, requiring no manual
 
 Sandbox To Install the New Update to Sandbox, you can follow these steps.
 
-1. When navigating to the Adyen plug-in from the SuiteApp marketplace, you
+1. When navigating to the Adyen plug-in from the SuiteApp marketplace, you will have the option to upgrade to the latest version.
 
-will have the option to upgrade to the latest version. 2. After the upgrade, you do not need to make any changes to the
-
-configurations.
-
-
+2. After the upgrade, you do not need to make any changes to the configurations.
 
 ## Reauthorization
 
@@ -630,7 +549,6 @@ Reauthorization can be performed in three ways:
 
 Across all three re-authorization methods, the core business logic remains consistent: the system must first attempt a re-authorization. If the re-authorization is successful, the original (initial) authorization is then promptly cancelled to prevent duplicate holds or charges on the Customer’s payment method. However, if the reauthorization attempt fails for any reason, the original authorization remains active and is not cancelled. This ensures that there is always a valid authorization in place and avoids any disruption in payment processing.
 
-
 <table>
 <tr>
 <td width="40"><img src="assets/page-029-image-021.png" alt="Information" width="24"></td>
@@ -638,8 +556,9 @@ Across all three re-authorization methods, the core business logic remains consi
 </tr>
 </table>
 
-
-● Payment Card ● Payment Card Token ● General Token
+- Payment Card
+- Payment Card Token
+- General Token
 
 ### Setup Reauthorization in NetSuite
 

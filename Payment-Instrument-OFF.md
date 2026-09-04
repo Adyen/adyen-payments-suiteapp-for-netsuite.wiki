@@ -18,18 +18,13 @@ Performing an Authorization on a credit card when saving a Sales Order.
 
 1. Set the fields required for payment processing:
 
-
 ![Instructional screenshot from source page 108](assets/page-108-image-141.png)
-
-
 
 Field Description
 
 Payment Method Select your customer's payment method here.
 
 Credit Card Select Select a credit card stored on the customer record to use as the payment method for this sale.
-
-
 
 Field Description
 
@@ -51,8 +46,6 @@ Payment Processing Profile Select a payment processing profile. For details abou
 
 Get Authorization Check this box only if you have a merchant account with NetSuite. When you click Save, NetSuite sends a request to your payment gateway to process the request according to the processing profile settings.
 
-
-
 Field Description
 
 Note: If the payment processing profile supports sales and does not support authorization, the gateway performs a sale operation, and the collected funds are associated with the sales order as a customer deposit.
@@ -69,12 +62,7 @@ Processing Credit Card on a Standalone Cash Sale
 
 1. Set the fields required for payment processing:
 
-
 ![Instructional screenshot from source page 110](assets/page-110-image-142.png)
-
-
-
-
 
 Field Description
 
@@ -95,8 +83,6 @@ Card Street NetSuite enters the street address from the customer's billing addre
 Card Zip Code NetSuite enters the zip or postal code from the customer's billing address. If the field contains no value or the wrong value, check the customer's record at Lists > Relationships > Customers. On the Address subtab of the customer's record, make sure the default billing address contains the correct zip or postal code.
 
 Payment Processing Profile Select a payment processing profile. For details about payment processing profiles, click Help and read Setting Up Credit Card Processing Profiles in NetSuite.
-
-
 
 Field Description
 

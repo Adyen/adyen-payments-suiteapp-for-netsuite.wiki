@@ -10,8 +10,6 @@ Removed usage of the deprecated getError() method following its removal in versi
 
 New Features: Conversion of Adyen SuitePayment Bundle to Adyen SuiteCloud Development Framework (SDF) SuiteApp.
 
-
-
 ## Revision History
 
 Date Description
