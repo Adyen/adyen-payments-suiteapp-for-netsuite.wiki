@@ -142,7 +142,7 @@ Before completing the migration, confirm that:
 <table>
   <tr>
     <td width="40" valign="top"><img src="assets/page-049-image-040.png" alt="Note" width="24"></td>
-    <td><strong>Note:</strong> Keep a record of the final SuiteBundle and SuiteApp configuration, validation evidence, cutover date, known exceptions, and merchant approval for future support and audit purposes.</td>
+    <td><strong>Note:</strong> Keep a record of the final SuiteBundle and SuiteApp configuration for future support and audit purposes.</td>
   </tr>
 </table>
 
