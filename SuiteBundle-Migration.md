@@ -126,17 +126,18 @@ If validation is unsuccessful, pause the cutover and resolve the issue before re
 
 ### Migration completion checklist
 
-- [ ] SuiteApp installed and plug-in enabled.
-- [ ] SuiteApp Payment Processing Profile configured.
-- [ ] Required payment methods configured.
-- [ ] Pay by Link and SCIS configured, if applicable.
-- [ ] External role access reviewed.
-- [ ] Custom dependencies reviewed and updated.
-- [ ] Sandbox or test validation completed.
-- [ ] Production cutover completed and monitored.
-- [ ] Open SuiteBundle transactions reviewed.
-- [ ] SuiteBundle-generated Pay by Link URLs resolved.
-- [ ] Merchant approval received before SuiteBundle removal.
+Before completing the migration, confirm that:
+
+- [Review and document the existing SuiteBundle setup](SuiteBundle-Migration#1-prepare-for-migration)
+- [Install and configure the SuiteApp](SuiteBundle-Migration#2-install-and-configure-the-suiteapp)
+- [Review and update custom dependencies](SuiteBundle-Migration#3-review-custom-dependencies)
+- [Validate payment and integration scenarios](SuiteBundle-Migration#4-validate-the-suiteapp)
+- [Cut over new transactions to the SuiteApp](SuiteBundle-Migration#5-cut-over-to-the-suiteapp)
+- [Process existing SuiteBundle transactions](SuiteBundle-Migration#migration-activities---processing-suitebundle-transactions-through-suiteapp)
+- [Confirm that SuiteBundle Pay by Link URLs are no longer required](SuiteBundle-Migration#6-complete-the-migration)
+- [Verify payment results in NetSuite and Adyen](SuiteBundle-Migration#4-validate-the-suiteapp)
+- [Obtain business and technical approval](SuiteBundle-Migration#6-complete-the-migration)
+- [Uninstall the SuiteBundle after completing all validations](SuiteBundle-Migration#6-complete-the-migration)
 
 <table>
   <tr>
