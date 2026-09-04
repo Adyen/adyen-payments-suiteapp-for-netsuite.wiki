@@ -26,55 +26,29 @@ To setup the Credit/Debit Card Processing, the following steps must be completed
 
 1. Set the following fields on the Payment method form
 
-Field Description
-
-Name Set the name of the Credit/Debit Card type.
-
-Field Description
-
-Type Payment Card
-
-Requires Line-Level Data Check this box to process L2/L3 data
-
-Select the Adyen Payment Processing profile
-
-Associated Payment Processing Profiles:
-
-Countries Select the countries for which you want to show this payment method on your webstore.
-
-Display in Website Select the DISPLAY IN WEB SITE checkbox when using SCA
-
-Card Brands Select the Card brand (required for SCA and Adyen Pay By Link).
-
-Account Select the Account to debit upon successful payment processing
-
-Payment Visuals web/standard
+| Field | Description |
+| --- | --- |
+| **Name** | Set the name of the Credit/Debit Card type. |
+| **Type** | Payment Card |
+| **Requires Line-Level Data** | Check this box to process L2/L3 data |
+| **Associated Payment Processing Profiles** | Select the Adyen Payment Processing profile |
+| **Countries** | Select the countries for which you want to show this payment method on your webstore. |
+| **Display in website** | Select the DISPLAY IN WEB SITE checkbox when using SCA |
+| **Card Brands** | Select the Card brand (required for SCA and Adyen Pay By Link). |
+| **Account** | Select the Account to debit upon successful payment processing |
+| **Payment Visuals** | web/standard |
 
 1. Click Save
 
 Standard Credit Card Payment Method setup
 
-Fields VISA MasterCard Discover
-
-Discover America Express
-
-Name Visa Master Card
-
-Type Payment Card Payment Card Payment Card Payment Card
-
-Requires Line-Level Data ✅ ✅ ✅ ✅
-
-Card Brands VISA MASTERCARD DISCOVER AMEX
-
-web/standard web/standard web/standard web/standard
-
-Payment Visuals: flag
-
-/images/icons/credi tcard/pmt_amex.gif
-
-/images/icons/c reditcard/pmt_ mc.gif
-
-/images/icons/credi tcard/pmt_discover .gif
+| Field | VISA | MasterCard | Discover | American Express |
+| --- | --- | --- | --- | --- |
+| **Name** | Visa | Master Card | Discover | American Express |
+| **Type** | Payment Card | Payment Card | Payment Card | Payment Card |
+| **Requires Line-Level Data** | ✅ | ✅ | ✅ | ✅ |
+| **Card Brands** | VISA | MASTERCARD | DISCOVER | AMEX |
+| **Payment Visuals** | web/standard | web/standard | web/standard | web/standard |
 
 Payment Visuals: image url /images/icons/c reditcard/pmt_v isa.gif
 
@@ -88,29 +62,16 @@ Payment Visuals: image url /images/icons/c reditcard/pmt_v isa.gif
 
 1. Set the following fields on the Payment method form
 
-Field Description
-
-Name Set the name of the type.
-
-Type Select ACH
-
-Requires Line-Level Data Check this box to process L2/L3 data
-
-Select your Adyen Processing Profile
-
-Associated Payment Processing Profiles
-
-Countries Select the countries for which you want to show this payment method on your webstore.
-
-Display in website Select the DISPLAY IN WEB SITE checkbox when using SCA.
-
-Field Description
-
-Account Select the Account to Debit when the payment method is
-
-processed.
-
-Payment Visuals Go to Payment Visuals and fill out the FLAGS and URL fields.
+| Field | Description |
+| --- | --- |
+| **Name** | Set the name of the type. |
+| **Type** | Select ACH |
+| **Requires Line-Level Data** | Check this box to process L2/L3 data |
+| **Associated Payment Processing Profiles** | Select your Adyen Processing Profile |
+| **Countries** | Select the countries for which you want to show this payment method on your webstore. |
+| **Display in website** | Select the DISPLAY IN WEB SITE checkbox when using SCA. |
+| **Account** | Select the Account to Debit when the payment method is processed. |
+| **Payment Visuals** | Go to Payment Visuals and fill out the FLAGS and URL fields. |
 
 1. Click Save
 
@@ -128,25 +89,16 @@ If you plan to accept Klarna payments, you must create a separate payment method
 
 1. Set the following fields on the Payment method form
 
-Field Description
-
-Name Set the name of the type.
-
-Type Select External Checkout
-
-Requires Line-Level Data Check this box to process L2/L3 data
-
-Select your Adyen Processing Profile
-
-Associated Payment Processing Profiles
-
-Countries Select the countries for which you want to show this payment method on your webstore.
-
-Display in website Select the DISPLAY IN WEB SITE checkbox when using SCA.
-
-Account Select the Account to which payment method will be processed.
-
-Payment Visuals Go to Payment Visuals and fill out the FLAGS and URL fields.
+| Field | Description |
+| --- | --- |
+| **Name** | Set the name of the type. |
+| **Type** | Select External Checkout |
+| **Requires Line-Level Data** | Check this box to process L2/L3 data |
+| **Associated Payment Processing Profiles** | Select your Adyen Processing Profile |
+| **Countries** | Select the countries for which you want to show this payment method on your webstore. |
+| **Display in website** | Select the DISPLAY IN WEB SITE checkbox when using SCA. |
+| **Account** | Select the Account to which payment method will be processed. |
+| **Payment Visuals** | Go to Payment Visuals and fill out the FLAGS and URL fields. |
 
 1. Click Save
 
@@ -180,25 +132,16 @@ Note:
 
 1. Set the following fields on the Payment method form
 
-Field Description
-
-Name Set the name of the type.
-
-Type Select External Checkout
-
-Requires Line-Level Data Check this box to process L2/L3 data
-
-Select your Adyen Processing Profile
-
-Associated Payment Processing Profiles
-
-Countries Select the countries for which you want to show this payment method on your webstore.
-
-Display in website Select the DISPLAY IN WEB SITE checkbox when using SCA.
-
-Account Select the Account to which payment method will be processed.
-
-Payment Visuals Go to Payment Visuals and fill out the FLAGS and URL fields.
+| Field | Description |
+| --- | --- |
+| **Name** | Set the name of the type. |
+| **Type** | Select External Checkout |
+| **Requires Line-Level Data** | Check this box to process L2/L3 data |
+| **Associated Payment Processing Profiles** | Select your Adyen Processing Profile |
+| **Countries** | Select the countries for which you want to show this payment method on your webstore. |
+| **Display in website** | Select the DISPLAY IN WEB SITE checkbox when using SCA. |
+| **Account** | Select the Account to which payment method will be processed. |
+| **Payment Visuals** | Go to Payment Visuals and fill out the FLAGS and URL fields. |
 
 1. Click Save
 
@@ -212,25 +155,16 @@ Payment Visuals Go to Payment Visuals and fill out the FLAGS and URL fields.
 
 1. Set the following fields on the Payment method form
 
-Field Description
-
-Name Set the name of the type.
-
-Type Set to Pay By reference
-
-Requires Line-Level Data Check this box to process L2/L3 data
-
-Select your Adyen Processing Profile
-
-Associated Payment Processing Profiles
-
-Countries Select the countries for which you want to show this payment method on your webstore.
-
-Display in website Select the DISPLAY IN WEB SITE checkbox when using SCA.
-
-Account Select the Account to which payment method will be processed.
-
-Payment Visuals Go to Payment Visuals and fill out the FLAGS and URL fields.
+| Field | Description |
+| --- | --- |
+| **Name** | Set the name of the type. |
+| **Type** | Set to Pay By reference |
+| **Requires Line-Level Data** | Check this box to process L2/L3 data |
+| **Associated Payment Processing Profiles** | Select your Adyen Processing Profile |
+| **Countries** | Select the countries for which you want to show this payment method on your webstore. |
+| **Display in website** | Select the DISPLAY IN WEB SITE checkbox when using SCA. |
+| **Account** | Select the Account to which payment method will be processed. |
+| **Payment Visuals** | Go to Payment Visuals and fill out the FLAGS and URL fields. |
 
 1. Click Save
 
@@ -248,25 +182,16 @@ Note: Pay By Reference works when Payment Instrument is turned on
 
 1. Set the following fields on the Payment method form
 
-Field Description
-
-Name Set the name of the type.
-
-Type Set to Payment Card Token
-
-Requires Line-Level Data Check this box to process L2/L3 data
-
-Select your Adyen Processing Profile
-
-Associated Payment Processing Profiles
-
-Countries Select the countries for which you want to show this payment method on your webstore.
-
-Display in website Select the DISPLAY IN WEB SITE checkbox when using SCA.
-
-Account Select the Account to which payment method will be processed.
-
-Payment Visuals Go to Payment Visuals and fill out the FLAGS and URL fields.
+| Field | Description |
+| --- | --- |
+| **Name** | Set the name of the type. |
+| **Type** | Set to Payment Card Token |
+| **Requires Line-Level Data** | Check this box to process L2/L3 data |
+| **Associated Payment Processing Profiles** | Select your Adyen Processing Profile |
+| **Countries** | Select the countries for which you want to show this payment method on your webstore. |
+| **Display in website** | Select the DISPLAY IN WEB SITE checkbox when using SCA. |
+| **Account** | Select the Account to which payment method will be processed. |
+| **Payment Visuals** | Go to Payment Visuals and fill out the FLAGS and URL fields. |
 
 1. Click Save
 
@@ -280,25 +205,16 @@ Payment Visuals Go to Payment Visuals and fill out the FLAGS and URL fields.
 
 1. Set the following fields on the Payment method form
 
-Field Description
-
-Name Set the name of the type.
-
-Type Set to General Token
-
-Requires Line-Level Data Check this box to process L2/L3 data
-
-Select your Adyen Processing Profile
-
-Associated Payment Processing Profiles
-
-Countries Select the countries for which you want to show this payment method on your webstore.
-
-Display in website Select the DISPLAY IN WEB SITE checkbox when using SCA.
-
-Account Select the Account to which payment method will be processed.
-
-Payment Visuals Go to Payment Visuals and fill out the FLAGS and URL fields.
+| Field | Description |
+| --- | --- |
+| **Name** | Set the name of the type. |
+| **Type** | Set to General Token |
+| **Requires Line-Level Data** | Check this box to process L2/L3 data |
+| **Associated Payment Processing Profiles** | Select your Adyen Processing Profile |
+| **Countries** | Select the countries for which you want to show this payment method on your webstore. |
+| **Display in website** | Select the DISPLAY IN WEB SITE checkbox when using SCA. |
+| **Account** | Select the Account to which payment method will be processed. |
+| **Payment Visuals** | Go to Payment Visuals and fill out the FLAGS and URL fields. |
 
 1. Click Save
 

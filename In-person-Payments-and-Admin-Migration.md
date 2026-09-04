@@ -69,45 +69,26 @@ Your POS implementation needs its own payment processing profile. To create a pa
 Profiles > New.
 2. In the Name column, find Adyen and select Add Profile. This opens a page for editing the new profile. Fill out the following fields:
 
-Field Description
-
-Website Select the SCIS website.
-
-Name A unique name for this profile.
-
-Subsidiary The NetSuite Subsidiary for this profile.
-
-Settlement currency
-
-The currency in which Adyen should pay out to your bank account.
-
-The currencies that Adyen will process for this profile.
-
-Charge currency
-
-Settlement Bank Account
-
-The bank account that receives the payouts from Adyen.
-
-Test mode Use Adyen test endpoints. If selected, this overrides the endpoint that you enter in the PRODUCTION ENDPOINT DOMAIN PREFIX below.
-
-Inactive Disable this payment processing profile.
+| Field | Description |
+| --- | --- |
+| **Website** | Select the SCIS website. |
+| **Name** | A unique name for this profile. |
+| **Subsidiary** | The NetSuite Subsidiary for this profile. |
+| **Settlement currency** | The currency in which Adyen should pay out to your bank account. |
+| **Charge currency** | The currencies that Adyen will process for this profile. |
+| **Settlement Bank Account** | The bank account that receives the payouts from Adyen. |
+| **Test Mode** | Use Adyen test endpoints. If selected, this overrides the endpoint that you enter in the PRODUCTION ENDPOINT DOMAIN PREFIX below. |
+| **Inactive** | Disable this payment processing profile. |
 
 1. In the Authentication Credentials section, enter the username and basic authentication password that you set up in your Adyen Customer Area in Step 1.
 
 1. In the Adyen SuitePayment Main Config section, fill out the following fields:
 
-Field Description
-
-Merchant Account ID The name of your Adyen merchant account for which the POS payments will be processed.
-
-Production Endpoint Domain Prefix
-
-The live URL prefix from your Customer Area > Account> API URLs > Point of Sale. Example: `pos-payment-test`. This field is not used when you check the TEST MODE above.
-
-Select: POS
-
-Shopper Interaction Override
+| Field | Description |
+| --- | --- |
+| **Merchant Account ID** | The name of your Adyen merchant account for which the POS payments will be processed. |
+| **Production Endpoint Domain Prefix** | The live URL prefix from your Customer Area > Account> API URLs > Point of Sale. Example: `pos-payment-test`. This field is not used when you check the TEST MODE above. |
+| **Shopper Interaction Override** | Select: POS |
 
 5. In the Payment Information section, select Adyen EMV.
 6. In the Gateway Request Types section, check AUTHORIZATIONS, CAPTURES, SALES, and

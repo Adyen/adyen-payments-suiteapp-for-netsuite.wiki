@@ -22,19 +22,12 @@ Processing ACH on a Sales Order.
 
 ![Instructional screenshot from source page 76](assets/page-076-image-085.png)
 
-Field Description
-
-Payment Option Select an existing ACH or create a new ACH payment method by clicking on the “+”.
-
-Payment Operation Set to Sale
-
-Payment Processing
-
-Set to your Adyen Payment Processing Profile
-
-Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Select an existing ACH or create a new ACH payment method by clicking on the “+”. |
+| **Payment Operation** | Set to Sale Payment Processing |
+| **Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -49,29 +42,18 @@ Handling Mode Set to Process
 
 1. Set the fields required for payment card:
 
-Field Description
-
-Type Select payment method type ACH
-
-Payment Method Select the type of payment method
-
-Customer Automatically selected based on the customer on the order
-
-Preserve on File Set to true to save the ACH Credentials for future transactions
-
-Default Set to true to make this the default payment option for the
-
-customer
-
-Bank Account Number Enter the Account number
-
-Routing Number Enter Routing number
-
-Account Owner Name Enter the Account owners name
-
-Account Type Select an Account Type
-
-Bank Name Enter the Account owner’s bank Name
+| Field | Description |
+| --- | --- |
+| **Type** | Select payment method type ACH |
+| **Payment Method** | Select the type of payment method |
+| **Custome** | Automatically selected based on the customer on the orde |
+| **Preserve on File** | Set to true to save the ACH Credentials for future transactions |
+| **Default** | Set to true to make this the default payment option for the custome |
+| **Bank Account Numbe** | Enter the Account numbe |
+| **Routing Numbe** | Enter Routing numbe |
+| **Account** | Owner Name Enter the Account owners name |
+| **Account Type** | Select an Account Type |
+| **Bank Name** | Enter the Account owner’s bank Name |
 
 1. Click Save
 
@@ -87,19 +69,12 @@ Processing ACH on a Standalone Cash Sale
 
 ![Instructional screenshot from source page 78](assets/page-078-image-088.png)
 
-Field Description
-
-Payment Option Select an existing ACH or create a new ACH payment method
-
-Payment Operation Set to Sale
-
-Set to your Adyen Payment Processing Profile
-
-Payment Processing Profile
-
-Field Description
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Select an existing ACH or create a new ACH payment method |
+| **Payment Operation** | Set to Sale |
+| **Payment Processing Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -115,17 +90,12 @@ Processing a Customer Deposit on a Sales Order with ACH payment method
 
 ![Instructional screenshot from source page 79](assets/page-079-image-089.png)
 
-Field Description
-
-Payment Option Select an existing ACH or create a new ACH payment method
-
-Payment Operation Set to Sale
-
-Set to your Adyen Payment Processing Profile
-
-Payment Processing Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Select an existing ACH or create a new ACH payment method |
+| **Payment Operation** | Set to Sale |
+| **Payment Processing Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -141,17 +111,12 @@ Applying a Customer Payment on an invoice using ACH payment method.
 
 ![Instructional screenshot from source page 80](assets/page-080-image-090.png)
 
-Field Description
-
-Payment Option Select an existing ACH or create a new ACH payment method
-
-Payment Operation Set to Sale
-
-Set to your Adyen Payment Processing Profile
-
-Payment Processing Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Select an existing ACH or create a new ACH payment method |
+| **Payment Operation** | Set to Sale |
+| **Payment Processing Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -169,19 +134,12 @@ Handling Mode Set to Process
 
 ![Instructional screenshot from source page 80](assets/page-080-image-091.png)
 
-Field Description
-
-Payment Option Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile)
-
-Field Description
-
-Payment Operation Authorization/Sale
-
-Set to your Adyen Payment Processing Profile
-
-Payment Processing Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile) |
+| **Payment Operation** | Authorization/Sale |
+| **Payment Processing Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -211,17 +169,12 @@ Link
 
 1. Set the fields required for Payment processing:
 
-Field Description
-
-Payment Option Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile)
-
-Payment Operation Set to Sale
-
-Set to your Adyen Payment Processing Profile
-
-Payment Processing Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile) |
+| **Payment Operation** | Set to Sale |
+| **Payment Processing Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 

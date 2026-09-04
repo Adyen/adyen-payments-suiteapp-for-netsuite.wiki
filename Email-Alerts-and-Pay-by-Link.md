@@ -65,25 +65,13 @@ You can use the Pay by Link feature of Adyen in NetSuite to offer payment links 
 1. Go to Setup > Company > General Preferences.
 2. Configure the following fields in the Custom Preferences tab:
 
-Field Description
-
-Pay by Link Test Mode Check this box to turn on test mode.
-
-Generate Pay By link on Before Submit
-
-Check this box if you want the Pay by Link payment URL to generate before you submit an invoice. Otherwise, the payment URL is generated after you submit.
-
-Pay By Link : Payment Method 1
-
-Select a payment method in a payment profile that uses Pay by Link.
-
-Pay By Link: Payment Method 2
-
-Select a payment method in a payment profile that uses Pay by Link.
-
-Pay By Link: Payment Method 3
-
-Select a payment method in a payment profile that uses Pay by Link.
+| Field | Description |
+| --- | --- |
+| **Pay by Link Test Mode** | Check this box to turn on test mode. |
+| **Generate Pay By link on Before Submit** | Check this box if you want the Pay by Link payment URL to generate before you submit an invoice. Otherwise, the payment URL is generated after you submit. |
+| **Pay By Link : Payment Method 1** | Select a payment method in a payment profile that uses Pay by Link. |
+| **Pay By Link: Payment Method 2** | Select a payment method in a payment profile that uses Pay by Link. |
+| **Pay By Link: Payment Method 3** | Select a payment method in a payment profile that uses Pay by Link. |
 
 ### Configure Pay by Link Record Configuration
 
@@ -93,24 +81,12 @@ Select a payment method in a payment profile that uses Pay by Link.
 New Record in the same row.
 3. Configure the following fields:
 
-Field Description
-
-Name Enter a name for this record.
-
-Payment Processing profile Internal ID
-
-Enter the record ID for the Payment Processing Profile (PPP).
-
-To find the record ID:
-
-1. Go to Setup > Accounting > Payment Processing Profiles.
-2. Select View for the PPP you use for Pay by Link. The ID is the last number in the URL. For example, in the URL example.app.netsuite.com/app/setup/ creditcardsetup.nl?id=5, the ID is 5.
-
-Subsidiary Select the subsidiary assigned to the PPP.
-
-Adyen SuitePayment Config Select the SuitePayment Config ID.
-
-To find the Config ID:
+| Field | Description |
+| --- | --- |
+| **Name** | Enter a name for this record. |
+| **Payment Processing profile Internal ID** | Enter the record ID for the Payment Processing Profile (PPP). To find the record ID: 1. Go to Setup > Accounting > Payment Processing Profiles. 2. Select View for the PPP you use for Pay by Link. The ID is the last number in the URL. For example, in the URL example.app.netsuite.com/app/setup/ creditcardsetup.nl?id=5, the ID is 5. |
+| **Subsidiary** | Select the subsidiary assigned to the PPP. |
+| **Adyen SuitePayment Config** | Select the SuitePayment Config ID. To find the Config ID: |
 
 1. Go to Setup > Accounting > Payment Processing Profiles.
 2. Select View for the PPP you use for Pay by Link.

@@ -148,25 +148,20 @@ Complete the following steps to setup Webhooks:
 3. From the list of Webhooks, next to Standard Webhook, select Add.
 4. Under General, configure the following:
 
-Setting Description
-
-Enabled Select the toggle to enable or disable the Webhook.
-
-Version The Webhook version.
-
-Description Your description of the Webhook.
-
-Merchant accounts You can apply the Webhook to all merchant accounts for a company account, include only specific merchant accounts, or exclude specific merchant accounts for your company account.
+| Setting | Description |
+| --- | --- |
+| **Enabled** | Select the toggle to enable or disable the Webhook. |
+| **Version** | The Webhook version. |
+| **Description** | Your description of the Webhook. |
+| **Merchant accounts** | You can apply the Webhook to all merchant accounts for a company account, include only specific merchant accounts, or exclude specific merchant accounts for your company account. |
 
 1. Under Server configuration, configure the following:
 
-Setting Description
-
-URL The postback URL from your Payment Processing Profile in NetSuite. To find this, go to the payment processing profile in View mode, and then to the Payment Information section.
-
-Method JSON
-
-Encryption protocol TLSv.1.2
+| Setting | Description |
+| --- | --- |
+| **URL** | The postback URL from your Payment Processing Profile in NetSuite. To find this, go to the payment processing profile in View mode, and then to the Payment Information section. |
+| **Method** | JSON |
+| **Encryption protocol** | TLSv.1.2 |
 
 1. Select Save Configuration.
 
@@ -264,142 +259,63 @@ To setup a Payment Processing Profile in NetSuite and connect your Adyen Custome
 
 ![Instructional screenshot from source page 17](assets/page-017-image-010.png)
 
-Field Description
-
-Website Select the SuiteCommerce Advanced (SCA) or
-
-SuiteCommerce In-store (SCIS) websites that you want to
-
-configure for this profile
-
-Name Type a unique Name to identify the different profiles.(Suite
-
-App).
-
-Subsidiary Select the NetSuite subsidiary (legal entity) for the profile
-
-Settlement Currency The currency in which Adyen should pay out to your bank account.
-
-Charge Currencies The currencies that Adyen will process for this profile.
-
-Support Line Level Data Set this checkbox to allow for L2/L3 data processing
-
-Field Description
-
-Settlement Bank Account The bank account that receives the payouts from Adyen.
-
-Test Mode Check this box to use Adyen test endpoints and environment. When used, this overrides the endpoint set in the PRODUCTION ENDPOINT DOMAIN PREFIX field.
-
-Payer Authentication Enables 3D Secure authentication. To enable 3D Secure in SuiteCommerce Advance Website (SCA) refer this section
-
-Inactive Disables this payment processing profile.
+| Field | Description |
+| --- | --- |
+| **Website** | Select the SuiteCommerce Advanced (SCA) or SuiteCommerce In-store (SCIS) websites that you want to configure for this profile |
+| **Name** | Type a unique Name to identify the different profiles.(Suite App). |
+| **Subsidiary** | Select the NetSuite subsidiary (legal entity) for the profile |
+| **Settlement currency** | The currency in which Adyen should pay out to your bank account. |
+| **Charge Currencies** | The currencies that Adyen will process for this profile. |
+| **Support Line Level Data** | Set this checkbox to allow for L2/L3 data processing |
+| **Settlement Bank Account** | The bank account that receives the payouts from Adyen. |
+| **Test Mode** | Check this box to use Adyen test endpoints and environment. When used, this overrides the endpoint set in the PRODUCTION ENDPOINT DOMAIN PREFIX field. |
+| **Payer Authentication** | Enables 3D Secure authentication. To enable 3D Secure in SuiteCommerce Advance Website (SCA) refer this section |
+| **Inactive** | Disables this payment processing profile. |
 
 1. In the Authentication Credentials section, fill the following fields:
 
 ![Instructional screenshot from source page 18](assets/page-018-image-011.png)
 
-Field Description
-
-User Name Please paste the username stored securely in step 1 of setup your API Credential section of setting up Adyen Customer Area. Example values is ws@Company.[YourCompanyAccount]. Be aware that this field is case sensitive.
-
-Password Please paste the password stored securely in step 1 of setup your API Credential section of setting up Adyen Customer Area. Be aware that this field is case sensitive.
+| Field | Description |
+| --- | --- |
+| **User Name** | Please paste the username stored securely in step 1 of setup your API Credential section of setting up Adyen Customer Area. Example values is ws@Company.[YourCompanyAccount]. Be aware that this field is case sensitive. |
+| **Password** | Please paste the password stored securely in step 1 of setup your API Credential section of setting up Adyen Customer Area. Be aware that this field is case sensitive. |
 
 1. In the [ES] Adyen SuitePayment Main Config section, fill the following fields:
 
 ![Instructional screenshot from source page 19](assets/page-019-image-012.png)
 
-Field Description
-
-Merchant Account ID
-
-The name of your Adyen Merchant account for which payments will be processed. To find your Merchant ID, log in to your Adyen Customer Area — it will be displayed in the top right corner. If you cannot locate it, contact the Adyen Support team for assistance.
-
-Production endpoint domain Enter the prefix for your live URL, which you can find in your Adyen Live Customer Area under Developers > API URLs > Prefix. Example: 23tx059714e3400a-CompanyName
-
-Field Description
-
-- Live environment: Append -pal-live to the prefix. Example: 23tx059714e3400a-CompanyName-pal-live
-- Test environment: Append -pal-test to the prefix. Example: 23tx059714e3400a-CompanyName-pal-test
-
-Check endpoint domain prefix
-
-The prefix for your live URL. Get it from your Adyen live Customer Area > Developers > API URLs > Prefix. Example: 23tx059714e3400a-CompanyName. Append -checkout-live to the end of the prefix. Example: 23tx059714e3400a-CompanyName-checkout-live. For a test environment, append -checkout-test instead. Note: this field is mandatory for Hosted Checkout.
-
-Fraud Offset Adyen has its own risk management system to help you fight fraud. Adyen assigns each Fraud score to payment transactions. This setting allows merchants to loosen the Fraud rules by offsetting the fraud score.
-
-Shopper interaction override
-
-Specify the type of payments that you want to process through this profile. Possible values:
-
-- Ecommerce: if you are using 3D Secure 2 authentication.
-- MOTO: if you are accepting payments by mail, fax, or phone.
-- POS: if you are accepting point-of-sale payments through SCIS. For all other transactions, leave this field blank.
-
-Checkout API key entry
-
-Enter the API Key from your Adyen Customer Area. This is only required when using Pay by Link Invoices in Netsuite.
-
-Recurring processing model
-
-Select a default recurring processing model. This will be sent with the payment request.
-
-Payment Card tokenization
-
-Select Yes if you want to tokenize payment cards. Otherwise, select No.
-
-This field adds a buffer amount to each authorization request, calculated based on the percentage specified in this field.
-
-Default Authorization Buffer (Must be in %)
-
-When checked, the billing Address parameter won't be sent on all requests to Adyen.
-
-Suppress Billing Address submission
-
-Klarna Payment method
-
-Select Klarna - Pay Later if you are accepting the Klarna Pay Later payment method.
-
-Field Description
-
-Klarna Accounts payment method
-
-Select Klarna - Pay over time if you are accepting the Klarna Pay over time payment method.
-
-WeChat payment method
-
-Select WeChat if you are accepting the WeChat Pay payment method.
-
-SCIS: Suppress signature capture
-
-Enable if you want to process transaction through SCIS without requiring signature from the customer
-
-Manual key entry - keyed payment method
-
-Select payment method for transaction where you want customer to key in their card details manually on the EMV machine while processing through SCIS
-
-Select payment method that is going to be used for transaction processed as Mail Order/Telephone Order (MOTO) through SCIS
-
-Manual key entry - MOTO payment method
+| Field | Description |
+| --- | --- |
+| **Merchant Account ID** | The name of your Adyen Merchant account for which payments will be processed. To find your Merchant ID, log in to your Adyen Customer Area — it will be displayed in the top right corner. If you cannot locate it, contact the Adyen Support team for assistance. |
+| **Production endpoint domain** | Enter the prefix for your live URL, which you can find in your Adyen Live Customer Area under Developers > API URLs > Prefix. Example: 23tx059714e3400a-CompanyName - Live environment: Append -pal-live to the prefix. Example: 23tx059714e3400a-CompanyName-pal-live - Test environment: Append -pal-test to the prefix. Example: 23tx059714e3400a-CompanyName-pal-test |
+| **Check endpoint domain prefix** | The prefix for your live URL. Get it from your Adyen live Customer Area > Developers > API URLs > Prefix. Example: 23tx059714e3400a-CompanyName. Append -checkout-live to the end of the prefix. Example: 23tx059714e3400a-CompanyName-checkout-live. For a test environment, append -checkout-test instead. Note: this field is mandatory for Hosted Checkout. |
+| **Fraud Offset** | Adyen has its own risk management system to help you fight fraud. Adyen assigns each Fraud score to payment transactions. This setting allows merchants to loosen the Fraud rules by offsetting the fraud score. |
+| **Shopper Interaction Override** | Specify the type of payments that you want to process through this profile. Possible values: - Ecommerce: if you are using 3D Secure 2 authentication. - MOTO: if you are accepting payments by mail, fax, or phone. - POS: if you are accepting point-of-sale payments through SCIS. For all other transactions, leave this field blank. |
+| **Checkout API key entry** | Enter the API Key from your Adyen Customer Area. This is only required when using Pay by Link Invoices in Netsuite. |
+| **Recurring processing model** | Select a default recurring processing model. This will be sent with the payment request. |
+| **Payment Card tokenization** | Select Yes if you want to tokenize payment cards. Otherwise, select No. |
+| **Default Authorization Buffer (Must be in %)** | This field adds a buffer amount to each authorization request, calculated based on the percentage specified in this field. |
+| **Suppress Billing Address submission** | When checked, the billing Address parameter won't be sent on all requests to Adyen. |
+| **Klarna Payment method** | Select Klarna - Pay Later if you are accepting the Klarna Pay Later payment method. |
+| **Klarna Accounts payment method** | Select Klarna - Pay over time if you are accepting the Klarna Pay over time payment method. |
+| **WeChat payment method** | Select WeChat if you are accepting the WeChat Pay payment method. |
+| **SCIS: Suppress signature capture** | Enable if you want to process transaction through SCIS without requiring signature from the custome |
+| **Manual key entry - keyed payment method** | Select payment method for transaction where you want customer to key in their card details manually on the EMV machine while processing through SCIS |
+| **Manual key entry - MOTO payment method** | Select payment method that is going to be used for transaction processed as Mail Order/Telephone Order (MOTO) through SCIS |
 
 1. In the Hosted Payments Page Configuration, fill the following fields:
 
 ![Instructional screenshot from source page 21](assets/page-021-image-013.png)
 
-Field Description
-
-Theme ID This field is required to change the look and feel of external checkout. This can be obtained from the Adyen Customer Area. An invalid themeId will cause an issue in the Adyen Hosted Checkout. A blank themeId will show the default skin of Adyen
-
-Field Description
-
-Skin Code To be reviewed
-
-Allow Skip payment page This allows for payment page selection to be skipped if payment has been pre-selected.
-
-Multi-page To be reviewed
-
-Session Validity (Seconds) To be reviewed
-
-HMAC Key Entry Log in to your Customer Area. Go to Developers > Webhooks Search by endpoint URL or WebhookID to find the webhook you want to update and select the edit icon. Go to Security and select the edit icon for HMAC key. Select Generate for a new key. Copy the HMAC key and store it securely in your system. You won't be able to restore it later. Select Save Configuration.
+| Field | Description |
+| --- | --- |
+| **Theme ID** | This field is required to change the look and feel of external checkout. This can be obtained from the Adyen Customer Area. An invalid themeId will cause an issue in the Adyen Hosted Checkout. A blank themeId will show the default skin of Adyen |
+| **Skin Code** | To be reviewed |
+| **Allow Skip payment page** | This allows for payment page selection to be skipped if payment has been pre-selected. |
+| **Multi-page** | To be reviewed |
+| **Session Validity (Seconds)** | To be reviewed |
+| **HMAC Key Entry** | Log in to your Customer Area. Go to Developers > Webhooks Search by endpoint URL or WebhookID to find the webhook you want to update and select the edit icon. Go to Security and select the edit icon for HMAC key. Select Generate for a new key. Copy the HMAC key and store it securely in your system. You won't be able to restore it later. Select Save Configuration. |
 
 1. In the Pay by Link Configuration section, fill the following fields:
 
@@ -412,45 +328,23 @@ HMAC Key Entry Log in to your Customer Area. Go to Developers > Webhooks Search 
 
 ![Instructional screenshot from source page 22](assets/page-022-image-015.png)
 
-Field Description
-
-Pay By Link: Tokenization For this feature to work, "Payment Instruments" (Setup > Company > Enable Features > Transactions > Payment Processing) must be enabled. If enabled, this feature will tokenize the payment details used in a Pay By Link transaction. The token will be saved to the
-
-Field Description
-
-Payments Instruments list on the Customer page and can be used again in future transactions within NetSuite. Disabling this feature will prevent a token from being created and stored within NetSuite.
-
-Pay By Link: Default via tokenization
-
-For this feature to work, "Payment Instruments" (Setup > Company > Enable Features > Transactions > Payment Processing) must be enabled. The "PAY BY LINK: TOKENIZATION" field must also be enabled. This feature is only applicable to Invoices that use Pay by Link. If enabled, this feature will save the tokenized card from an Invoice as the default payment method for the Customer. The default card token is changed only from the Payments Instruments list on the Customer page. Disabling this feature will prevent a token from being saved as a default payment method within NetSuite.
-
-Select the payment method you are using for Pay By Link.
-
-Pay By Link: Payment Method
-
-Pay By Link: Time out Your default timeout hours.
-
-Pay By Link: Blocked methods
-
-Enter payment codes or brand codes of blocked payment methods. Separate each value with a comma. You can leave this field blank otherwise.
-
-Pay By Link: Allowed methods
-
-If you limit Pay By Link to specific payment methods, enter the payment codes or brand codes. Separate each value with a comma. You can leave this field blank otherwise.
+| Field | Description |
+| --- | --- |
+| **Pay By Link: Tokenization** | For this feature to work, "Payment Instruments" (Setup > Company > Enable Features > Transactions > Payment Processing) must be enabled. If enabled, this feature will tokenize the payment details used in a Pay By Link transaction. The token will be saved to the Payments Instruments list on the Customer page and can be used again in future transactions within NetSuite. Disabling this feature will prevent a token from being created and stored within NetSuite. |
+| **Pay By Link: Default via tokenization** | For this feature to work, "Payment Instruments" (Setup > Company > Enable Features > Transactions > Payment Processing) must be enabled. The "PAY BY LINK: TOKENIZATION" field must also be enabled. This feature is only applicable to Invoices that use Pay by Link. If enabled, this feature will save the tokenized card from an Invoice as the default payment method for the Customer. The default card token is changed only from the Payments Instruments list on the Customer page. Disabling this feature will prevent a token from being saved as a default payment method within NetSuite. |
+| **Pay By Link: Payment Method** | Select the payment method you are using for Pay By Link. |
+| **Pay By Link: Time out** | Your default timeout hours. |
+| **Pay By Link: Blocked methods** | Enter payment codes or brand codes of blocked payment methods. Separate each value with a comma. You can leave this field blank otherwise. Pay By Link: Allowed methods If you limit Pay By Link to specific payment methods, enter the payment codes or brand codes. Separate each value with a comma. You can leave this field blank otherwise. |
 
 1. In the Reauthorization Configuration, fill the following fields:
 
 ![Instructional screenshot from source page 23](assets/page-023-image-016.png)
 
-Field Description
-
-Enable Re-authorization Enabling the preference will allow you to re-authorize transactions manually and in bulk using mass update, as well as automatically re-authorize transactions based on their status and expiration date. For more information, please refer to the Adyen documentation
-
-Default Expiration for Authorization
-
-This field specifies the number of days before authorization expires. Use this field if you are enabling re-authorization and wish to set a default expiration date for sales orders. The value you enter will determine the default expiration timestamp recorded in the Adyen authorization detail. For instance, if you input "7," the default expiration will be set to 7 days from the authorization date. By default, if not modified, it is set to 7 days
-
-Enable 3DS 2.0 Enable/Disable 3DS 2.0 Authentication for transaction. Checked if 3DS is enabled.
+| Field | Description |
+| --- | --- |
+| **Enable Re-authorization** | Enabling the preference will allow you to re-authorize transactions manually and in bulk using mass update, as well as automatically re-authorize transactions based on their status and expiration date. For more information, please refer to the Adyen documentation |
+| **Default Expiration for Authorization** | This field specifies the number of days before authorization expires. Use this field if you are enabling re-authorization and wish to set a default expiration date for sales orders. The value you enter will determine the default expiration timestamp recorded in the Adyen authorization detail. For instance, if you input "7," the default expiration will be set to 7 days from the authorization date. By default, if not modified, it is set to 7 days |
+| **Enable 3DS 2.0** | Enable/Disable 3DS 2.0 Authentication for transaction. Checked if 3DS is enabled. |
 
 Note: In addition to the configuration fields described above, please refer to the Reauthorization
 
@@ -477,27 +371,11 @@ section to complete the remaining setup steps required for enabling re-authoriza
 
 ![Instructional screenshot from source page 25](assets/page-025-image-020.png)
 
-Field Description
-
-Replace payment card
-
-by token
-
-Select this checkbox if you want a token to replace payment card details. This only applies if PAYMENT CARD TOKENIZATION under [ES] Adyen SuitePayment Main Config is set to Yes.
-
-Payment card token
-
-payment method
-
-Select Payment Method for Payment Card Token if you want to replace Payment Card by token. You can configure this payment method following Payment Card Token section
-
-Field Description
-
-General token payment
-
-method
-
-Select Payment Method for General Token if you want to replace payment option by token. You can configure this payment method following General Token section
+| Field | Description |
+| --- | --- |
+| **Replace payment card by token** | Select this checkbox if you want a token to replace payment card details. This only applies if PAYMENT CARD TOKENIZATION under [ES] Adyen SuitePayment Main Config is set to Yes. |
+| **Payment card token payment method** | Select Payment Method for Payment Card Token if you want to replace Payment Card by token. You can configure this payment method following Payment Card Token section |
+| **General token payment method** | Select Payment Method for General Token if you want to replace payment option by token. You can configure this payment method following General Token section |
 
 12.Click Save.
 
@@ -511,29 +389,24 @@ This change directly affects critical Adyen functionalities, including SuiteComm
 
 To ensure uninterrupted operations and avoid feature failure, you are required to manually enable External Roles access for all the script deployment of the following script immediately after SuiteApp installation by Navigating to Customization > Scripting > Script Deployments
 
-Script Name Required Action
-
-[ES] UE_SetCustomData Enable External Role
-
-[ES] UE Adyen Auth Details [ES] UE Delete Similar Token
-
-Enable External Role Enable External Role
+| Script Name | Required Action |
+| --- | --- |
+| [ES] UE_SetCustomData | Enable External Role |
+| [ES] UE Adyen Auth Details | Enable External Role |
+| [ES] UE Delete Similar Token | Enable External Role |
 
 ## Suite App Upgrades
 
 You can find out about a new release from the Suite Apps by navigating to Suite Apps > Search for Adyen for NetSuite Suite Payment. Below is how to upgrade the Adyen SuiteApp in your Production and Sandbox account.
 
-Account Type How to Upgrade
-
-Production/Demo
-
-New releases are automatically applied to Merchant accounts, requiring no manual changes or configurations. However, to access the latest release upgrade, Merchants must submit a request to the Adyen team for their NetSuite account to be updated.
-
-Sandbox To Install the New Update to Sandbox, you can follow these steps.
+| Account Type | How to Upgrade |
+| --- | --- |
+| **Production/Demo** | New releases are automatically applied to Merchant accounts, requiring no manual changes or configurations. However, to access the latest release upgrade, Merchants must submit a request to the Adyen team for their NetSuite account to be updated. |
+| **Sandbox** | To Install the New Update to Sandbox, you can follow these steps.
 
 1. When navigating to the Adyen plug-in from the SuiteApp marketplace, you will have the option to upgrade to the latest version.
 
-2. After the upgrade, you do not need to make any changes to the configurations.
+2. After the upgrade, you do not need to make any changes to the configurations. |
 
 ## Reauthorization
 

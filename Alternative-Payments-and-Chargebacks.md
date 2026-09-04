@@ -48,19 +48,12 @@ Navigate to Transaction > Sales > Sales Order
 
 ![Instructional screenshot from source page 105](assets/page-105-image-134.png)
 
-Field Description
-
-Payment Option Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile)
-
-Payment Operation Authorization/Sale
-
-Payment Processing
-
-Set to your Adyen Payment Processing Profile
-
-Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile) |
+| **Payment Operation** | Authorization/Sale Payment Processing |
+| **Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -97,19 +90,12 @@ Navigate to Transaction > Sales > Sales Order
 
 ![Instructional screenshot from source page 106](assets/page-106-image-137.png)
 
-Field Description
-
-Payment Option Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile)
-
-Payment Operation Authorization/Sale
-
-Payment Processing
-
-Set to your Adyen Payment Processing Profile
-
-Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile) |
+| **Payment Operation** | Authorization/Sale Payment Processing |
+| **Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 13.Click Save
 

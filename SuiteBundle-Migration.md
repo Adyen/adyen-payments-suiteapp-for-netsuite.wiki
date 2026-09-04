@@ -30,17 +30,12 @@ while completing the capture process for any authorizations previously created i
 
 ![Instructional screenshot from source page 113](assets/page-113-image-143.png)
 
-Field Description
-
-Payment Option Select an existing Payment Card Token/General Token or create a new Payment Card/ACH by clicking on the “+” next to the dropdown.
-
-Payment Operation Set to Authorization
-
-Set to your Adyen Bundle Payment Processing Profile
-
-Payment Processing Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Select an existing Payment Card Token/General Token or create a new Payment Card/ACH by clicking on the “+” next to the dropdown. |
+| **Payment Operation** | Set to Authorization |
+| **Payment Processing Profile** | Set to your Adyen Bundle Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -54,17 +49,12 @@ Handling Mode Set to Process
 
 1. Set the fields required for payment processing:
 
-Field Description
-
-Payment Option Select an existing Payment Card or create a new Payment Card
-
-Payment Operation Set to Capture Authorization
-
-Set to your Adyen SuiteApp Payment Processing Profile
-
-Payment Processing Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Select an existing Payment Card or create a new Payment Card |
+| **Payment Operation** | Set to Capture Authorization |
+| **Payment Processing Profile** | Set to your Adyen SuiteApp Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 ![Instructional screenshot from source page 114](assets/page-114-image-144.png)
 
@@ -89,17 +79,12 @@ Handling Mode Set to Process
 
 ![Instructional screenshot from source page 115](assets/page-115-image-146.png)
 
-Field Description
-
-Payment Option Select an existing Payment or create a new payment card May method
-
-Payment Operation Set to Sale
-
-Set to your Adyen Bundle Payment Processing Profile
-
-Payment Processing Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Select an existing Payment or create a new payment card May method |
+| **Payment Operation** | Set to Sale |
+| **Payment Processing Profile** | Set to your Adyen Bundle Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -119,17 +104,12 @@ Processing Payment Card on a Cash Refund with Suite App Payment Processing Profi
 
 ![Instructional screenshot from source page 116](assets/page-116-image-148.png)
 
-Field Description
-
-Payment Option The original Payment Option
-
-Payment Operation Set to Refund
-
-Set to your Adyen SuiteApp Payment Processing Profile
-
-Payment Processing Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | The original Payment Option |
+| **Payment Operation** | Set to Refund |
+| **Payment Processing Profile** | Set to your Adyen SuiteApp Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 

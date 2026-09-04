@@ -39,19 +39,12 @@ Performing an Authorization on a credit card when saving a Sales Order.
 
 ![Instructional screenshot from source page 88](assets/page-088-image-106.png)
 
-Field Description
-
-Payment Option Create a new Payment Card by clicking on the “+” next to the dropdown. To tokenize a payment card, ensure to enable the "Preserve on File" option when initially setting up the payment card.
-
-Payment Operation Set to Authorization
-
-Payment Processing
-
-Set to your Adyen Payment Processing Profile
-
-Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Create a new Payment Card by clicking on the “+” next to the dropdown. To tokenize a payment card, ensure to enable the "Preserve on File" option when initially setting up the payment card. |
+| **Payment Operation** | Set to Authorization Payment Processing |
+| **Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -77,19 +70,12 @@ Performing Cash Sale - Capture on an authorized Credit Card.
 
 ![Instructional screenshot from source page 89](assets/page-089-image-108.png)
 
-Field Description
-
-Payment Option Select an existing Payment Card token or create a new Payment Card, ensure to enable the "Preserve on File" option when setting up the payment card.
-
-Payment Operation Set to Capture Authorization
-
-Payment Processing
-
-Set to your Adyen Payment Processing Profile
-
-Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Select an existing Payment Card token or create a new Payment Card, ensure to enable the "Preserve on File" option when setting up the payment card. |
+| **Payment Operation** | Set to Capture Authorization Payment Processing |
+| **Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -111,23 +97,12 @@ Recording a Customer Deposit with Sale Payment Operation.
 
 ![Instructional screenshot from source page 90](assets/page-090-image-109.png)
 
-Field Description
-
-Payment Option Create a new Payment Card by clicking on the “+” next to the dropdown.
-
-Field Description
-
-To tokenize a payment card, ensure to enable the "Preserve on File" option when initially setting up the payment card.
-
-Payment Operation Set to Sale
-
-Payment Processing
-
-Set to your Adyen Payment Processing Profile
-
-Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Create a new Payment Card by clicking on the “+” next to the dropdown. To tokenize a payment card, ensure to enable the "Preserve on File" option when initially setting up the payment card. |
+| **Payment Operation** | Set to Sale Payment Processing |
+| **Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -149,19 +124,12 @@ Accepting a Customer Payment with Sale Payment Operation.
 
 1. Under the Payment method tab set the fields required for Payment processing:
 
-Field Description
-
-Payment Option Select an existing Payment Card token or create a new Payment Card, ensure to enable the "Preserve on File" option when setting up the payment card.
-
-Payment Operation Set to Sale
-
-Payment Processing
-
-Set to your Adyen Payment Processing Profile
-
-Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Select an existing Payment Card token or create a new Payment Card, ensure to enable the "Preserve on File" option when setting up the payment card. |
+| **Payment Operation** | Set to Sale Payment Processing |
+| **Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -265,19 +233,12 @@ Navigate to Transaction > Sales > Sales Order
 
 ![Instructional screenshot from source page 97](assets/page-097-image-119.png)
 
-Field Description
-
-Payment Option Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile)
-
-Payment Operation Authorization/Sale
-
-Payment Processing
-
-Set to your Adyen Payment Processing Profile
-
-Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile) |
+| **Payment Operation** | Authorization/Sale Payment Processing |
+| **Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -315,19 +276,12 @@ Note:
 
 1. Set the fields required for Payment processing:
 
-Field Description
-
-Payment Option Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile)
-
-Payment Operation Set to Sale
-
-Payment Processing
-
-Set to your Adyen Payment Processing Profile
-
-Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile) |
+| **Payment Operation** | Set to Sale Payment Processing |
+| **Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 

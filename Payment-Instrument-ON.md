@@ -20,17 +20,12 @@ Performing an Authorization on a credit card when saving a Sales Order.
 
 ![Instructional screenshot from source page 52](assets/page-052-image-042.png)
 
-Field Description
-
-Payment Option Select an existing Payment Card Token or General Token from the dropdown, or create a new one by clicking the “+” icon next to the dropdown.
-
-Payment Operation Set to Authorization
-
-Set to your Adyen Payment Processing Profile
-
-Payment Processing Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Select an existing Payment Card Token or General Token from the dropdown, or create a new one by clicking the “+” icon next to the dropdown. |
+| **Payment Operation** | Set to Authorization |
+| **Payment Processing Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -51,33 +46,17 @@ Card
 
 1. Set the fields required for payment card:
 
-Field Description
-
-Type Select the type of payment card
-
-Payment Method Select the type of payment method
-
-Customer Automatically selected based on the customer on the order
-
-Preserve on File Set to true to save the Card for future transactions
-
-Default Set to true to make this the default payment option for the
-
-customer
-
-Payment Card Number Enter the card number
-
-Expiration Date Enter the card expiration date
-
-Card Brand Enter the brand of the card (e.g. Visa)
-
-Card Type Select the type - Credit or Debit
-
-Cardholder Name Enter the cardholder’s name
-
-Card Street Enter the cardholder's street address
-
-Card Zip Code Enter the cardholder’s zip code
+| Field | Description |
+| --- | --- |
+| **Type** | Select the type of payment card |
+| **Payment Method** | Select the type of payment method |
+| **Custome** | Automatically selected based on the customer on the orde |
+| **Preserve on File** | Set to true to save the Card for future transactions |
+| **Default** | Set to true to make this the default payment option for the custome |
+| **Payment Card Numbe** | Enter the card numbe |
+| **Expiration Date** | Enter the card expiration date Card Brand Enter the brand of the card (e.g. Visa) Card Type Select the type - Credit or Debit Cardholder Name Enter the cardholder’s name |
+| **Card Street** | Enter the cardholder's street address |
+| **Card Zip Code** | Enter the cardholder’s zip code |
 
 1. Click Save
 
@@ -91,19 +70,12 @@ Performing Cash Sale - Capture on an Authorized Credit Card
 
 1. Set the fields required for payment processing:
 
-Field Description
-
-Payment Option Select an existing Payment Card or create a new Payment Card
-
-Payment Operation Set to Capture Authorization
-
-Payment Processing
-
-Set to your Adyen Payment Processing Profile
-
-Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Select an existing Payment Card or create a new Payment Card |
+| **Payment Operation** | Set to Capture Authorization Payment Processing |
+| **Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 ![Instructional screenshot from source page 54](assets/page-054-image-045.png)
 
@@ -121,17 +93,12 @@ Processing Credit Card on a Standalone Cash Sale
 
 ![Instructional screenshot from source page 55](assets/page-055-image-046.png)
 
-Field Description
-
-Payment Option Select an existing Payment Card Token or General Token from the dropdown, or create a new one by clicking the “+” icon next to the dropdown.
-
-Payment Operation Set to Sale
-
-Set to your Adyen Payment Processing Profile
-
-Payment Processing Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Select an existing Payment Card Token or General Token from the dropdown, or create a new one by clicking the “+” icon next to the dropdown. |
+| **Payment Operation** | Set to Sale |
+| **Payment Processing Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -143,19 +110,12 @@ Handling Mode Set to Process
 
 1. Set the fields required for Payment processing:
 
-Field Description
-
-Payment Option Select an existing Payment Card or create a new Payment Card
-
-Payment Operation Set to Sale
-
-Set to your Adyen Payment Processing Profile
-
-Payment Processing Profile
-
-Field Description
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Select an existing Payment Card or create a new Payment Card |
+| **Payment Operation** | Set to Sale |
+| **Payment Processing Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 ![Instructional screenshot from source page 56](assets/page-056-image-047.png)
 
@@ -171,17 +131,12 @@ Accepting a Customer Payment with Sale Payment Operation.
 
 1. Under the Payment method tab set the fields required for Payment processing:
 
-Field Description
-
-Payment Option Select an existing Payment Card or create a new Payment Card
-
-Payment Operation Set to Sale
-
-Set to your Adyen Payment Processing Profile
-
-Payment Processing Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Select an existing Payment Card or create a new Payment Card |
+| **Payment Operation** | Set to Sale |
+| **Payment Processing Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 ![Instructional screenshot from source page 56](assets/page-056-image-048.png)
 
@@ -203,17 +158,12 @@ Performing a REFUND for a credit card payment from a Cash Sale.
 
 ![Instructional screenshot from source page 57](assets/page-057-image-050.png)
 
-Field Description
-
-Payment Option The original Payment Option
-
-Payment Operation Set to Refund
-
-Set to your Adyen Payment Processing Profile
-
-Payment Processing Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | The original Payment Option |
+| **Payment Operation** | Set to Refund |
+| **Payment Processing Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -229,19 +179,12 @@ Processing a Customer Refund via Pay By Ref
 
 ![Instructional screenshot from source page 58](assets/page-058-image-051.png)
 
-Field Description
-
-Payment Option Select Pay By Ref
-
-Input P/N Ref Copy P/N Ref from previously processed transaction
-
-Payment Processing
-
-Set to your Adyen Payment Processing Profile
-
-Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Select Pay By Ref |
+| **Input P/N Ref** | Copy P/N Ref from previously processed transaction Payment Processing |
+| **Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save.
 
@@ -275,19 +218,12 @@ It facilitates credit card payment collection through Adyen Pay by Link, initiat
 
 ![Instructional screenshot from source page 59](assets/page-059-image-053.png)
 
-Field Description
-
-Payment Option Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile)
-
-Payment Operation Authorization/Sale
-
-Payment Processing
-
-Set to your Adyen Payment Processing Profile
-
-Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile) |
+| **Payment Operation** | Authorization/Sale Payment Processing |
+| **Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -340,17 +276,12 @@ Note: In the case of a Sale payment operation, a Customer Deposit is generated
 
 1. Set the fields required for Payment processing:
 
-Field Description
-
-Payment Option Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile)
-
-Payment Operation Set to Sale
-
-Set to your Adyen Payment Processing Profile
-
-Payment Processing Profile
-
-Handling Mode Set to Process
+| Field | Description |
+| --- | --- |
+| **Payment Option** | Adyen Pay By Link (Select payment option selected for pay by link on the Payment Processing profile) |
+| **Payment Operation** | Set to Sale |
+| **Payment Processing Profile** | Set to your Adyen Payment Processing Profile |
+| **Handling Mode** | Set to Process |
 
 1. Click Save
 
@@ -495,21 +426,12 @@ Processing an Invoice in SuiteCommerce My Account using a Credit card:
 
 ![Instructional screenshot from source page 75](assets/page-075-image-083.png)
 
-Field Description
-
-Credit Card Number Enter credit card number
-
-Credit Card Type Select Credit Card type
-
-Expiration Date Enter the card expiration date
-
-Name on Card Enter name on card
-
-Make this my default Credit
-
-Set to true to save the Card for future transactions
-
-Card
+| Field | Description |
+| --- | --- |
+| **Credit Card Numbe** | Enter credit card numbe |
+| **Credit Card Type** | Select Credit Card type |
+| **Expiration Date** | Enter the card expiration date |
+| **Name on Card** | Enter name on card Make this my default Credit Set to true to save the Card for future transactions Card |
 
 1. Click Add and Submit
 
