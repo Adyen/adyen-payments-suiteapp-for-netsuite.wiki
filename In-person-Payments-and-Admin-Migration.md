@@ -146,11 +146,13 @@ This section provides key information for Merchants who have both the SuiteBundl
 4. Processing payments through SuiteApp
 5. Uninstalling the SuiteBundle – Before uninstalling, ensure that all Pay by Link URLs generated through the SuiteBundle have been used and that the corresponding payments have been collected. Once the SuiteBundle is uninstalled, any Pay by Link created from it—whether linked to a transaction or generated manually—will no longer function. Additionally, confirm that all of your business processes are fully operational in the SuiteApp before proceeding with the uninstallation of your SuiteBundle.
 
-![Instructional screenshot from source page 49](assets/page-049-image-039.png)
+<table>
+  <tr>
+    <td width="40" valign="top"><img src="assets/page-049-image-039.png" alt="Caution" width="24"></td>
+    <td><strong>Caution:</strong> Uninstalling the SuiteBundle will permanently remove all bundle-related objects and instances, including any associated custom records. It will also inactivate the SuiteBundle Payment Processing Profile. If you are using SuiteCommerce InStore (SCIS), uninstalling the SuiteBundle will delete all terminal results. Additionally, the re-authorization process will no longer be able to void any previous transactions once they are re-authorized.</td>
+  </tr>
+</table>
 
-Caution: Uninstalling the SuiteBundle will permanently remove all bundle-related objects and
-
-instances, including any associated custom records. It will also inactivate the SuiteBundle Payment Processing Profile. If you are using SuiteCommerce InStore (SCIS), uninstalling the SuiteBundle will delete all terminal results. Additionally, the re-authorization process will no longer be able to void any previous transactions once they are re-authorized.
 
 <table>
 <tr>
