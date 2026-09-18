@@ -2,10 +2,6 @@
 
 [← Previous: In-person Payments and Admin Migration](In-person-Payments-and-Admin-Migration) · [Home](Home) · [Next: Payment Instrument ON →](Payment-Instrument-ON)
 
-## Documentation feedback
-
-Found something unclear, incorrect, or missing?
-
 [![Provide Feedback](https://img.shields.io/badge/Provide%20Feedback%20for%20Document-Open%20Form-blue)](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)
 
 ---
