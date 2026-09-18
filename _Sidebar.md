@@ -3,12 +3,22 @@
 [Home](Home)
 
 ## [Administration](Admin-Setup)
-- [Admin Setup](Admin-Setup)
-- [Payment Methods and 3D Secure](Payment-Methods-and-3D-Secure)
-- [Email Alerts and Pay by Link](Email-Alerts-and-Pay-by-Link)
-- [In-person Payments and Migration](In-person-Payments-and-Admin-Migration)
+
+- [Set up your Adyen Customer Area](Admin-Setup#setup-your-adyen-customer-area)
+- [Set up your NetSuite Customer Account](Admin-Setup#setup-your-netsuite-customer-account)
+- [Enable External Role Access for Adyen Scripts](Admin-Setup#enabling-external-role-access-for-adyen-scripts)
+- [SuiteApp Upgrades](Admin-Setup#suite-app-upgrades)
+- [Reauthorization](Admin-Setup#reauthorization)
+- [Set up Payment Methods](Payment-Methods-and-3D-Secure#setup-payment-methods)
+- [3D Secure for SuiteCommerce Websites](Payment-Methods-and-3D-Secure#set-up-3d-secure-for-suitecommerce-websites)
+- [Set up Email Alerts](Email-Alerts-and-Pay-by-Link#setup-email-alerts)
+- [Set up Pay by Link](Email-Alerts-and-Pay-by-Link#setup-pay-by-link-feature)
+- [Set up In-person Payments](In-person-Payments-and-Admin-Migration#setup-in-person-payments)
+- [Migrate from SuiteBundle to SuiteApp](In-person-Payments-and-Admin-Migration#steps-for-migration-from-suitebundle-to-suiteapp)
+- [Uninstall the SuiteApp](In-person-Payments-and-Admin-Migration#uninstalling-the-suiteapp)
 
 ## [End User Guide](End-User-Guide)
+
 - [End User Guide Checklists](End-User-Guide)
 - [Payment Instrument ON](Payment-Instrument-ON)
 - [ACH Processing](ACH-Processing)
@@ -18,4 +28,5 @@
 - [SuiteBundle Migration](SuiteBundle-Migration)
 
 ## [Reference](Release-Notes-and-Revision-History)
+
 - [Release Notes and Revision History](Release-Notes-and-Revision-History)

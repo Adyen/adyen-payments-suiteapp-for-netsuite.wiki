@@ -52,31 +52,36 @@ This guide is designed for merchants using the Adyen SuiteApp for payment proces
 
 \* A Sale on a Sales Order is recorded by NetSuite as a Customer Deposit for the appropriate general ledger impact.
 
-## Admin Guide Checklist
+## Documentation sections
 
-### [Set up your Adyen Customer Area](Admin-Setup#setup-your-adyen-customer-area)
+### [Administration](Admin-Setup)
 
-### [Set up your NetSuite Customer Account](Admin-Setup#setup-your-netsuite-customer-account)
+- [Set up your Adyen Customer Area](Admin-Setup#setup-your-adyen-customer-area)
+- [Set up your NetSuite Customer Account](Admin-Setup#setup-your-netsuite-customer-account)
+- [Enable External Role Access for Adyen Scripts](Admin-Setup#enabling-external-role-access-for-adyen-scripts)
+- [SuiteApp Upgrades](Admin-Setup#suite-app-upgrades)
+- [Reauthorization](Admin-Setup#reauthorization)
+- [Set up Payment Methods](Payment-Methods-and-3D-Secure#setup-payment-methods)
+- [3D Secure for SuiteCommerce Websites](Payment-Methods-and-3D-Secure#set-up-3d-secure-for-suitecommerce-websites)
+- [Set up Email Alerts](Email-Alerts-and-Pay-by-Link#setup-email-alerts)
+- [Set up Pay by Link](Email-Alerts-and-Pay-by-Link#setup-pay-by-link-feature)
+- [Set up In-person Payments](In-person-Payments-and-Admin-Migration#setup-in-person-payments)
+- [Migrate from SuiteBundle to SuiteApp](In-person-Payments-and-Admin-Migration#steps-for-migration-from-suitebundle-to-suiteapp)
+- [Uninstall the SuiteApp](In-person-Payments-and-Admin-Migration#uninstalling-the-suiteapp)
 
-### [Enable External Role Access for Adyen Scripts](Admin-Setup#enabling-external-role-access-for-adyen-scripts)
+### [End User Guide](End-User-Guide)
 
-### [SuiteApp Upgrades](Admin-Setup#suite-app-upgrades)
+- [End User Guide Checklists](End-User-Guide)
+- [Payment Instrument ON](Payment-Instrument-ON)
+- [ACH Processing](ACH-Processing)
+- [Payment Card Tokenization](Payment-Card-Tokenization)
+- [Alternative Payments and Chargebacks](Alternative-Payments-and-Chargebacks)
+- [Payment Instrument OFF](Payment-Instrument-OFF)
+- [SuiteBundle Migration](SuiteBundle-Migration)
 
-### [Reauthorization](Admin-Setup#reauthorization)
+### [Reference](Release-Notes-and-Revision-History)
 
-### [Set up Payment Methods](Payment-Methods-and-3D-Secure#setup-payment-methods)
-
-### [3D Secure for SuiteCommerce Websites](Payment-Methods-and-3D-Secure#set-up-3d-secure-for-suitecommerce-websites)
-
-### [Set up Email Alerts](Email-Alerts-and-Pay-by-Link#setup-email-alerts)
-
-### [Set up Pay by Link](Email-Alerts-and-Pay-by-Link#setup-pay-by-link-feature)
-
-### [Set up In-person Payments](In-person-Payments-and-Admin-Migration#setup-in-person-payments)
-
-### [Migrate from SuiteBundle to SuiteApp](SuiteBundle-Migration#merchant-migration-from-suitebundle-to-suiteapp)
-
-### [Uninstall the SuiteApp](In-person-Payments-and-Admin-Migration#uninstalling-the-suiteapp)
+- [Release Notes and Revision History](Release-Notes-and-Revision-History)
 
 ---
 
