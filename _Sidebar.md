@@ -1,5 +1,14 @@
 # Adyen SuitePayments
 
+
+<!-- SUITEBUNDLE-MIGRATION-SIDEBAR -->
+
+## [⚠️ SuiteBundle Migration Notice](SuiteBundle-Migration)
+
+Existing SuiteBundle merchants should begin here.
+
+<!-- END-SUITEBUNDLE-MIGRATION-SIDEBAR -->
+
 [Home](Home)
 
 ## [Administration](Admin-Setup)
@@ -14,7 +23,6 @@
 - [Set up Email Alerts](Email-Alerts-and-Pay-by-Link#setup-email-alerts)
 - [Set up Pay by Link](Email-Alerts-and-Pay-by-Link#setup-pay-by-link-feature)
 - [Set up In-person Payments](In-person-Payments-and-Admin-Migration#setup-in-person-payments)
-- [Migrate from SuiteBundle to SuiteApp](In-person-Payments-and-Admin-Migration#steps-for-migration-from-suitebundle-to-suiteapp)
 - [Uninstall the SuiteApp](In-person-Payments-and-Admin-Migration#uninstalling-the-suiteapp)
 
 ## [End User Guide](End-User-Guide)
@@ -25,8 +33,6 @@
 - [Payment Card Tokenization](Payment-Card-Tokenization)
 - [Alternative Payments and Chargebacks](Alternative-Payments-and-Chargebacks)
 - [Payment Instrument OFF](Payment-Instrument-OFF)
-- [SuiteBundle Migration](SuiteBundle-Migration)
-
 ## [Reference](Release-Notes-and-Revision-History)
 
 - [Release Notes and Revision History](Release-Notes-and-Revision-History)

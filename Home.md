@@ -1,5 +1,25 @@
 # Home
 
+
+<!-- SUITEBUNDLE-MIGRATION-NOTICE -->
+
+<table>
+  <tr>
+    <td width="45" valign="top">⚠️</td>
+    <td>
+      <strong>Important notice for existing Adyen SuiteBundle merchants</strong>
+      <br><br>
+      If you currently use the Adyen SuiteBundle, begin with the migration guide before configuring or processing new payments through the Adyen SuitePayments SuiteApp.
+      <br><br>
+      The guide explains how to prepare, configure and validate the SuiteApp, move new payment processing to the SuiteApp, complete existing SuiteBundle transactions and safely uninstall the SuiteBundle.
+      <br><br>
+      <strong><a href="SuiteBundle-Migration">Start the SuiteBundle to SuiteApp migration</a></strong>
+    </td>
+  </tr>
+</table>
+
+<!-- END-SUITEBUNDLE-MIGRATION-NOTICE -->
+
 [Home](Home) · [Next: Admin Setup →](Admin-Setup)
 
 # Adyen SuitePayments SuiteApp
@@ -66,7 +86,6 @@ This guide is designed for merchants using the Adyen SuiteApp for payment proces
 - [Set up Email Alerts](Email-Alerts-and-Pay-by-Link#setup-email-alerts)
 - [Set up Pay by Link](Email-Alerts-and-Pay-by-Link#setup-pay-by-link-feature)
 - [Set up In-person Payments](In-person-Payments-and-Admin-Migration#setup-in-person-payments)
-- [Migrate from SuiteBundle to SuiteApp](In-person-Payments-and-Admin-Migration#steps-for-migration-from-suitebundle-to-suiteapp)
 - [Uninstall the SuiteApp](In-person-Payments-and-Admin-Migration#uninstalling-the-suiteapp)
 
 ### [End User Guide](End-User-Guide)
@@ -77,8 +96,6 @@ This guide is designed for merchants using the Adyen SuiteApp for payment proces
 - [Payment Card Tokenization](Payment-Card-Tokenization)
 - [Alternative Payments and Chargebacks](Alternative-Payments-and-Chargebacks)
 - [Payment Instrument OFF](Payment-Instrument-OFF)
-- [SuiteBundle Migration](SuiteBundle-Migration)
-
 ### [Reference](Release-Notes-and-Revision-History)
 
 - [Release Notes and Revision History](Release-Notes-and-Revision-History)
