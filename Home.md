@@ -54,21 +54,27 @@ This guide is designed for merchants using the Adyen SuiteApp for payment proces
 
 ## Documentation sections
 
-| Section | Description |
-|---|---|
-| [Admin Setup](Admin-Setup) | Account prerequisites, credentials, webhooks, NetSuite features, installation and profiles |
-| [Payment Methods and 3D Secure](Payment-Methods-and-3D-Secure) | Cards, ACH, alternate methods, token methods and 3DS |
-| [Email Alerts and Pay by Link](Email-Alerts-and-Pay-by-Link) | Exceptions, notifications and Pay by Link configuration |
-| [In-person Payments and Migration](In-person-Payments-and-Admin-Migration) | SCIS, terminals, device IDs and SuiteApp migration |
-| [End User Guide](End-User-Guide) | Payment Instrument ON/OFF workflow checklists |
-| [Payment Instrument ON](Payment-Instrument-ON) | Back-office, SCA, My Account and Pay by Link processing |
-| [ACH Processing](ACH-Processing) | ACH back-office and Pay by Link workflows |
-| [Payment Card Tokenization](Payment-Card-Tokenization) | Token creation and transaction processing |
-| [Alternative Payments and Chargebacks](Alternative-Payments-and-Chargebacks) | Klarna, Google Pay, AliPay and chargeback notifications |
-| [Payment Instrument OFF](Payment-Instrument-OFF) | Legacy payment-method transaction workflows |
-| [SuiteBundle Migration](SuiteBundle-Migration) | Processing SuiteBundle transactions through the SuiteApp |
-| [Release Notes](Release-Notes-and-Revision-History) | Release notes and revision history |
+### [Administration](Admin-Setup)
 
+- [Admin Setup](Admin-Setup) — Account prerequisites, credentials, webhooks, NetSuite features, installation and profiles.
+- [Payment Methods and 3D Secure](Payment-Methods-and-3D-Secure) — Cards, ACH, alternate methods, token methods and 3D Secure.
+- [Email Alerts and Pay by Link](Email-Alerts-and-Pay-by-Link) — Exceptions, notifications and Pay by Link configuration.
+- [In-person Payments and Migration](In-person-Payments-and-Admin-Migration) — SCIS, terminals, device IDs and SuiteApp administration.
+
+### [End User Guide](End-User-Guide)
+
+- [End User Guide Checklists](End-User-Guide) — Payment Instrument ON/OFF workflow checklists.
+- [Payment Instrument ON](Payment-Instrument-ON) — Back-office, SCA, My Account and Pay by Link processing.
+- [ACH Processing](ACH-Processing) — ACH back-office and Pay by Link workflows.
+- [Payment Card Tokenization](Payment-Card-Tokenization) — Token creation and transaction processing.
+- [Alternative Payments and Chargebacks](Alternative-Payments-and-Chargebacks) — Klarna, Google Pay, AliPay and chargeback notifications.
+- [Payment Instrument OFF](Payment-Instrument-OFF) — Legacy payment-method transaction workflows.
+- [SuiteBundle Migration](SuiteBundle-Migration) — Processing SuiteBundle transactions through the SuiteApp.
+
+### [Reference](Release-Notes-and-Revision-History)
+
+- [Release Notes and Revision History](Release-Notes-and-Revision-History) — Release notes and revision history.
+- [External References Review](External-References-Review) — External references retained for review.
 
 ---
 
