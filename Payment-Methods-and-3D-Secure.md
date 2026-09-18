@@ -2,6 +2,23 @@
 
 [← Previous: Admin Setup](Admin-Setup) · [Home](Home) · [Next: Email Alerts and Pay by Link →](Email-Alerts-and-Pay-by-Link)
 
+
+## On this page
+
+- [Setup Payment Methods](#setup-payment-methods)
+  - [Credit/Debit Card Payment Method](#setup-creditdebit-card-payment-method)
+  - [ACH Direct Debit Payment Method](#setup-ach-direct-debit-payment-method)
+  - [Alternate Payment Methods for SCA](#setup-alternate-payment-methods-for-sca)
+    - [Klarna](#klarna)
+  - [Payment Methods for Pay By Link](#setup-payment-methods-for-pay-by-link)
+  - [Pay By Reference Payment Method](#setup-pay-by-reference-payment-method)
+  - [Payment Card Token Payment Method](#setup-payment-card-token-payment-method)
+  - [General Token Payment Method](#setup-general-token-payment-method)
+- [3D Secure 2.0](#3d-secure-20)
+- [Set up 3D Secure for SuiteCommerce Websites](#set-up-3d-secure-for-suitecommerce-websites)
+
+---
+
 ## Setup Payment Methods
 
 The following are the various Payment Methods that need to be setup:
