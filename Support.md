@@ -2,6 +2,15 @@
 
 [← Previous: Reference](Reference) · [Home](Home)
 
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[![Provide Feedback](https://img.shields.io/badge/Provide%20Feedback-Open%20Form-blue)](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)
+
+---
+
+
 Use this page when raising a support ticket for the Adyen SuitePayments SuiteApp.
 
 Providing complete information and evidence helps the support team investigate the issue faster.
@@ -65,11 +74,3 @@ Confirm that:
 5. Relevant screenshots and logs are attached.
 6. Steps to reproduce the issue are clearly described.
 7. Sensitive information has been removed or masked.
-
----
-
-## Documentation feedback
-
-Found something unclear, incorrect, or missing?
-
-[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

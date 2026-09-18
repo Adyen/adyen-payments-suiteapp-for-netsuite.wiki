@@ -2,6 +2,15 @@
 
 [← Previous: Admin Setup](Admin-Setup) · [Home](Home) · [Next: Email Alerts and Pay by Link →](Email-Alerts-and-Pay-by-Link)
 
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[![Provide Feedback](https://img.shields.io/badge/Provide%20Feedback-Open%20Form-blue)](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)
+
+---
+
+
 
 ## On this page
 
@@ -302,11 +311,3 @@ To enable 3D Secure payments for your SuiteCommerce website:
 ---
 
 [← Previous: Admin Setup](Admin-Setup) · [Home](Home) · [Next: Email Alerts and Pay by Link →](Email-Alerts-and-Pay-by-Link)
-
----
-
-## Documentation feedback
-
-Found something unclear, incorrect, or missing?
-
-[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

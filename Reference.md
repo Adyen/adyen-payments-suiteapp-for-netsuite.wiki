@@ -1,5 +1,14 @@
 # Reference
 
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[![Provide Feedback](https://img.shields.io/badge/Provide%20Feedback-Open%20Form-blue)](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)
+
+---
+
+
 Use this section for supporting reference information related to the Adyen SuitePayments SuiteApp.
 
 ## Reference topics
@@ -8,11 +17,3 @@ Use this section for supporting reference information related to the Adyen Suite
 - [Release Notes and Revision History](Release-Notes-and-Revision-History)
 
 [← Home](Home)
-
----
-
-## Documentation feedback
-
-Found something unclear, incorrect, or missing?
-
-[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

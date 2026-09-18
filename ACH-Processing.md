@@ -2,6 +2,15 @@
 
 [← Previous: Payment Instrument ON](Payment-Instrument-ON) · [Home](Home) · [Next: Payment Card Tokenization →](Payment-Card-Tokenization)
 
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[![Provide Feedback](https://img.shields.io/badge/Provide%20Feedback-Open%20Form-blue)](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)
+
+---
+
+
 ## Automated Clearing House (ACH)
 
 Note: This only applies to Payment Instrument enabled
@@ -285,11 +294,3 @@ Cash Refund using using ACH is similar to refunding Cash Refund - Refund, and Cu
 ---
 
 [← Previous: Payment Instrument ON](Payment-Instrument-ON) · [Home](Home) · [Next: Payment Card Tokenization →](Payment-Card-Tokenization)
-
----
-
-## Documentation feedback
-
-Found something unclear, incorrect, or missing?
-
-[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

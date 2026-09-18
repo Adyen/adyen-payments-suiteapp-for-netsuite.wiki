@@ -2,6 +2,15 @@
 
 [← Previous: Home](Home) · [Home](Home) · [Next: Payment Methods and 3D Secure →](Payment-Methods-and-3D-Secure)
 
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[![Provide Feedback](https://img.shields.io/badge/Provide%20Feedback-Open%20Form-blue)](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)
+
+---
+
+
 ## Admin Guide Checklist
 
 ### [Set up your Adyen Customer Area](Admin-Setup#setup-your-adyen-customer-area)
@@ -493,11 +502,3 @@ RE-AUTHORIZATION checkbox.
 ---
 
 [← Previous: Home](Home) · [Home](Home) · [Next: Payment Methods and 3D Secure →](Payment-Methods-and-3D-Secure)
-
----
-
-## Documentation feedback
-
-Found something unclear, incorrect, or missing?
-
-[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

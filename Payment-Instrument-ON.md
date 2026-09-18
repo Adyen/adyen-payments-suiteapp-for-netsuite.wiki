@@ -2,6 +2,15 @@
 
 [← Previous: End User Guide](End-User-Guide) · [Home](Home) · [Next: ACH Processing →](ACH-Processing)
 
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[![Provide Feedback](https://img.shields.io/badge/Provide%20Feedback-Open%20Form-blue)](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)
+
+---
+
+
 ## End User Guide - Payment Instrument ON
 
 This section demonstrates the use of the Adyen SuitePayment SuiteApp when the Payment Instrument feature is enabled.
@@ -546,11 +555,3 @@ Processing an Invoice in SuiteCommerce My Account using a Credit card:
 ---
 
 [← Previous: End User Guide](End-User-Guide) · [Home](Home) · [Next: ACH Processing →](ACH-Processing)
-
----
-
-## Documentation feedback
-
-Found something unclear, incorrect, or missing?
-
-[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

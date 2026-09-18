@@ -2,6 +2,15 @@
 
 [← Previous: Payment Methods and 3D Secure](Payment-Methods-and-3D-Secure) · [Home](Home) · [Next: In-person Payments and Admin Migration →](In-person-Payments-and-Admin-Migration)
 
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[![Provide Feedback](https://img.shields.io/badge/Provide%20Feedback-Open%20Form-blue)](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)
+
+---
+
+
 ## Setup Email Alerts
 
 Email alerts inform you of exceptional transactions that require additional attention from your side. You can set up email alerts for:
@@ -95,11 +104,3 @@ New Record in the same row.
 ---
 
 [← Previous: Payment Methods and 3D Secure](Payment-Methods-and-3D-Secure) · [Home](Home) · [Next: In-person Payments and Admin Migration →](In-person-Payments-and-Admin-Migration)
-
----
-
-## Documentation feedback
-
-Found something unclear, incorrect, or missing?
-
-[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

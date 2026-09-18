@@ -1,5 +1,14 @@
 # Home
 
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[![Provide Feedback](https://img.shields.io/badge/Provide%20Feedback-Open%20Form-blue)](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)
+
+---
+
+
 
 <!-- SUITEBUNDLE-MIGRATION-NOTICE -->
 
@@ -103,11 +112,3 @@ This guide is designed for merchants using the Adyen SuiteApp for payment proces
 ---
 
 [Home](Home) · [Next: Admin Setup →](Admin-Setup)
-
----
-
-## Documentation feedback
-
-Found something unclear, incorrect, or missing?
-
-[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

@@ -2,6 +2,15 @@
 
 [← Previous: SuiteBundle Migration](SuiteBundle-Migration) · [Home](Home)
 
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[![Provide Feedback](https://img.shields.io/badge/Provide%20Feedback-Open%20Form-blue)](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)
+
+---
+
+
 ## Release Notes
 
 NetSuite Version 2.0.XX - XX/XX/2026 NetSuite Version 2.0.01 - 03/03/2026
@@ -25,11 +34,3 @@ plug-in Version
 ---
 
 [← Previous: SuiteBundle Migration](SuiteBundle-Migration) · [Home](Home)
-
----
-
-## Documentation feedback
-
-Found something unclear, incorrect, or missing?
-
-[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

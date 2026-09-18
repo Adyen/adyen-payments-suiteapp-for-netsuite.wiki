@@ -2,6 +2,15 @@
 
 [← Previous: Payment Instrument OFF](Payment-Instrument-OFF) · [Home](Home) · [Next: Release Notes and Revision History →](Release-Notes-and-Revision-History)
 
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[![Provide Feedback](https://img.shields.io/badge/Provide%20Feedback-Open%20Form-blue)](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)
+
+---
+
+
 <table>
   <tr>
     <td width="40" valign="top"><img src="assets/page-049-image-040.png" alt="Notice" width="24"></td>
@@ -275,11 +284,3 @@ Processing Payment Card on a Cash Refund with Suite App Payment Processing Profi
 ---
 
 [← Previous: Payment Instrument OFF](Payment-Instrument-OFF) · [Home](Home) · [Next: Release Notes and Revision History →](Release-Notes-and-Revision-History)
-
----
-
-## Documentation feedback
-
-Found something unclear, incorrect, or missing?
-
-[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

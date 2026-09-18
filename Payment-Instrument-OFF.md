@@ -2,6 +2,15 @@
 
 [← Previous: Alternative Payments and Chargebacks](Alternative-Payments-and-Chargebacks) · [Home](Home) · [Next: SuiteBundle Migration →](SuiteBundle-Migration)
 
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[![Provide Feedback](https://img.shields.io/badge/Provide%20Feedback-Open%20Form-blue)](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)
+
+---
+
+
 ## End User Guide - Payment Instrument OFF
 
 This section demonstrates the use of the Adyen SuitePayment SuiteApp when the Payment Instrument feature is disabled.
@@ -72,11 +81,3 @@ Processing Credit Card on a Standalone Cash Sale
 ---
 
 [← Previous: Alternative Payments and Chargebacks](Alternative-Payments-and-Chargebacks) · [Home](Home) · [Next: SuiteBundle Migration →](SuiteBundle-Migration)
-
----
-
-## Documentation feedback
-
-Found something unclear, incorrect, or missing?
-
-[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)
