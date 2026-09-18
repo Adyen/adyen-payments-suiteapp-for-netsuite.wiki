@@ -8,18 +8,18 @@ Feature Components Use Case Credit Card Processing
 
 Back Office Processing
 
-- Checkout with Authorization
+- [Checkout with Authorization](Payment-Instrument-ON#authorization---checkout)
 
 - [Sales Order - Authorization](Payment-Instrument-OFF#sales-order-authorization)
 - [Standalone Cash Sale - Sale](ACH-Processing#standalone-cash-sale-sale)
 - [Customer Deposit - Sale](ACH-Processing#customer-deposit-sale)
 - [Customer Payment - Sale](ACH-Processing#customer-payment-sale)
-- Refund - Cash Refund
+- [Refund - Cash Refund](Payment-Instrument-ON#cash-refund---refund)
 - [Customer Refund - Pay By Ref](Payment-Instrument-ON#customer-refund---pay-by-ref)
-- Void Authorization Adyen Pay by Link
+- [Void Authorization Adyen Pay by Link](Payment-Instrument-ON#void-authorization---sales-order)
 - [Sales Order - Authorization](Payment-Instrument-OFF#sales-order-authorization)
 - [Customer Deposit - Sale](ACH-Processing#customer-deposit-sale)
-- Invoice - Sale SuiteCommerce Advanced (SCA)
+- [Invoice - Sale SuiteCommerce Advanced (SCA)](Payment-Instrument-ON#suitecommerce-advanced-sca)
 
 Back Office Processing
 
