@@ -493,3 +493,11 @@ RE-AUTHORIZATION checkbox.
 ---
 
 [← Previous: Home](Home) · [Home](Home) · [Next: Payment Methods and 3D Secure →](Payment-Methods-and-3D-Secure)
+
+---
+
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

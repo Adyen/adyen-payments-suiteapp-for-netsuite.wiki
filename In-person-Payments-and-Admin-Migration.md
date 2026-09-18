@@ -317,3 +317,11 @@ To uninstall the SuiteApp, follow these steps:
 ---
 
 [← Previous: Email Alerts and Pay by Link](Email-Alerts-and-Pay-by-Link) · [Home](Home) · [Next: End User Guide →](End-User-Guide)
+
+---
+
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

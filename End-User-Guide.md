@@ -68,3 +68,11 @@ Feature Components Use Case Credit Card Processing Processing
 ---
 
 [← Previous: In-person Payments and Admin Migration](In-person-Payments-and-Admin-Migration) · [Home](Home) · [Next: Payment Instrument ON →](Payment-Instrument-ON)
+
+---
+
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

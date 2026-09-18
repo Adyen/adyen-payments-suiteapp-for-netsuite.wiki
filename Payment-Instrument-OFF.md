@@ -72,3 +72,11 @@ Processing Credit Card on a Standalone Cash Sale
 ---
 
 [← Previous: Alternative Payments and Chargebacks](Alternative-Payments-and-Chargebacks) · [Home](Home) · [Next: SuiteBundle Migration →](SuiteBundle-Migration)
+
+---
+
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

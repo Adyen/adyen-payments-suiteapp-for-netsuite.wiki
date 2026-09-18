@@ -275,3 +275,11 @@ Processing Payment Card on a Cash Refund with Suite App Payment Processing Profi
 ---
 
 [← Previous: Payment Instrument OFF](Payment-Instrument-OFF) · [Home](Home) · [Next: Release Notes and Revision History →](Release-Notes-and-Revision-History)
+
+---
+
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

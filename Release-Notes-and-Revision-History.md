@@ -25,3 +25,11 @@ plug-in Version
 ---
 
 [← Previous: SuiteBundle Migration](SuiteBundle-Migration) · [Home](Home)
+
+---
+
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

@@ -65,3 +65,11 @@ Confirm that:
 5. Relevant screenshots and logs are attached.
 6. Steps to reproduce the issue are clearly described.
 7. Sensitive information has been removed or masked.
+
+---
+
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

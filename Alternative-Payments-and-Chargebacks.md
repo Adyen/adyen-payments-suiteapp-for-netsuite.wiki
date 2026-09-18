@@ -156,3 +156,11 @@ To view your chargebacks in the NetSuite Customer Center, go to Transactions > M
 ---
 
 [← Previous: Payment Card Tokenization](Payment-Card-Tokenization) · [Home](Home) · [Next: Payment Instrument OFF →](Payment-Instrument-OFF)
+
+---
+
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

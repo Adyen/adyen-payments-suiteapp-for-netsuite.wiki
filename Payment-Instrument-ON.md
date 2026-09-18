@@ -546,3 +546,11 @@ Processing an Invoice in SuiteCommerce My Account using a Credit card:
 ---
 
 [← Previous: End User Guide](End-User-Guide) · [Home](Home) · [Next: ACH Processing →](ACH-Processing)
+
+---
+
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)

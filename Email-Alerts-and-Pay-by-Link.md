@@ -95,3 +95,11 @@ New Record in the same row.
 ---
 
 [← Previous: Payment Methods and 3D Secure](Payment-Methods-and-3D-Secure) · [Home](Home) · [Next: In-person Payments and Admin Migration →](In-person-Payments-and-Admin-Migration)
+
+---
+
+## Documentation feedback
+
+Found something unclear, incorrect, or missing?
+
+[📝 Provide feedback](https://github.com/Adyen/adyen-payments-suiteapp-for-netsuite/issues/new?template=documentation-feedback.yml)
