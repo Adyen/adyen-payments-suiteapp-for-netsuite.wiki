@@ -52,29 +52,31 @@ This guide is designed for merchants using the Adyen SuiteApp for payment proces
 
 \* A Sale on a Sales Order is recorded by NetSuite as a Customer Deposit for the appropriate general ledger impact.
 
-## Documentation sections
+## Admin Guide Checklist
 
-### [Administration](Admin-Setup)
+### [Set up your Adyen Customer Area](Admin-Setup#setup-your-adyen-customer-area)
 
-- [Admin Setup](Admin-Setup) — Account prerequisites, credentials, webhooks, NetSuite features, installation and profiles.
-- [Payment Methods and 3D Secure](Payment-Methods-and-3D-Secure) — Cards, ACH, alternate methods, token methods and 3D Secure.
-- [Email Alerts and Pay by Link](Email-Alerts-and-Pay-by-Link) — Exceptions, notifications and Pay by Link configuration.
-- [In-person Payments and Migration](In-person-Payments-and-Admin-Migration) — SCIS, terminals, device IDs and SuiteApp administration.
+### [Set up your NetSuite Customer Account](Admin-Setup#setup-your-netsuite-customer-account)
 
-### [End User Guide](End-User-Guide)
+### [Enable External Role Access for Adyen Scripts](Admin-Setup#enabling-external-role-access-for-adyen-scripts)
 
-- [End User Guide Checklists](End-User-Guide) — Payment Instrument ON/OFF workflow checklists.
-- [Payment Instrument ON](Payment-Instrument-ON) — Back-office, SCA, My Account and Pay by Link processing.
-- [ACH Processing](ACH-Processing) — ACH back-office and Pay by Link workflows.
-- [Payment Card Tokenization](Payment-Card-Tokenization) — Token creation and transaction processing.
-- [Alternative Payments and Chargebacks](Alternative-Payments-and-Chargebacks) — Klarna, Google Pay, AliPay and chargeback notifications.
-- [Payment Instrument OFF](Payment-Instrument-OFF) — Legacy payment-method transaction workflows.
-- [SuiteBundle Migration](SuiteBundle-Migration) — Processing SuiteBundle transactions through the SuiteApp.
+### [SuiteApp Upgrades](Admin-Setup#suite-app-upgrades)
 
-### [Reference](Release-Notes-and-Revision-History)
+### [Reauthorization](Admin-Setup#reauthorization)
 
-- [Release Notes and Revision History](Release-Notes-and-Revision-History) — Release notes and revision history.
-- [External References Review](External-References-Review) — External references retained for review.
+### [Set up Payment Methods](Payment-Methods-and-3D-Secure#setup-payment-methods)
+
+### [3D Secure for SuiteCommerce Websites](Payment-Methods-and-3D-Secure#set-up-3d-secure-for-suitecommerce-websites)
+
+### [Set up Email Alerts](Email-Alerts-and-Pay-by-Link#setup-email-alerts)
+
+### [Set up Pay by Link](Email-Alerts-and-Pay-by-Link#setup-pay-by-link-feature)
+
+### [Set up In-person Payments](In-person-Payments-and-Admin-Migration#setup-in-person-payments)
+
+### [Migrate from SuiteBundle to SuiteApp](SuiteBundle-Migration#merchant-migration-from-suitebundle-to-suiteapp)
+
+### [Uninstall the SuiteApp](In-person-Payments-and-Admin-Migration#uninstalling-the-suiteapp)
 
 ---
 
