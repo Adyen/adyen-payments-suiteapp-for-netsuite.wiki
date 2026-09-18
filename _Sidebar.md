@@ -35,4 +35,5 @@ Existing SuiteBundle merchants should begin here.
 - [Payment Instrument OFF](Payment-Instrument-OFF)
 ## [Reference](Reference)
 
+- [Support and Ticket Evidence](Support)
 - [Release Notes and Revision History](Release-Notes-and-Revision-History)
