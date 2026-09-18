@@ -11,7 +11,7 @@ Existing SuiteBundle merchants should begin here.
 
 [Home](Home)
 
-## Administration
+## [Administration](Admin-Setup)
 
 - [Set up your Adyen Customer Area](Admin-Setup#setup-your-adyen-customer-area)
 - [Set up your NetSuite Customer Account](Admin-Setup#setup-your-netsuite-customer-account)
@@ -25,7 +25,7 @@ Existing SuiteBundle merchants should begin here.
 - [Set up In-person Payments](In-person-Payments-and-Admin-Migration#setup-in-person-payments)
 - [Uninstall the SuiteApp](In-person-Payments-and-Admin-Migration#uninstalling-the-suiteapp)
 
-## End User Guide
+## [End User Guide](End-User-Guide)
 
 - [End User Guide Checklists](End-User-Guide)
 - [Payment Instrument ON](Payment-Instrument-ON)
@@ -33,6 +33,6 @@ Existing SuiteBundle merchants should begin here.
 - [Payment Card Tokenization](Payment-Card-Tokenization)
 - [Alternative Payments and Chargebacks](Alternative-Payments-and-Chargebacks)
 - [Payment Instrument OFF](Payment-Instrument-OFF)
-## Reference
+## [Reference](Reference)
 
 - [Release Notes and Revision History](Release-Notes-and-Revision-History)
