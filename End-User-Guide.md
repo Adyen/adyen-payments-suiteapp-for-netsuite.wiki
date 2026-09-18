@@ -10,15 +10,15 @@ Back Office Processing
 
 - Checkout with Authorization
 
-- Sales Order - Authorization
-- Standalone Cash Sale - Sale
-- Customer Deposit - Sale
-- Customer Payment - Sale
+- [Sales Order - Authorization](Payment-Instrument-OFF#sales-order-authorization)
+- [Standalone Cash Sale - Sale](ACH-Processing#standalone-cash-sale-sale)
+- [Customer Deposit - Sale](ACH-Processing#customer-deposit-sale)
+- [Customer Payment - Sale](ACH-Processing#customer-payment-sale)
 - Refund - Cash Refund
 - [Customer Refund - Pay By Ref](Payment-Instrument-ON#customer-refund---pay-by-ref)
 - Void Authorization Adyen Pay by Link
-- Sales Order - Authorization
-- Customer Deposit - Sale
+- [Sales Order - Authorization](Payment-Instrument-OFF#sales-order-authorization)
+- [Customer Deposit - Sale](ACH-Processing#customer-deposit-sale)
 - Invoice - Sale SuiteCommerce Advanced (SCA)
 
 Back Office Processing
@@ -27,12 +27,12 @@ SuiteCommerce My Account
 - Accept Customer Payment via Credit Card on an Invoice Automated Clearing House (ACH)
 
 - [Sales Order - Sale](ACH-Processing#sales-order---sale)
-- Standalone Cash Sale - Sale
-- Customer Deposit - Sale
-- Customer Payment - Sale
+- [Standalone Cash Sale - Sale](ACH-Processing#standalone-cash-sale-sale)
+- [Customer Deposit - Sale](ACH-Processing#customer-deposit-sale)
+- [Customer Payment - Sale](ACH-Processing#customer-payment-sale)
 - Refund Adyen Pay by Link
-- Sales Order - Authorization
-- Customer Deposit - Sale
+- [Sales Order - Authorization](Payment-Instrument-OFF#sales-order-authorization)
+- [Customer Deposit - Sale](ACH-Processing#customer-deposit-sale)
 - Invoice - Sale Payment Card Tokenization
 
 - Auth/Sale - Klarna
@@ -40,10 +40,10 @@ SuiteCommerce My Account
 External Payment Checkout SuiteCommerce Advanced
 
 Back Office processing
-- Sales Order - Authorization
+- [Sales Order - Authorization](Payment-Instrument-OFF#sales-order-authorization)
 - [Cash Sale - Capture](Payment-Card-Tokenization#cash-sale---capture)
-- Customer Deposit - Sale
-- Customer Payment - Sale
+- [Customer Deposit - Sale](ACH-Processing#customer-deposit-sale)
+- [Customer Payment - Sale](ACH-Processing#customer-payment-sale)
 - Refund Alternative Payment Processing (EXT CHECKOUT)
 
 Chargeback Notifications
@@ -62,7 +62,7 @@ Back Office Processing
 
 Feature Components Use Case Credit Card Processing Processing
 
-- Sales Order - Authorization
+- [Sales Order - Authorization](Payment-Instrument-OFF#sales-order-authorization)
 - [Cash Sale - Capture](Payment-Card-Tokenization#cash-sale---capture)
 
 ---

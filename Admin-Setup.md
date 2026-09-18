@@ -88,8 +88,8 @@ Once your test account is set up, enable Chargeback Management within your NetSu
 
 You can begin your integration using your test account while awaiting approval for your live account application.
 
-1. Setup your Adyen Customer Area
-2. Setup your NetSuite Customer Account
+1. [Setup your Adyen Customer Area](Admin-Setup#set-up-your-adyen-customer-area)
+2. [Setup your NetSuite Customer Account](Admin-Setup#set-up-your-netsuite-customer-account)
 3. [Setup Pay by Link](#set-up-pay-by-link)
 4. Setup In-person Payment
 
@@ -171,7 +171,7 @@ To set up the Adyen plugin for NetSuite, complete the steps below:
 
 1. [Enable Features](#enable-features)
 
-1. Setup NetSuite Account Preferences (Not Mandatory)
+1. [Setup NetSuite Account Preferences (Not Mandatory)](Admin-Setup#setup-netsuite-account-preferences)
 
 1. [Install NetSuite Chargeback Workflow Bundle](#install-netsuite-chargeback-workflow-bundle)
 
@@ -181,7 +181,7 @@ To set up the Adyen plugin for NetSuite, complete the steps below:
 
 1. [Setup Payment Processing Profile](#setup-payment-processing-profile)
 
-1. SuiteApp Upgrades
+1. [SuiteApp Upgrades](Admin-Setup#suiteapp-upgrades)
 
 ### Enable Features
 
